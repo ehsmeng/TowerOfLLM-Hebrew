@@ -67,10 +67,10 @@
       "morph": "present, feminine singular",
       "sentences": [
         {
-          "text": "הִיא יְכוֹלָה לִהְיוֹת בַּבַּיִת.",
-          "en": "She could be at home.",
+          "text": "זֹאת יְכוֹלָה לִהְיוֹת קֵייט.",
+          "en": "That could be Kate.",
           "grammar_notes": [],
-          "review": "הִיא יְכוֹלָה לִהְיוֹת בַּבַּיִת is most naturally read as 'she is able to be at home', so it does not clearly show the possibility sense; the idiomatic way to say 'she might be at home' is impersonal יָכוֹל לִהְיוֹת שֶׁהִיא בַּבַּיִת. Consider a clearer example, or a gloss noting the ambiguity."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     }
