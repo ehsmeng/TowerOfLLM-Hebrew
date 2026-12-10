@@ -14,20 +14,20 @@
       "morph": "demonstrative, masculine singular",
       "sentences": [
         {
-          "text": "זֶה מַייק.",
-          "en": "This is Mike.",
+          "text": "זֶה יוֹסִי.",
+          "en": "This is Yossi.",
           "grammar_notes": []
         },
         {
-          "text": "זֶה ג'וֹן?",
-          "en": "Is that John?",
+          "text": "זֶה עִידּוֹ?",
+          "en": "Is that Ido?",
           "grammar_notes": [
             "question.intonation"
           ]
         },
         {
-          "text": "זֶה זִירִי.",
-          "en": "This is Ziri.",
+          "text": "זֶה עִידּוֹ.",
+          "en": "This is Ido.",
           "grammar_notes": [],
           "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
@@ -44,8 +44,8 @@
           "grammar_notes": []
         },
         {
-          "text": "זֶה אֲנִי, אֶמִילִי.",
-          "en": "It's me, Emily.",
+          "text": "זֶה אֲנִי, לִיאַת.",
+          "en": "It's me, Liat.",
           "grammar_notes": []
         }
       ]

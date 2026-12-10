@@ -14,30 +14,30 @@
       "morph": "3rd person feminine singular",
       "sentences": [
         {
-          "text": "הוּא מַייק, הִיא אַן.",
-          "en": "He's Mike, she's Ann.",
+          "text": "הוּא יוֹסִי, הִיא רוֹנִית.",
+          "en": "He's Yossi, she's Ronit.",
           "grammar_notes": [
             "pronoun.gender"
           ]
         },
         {
-          "text": "הִיא קֵייט.",
-          "en": "She's Kate.",
+          "text": "הִיא רוֹנִית.",
+          "en": "She's Ronit.",
           "grammar_notes": []
         },
         {
-          "text": "הִיא זִירִי?",
-          "en": "Is she Ziri?",
+          "text": "הִיא רוֹנִית?",
+          "en": "Is she Ronit?",
           "grammar_notes": []
         },
         {
-          "text": "לֹא, הִיא לֹא אֶמִילִי.",
-          "en": "No, she's not Emily.",
+          "text": "לֹא, הִיא לֹא לִיאַת.",
+          "en": "No, she's not Liat.",
           "grammar_notes": []
         },
         {
-          "text": "כֵּן, הִיא אַן.",
-          "en": "Yes, she's Ann.",
+          "text": "כֵּן, הִיא רוֹנִית.",
+          "en": "Yes, she's Ronit.",
           "grammar_notes": []
         }
       ]

@@ -13,35 +13,35 @@
       "pos": "ADP",
       "sentences": [
         {
-          "text": "הוּא מִלּוֹנְדּוֹן.",
-          "en": "He's from London.",
+          "text": "הוּא מֵחֵיפָה.",
+          "en": "He's from Haifa.",
           "grammar_notes": [
             "prefix.mi"
           ]
         },
         {
-          "text": "אַתָּה מִפָּרִיז?",
-          "en": "Are you from Paris? (to a man)",
+          "text": "אַתָּה מִירוּשָׁלַיִם?",
+          "en": "Are you from Jerusalem? (to a man)",
           "grammar_notes": []
         },
         {
-          "text": "לֹא, אֲנִי לֹא מֵרוֹמָא.",
-          "en": "No, I'm not from Rome.",
+          "text": "לֹא, אֲנִי לֹא מֵעַכּוֹ.",
+          "en": "No, I'm not from Akko.",
           "grammar_notes": []
         },
         {
-          "text": "הִיא מִטּוֹקְיוֹ.",
-          "en": "She's from Tokyo.",
+          "text": "הִיא מֵאֵילַת.",
+          "en": "She's from Eilat.",
           "grammar_notes": []
         },
         {
-          "text": "סָמִי מִבּוֹסְטוֹן? כֵּן.",
-          "en": "Is Sami from Boston? Yes.",
+          "text": "דָּנִי מִטְּבֶרְיָה? כֵּן.",
+          "en": "Is Dani from Tiberias? Yes.",
           "grammar_notes": []
         },
         {
-          "text": "זֶה מִמָּארִי.",
-          "en": "This is from Mari.",
+          "text": "זֶה מִמָּאיָה.",
+          "en": "This is from Maya.",
           "grammar_notes": []
         }
       ]
@@ -59,8 +59,8 @@
           ]
         },
         {
-          "text": "הוּא טוֹב מִג'וֹן?",
-          "en": "Is he better than John?",
+          "text": "הוּא טוֹב מֵעִידּוֹ?",
+          "en": "Is he better than Ido?",
           "grammar_notes": []
         }
       ]

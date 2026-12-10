@@ -13,49 +13,49 @@
       "pos": "ADP",
       "sentences": [
         {
-          "text": "אֲנִי עִם תּוֹם.",
-          "en": "I'm with Tom.",
+          "text": "אֲנִי עִם יוֹסִי.",
+          "en": "I'm with Yossi.",
           "grammar_notes": []
         },
         {
-          "text": "אַתָּה עִם מַייק?",
-          "en": "Are you with Mike? (to a man)",
+          "text": "אַתָּה עִם יוֹסִי?",
+          "en": "Are you with Yossi? (to a man)",
           "grammar_notes": []
         },
         {
-          "text": "הִיא עִם סָמִי בְּרוֹמָא.",
-          "en": "She's with Sami in Rome.",
+          "text": "הִיא עִם דָּנִי בְּעַכּוֹ.",
+          "en": "She's with Dani in Akko.",
           "grammar_notes": []
         },
         {
-          "text": "מַייק הָיָה עִם זִירִי בְּלוֹנְדּוֹן.",
-          "en": "Mike was with Ziri in London.",
+          "text": "יוֹסִי הָיָה עִם עִידּוֹ בְּחֵיפָה.",
+          "en": "Yossi was with Ido in Haifa.",
           "grammar_notes": []
         },
         {
-          "text": "אַתְּ עִם בּוֹב?",
-          "en": "Are you with Bob? (to a woman)",
+          "text": "אַתְּ עִם דָּנִי?",
+          "en": "Are you with Dani? (to a woman)",
           "grammar_notes": []
         },
         {
-          "text": "הֵם עִם סָמִי.",
-          "en": "They're with Sami.",
+          "text": "הֵם עִם דָּנִי.",
+          "en": "They're with Dani.",
           "grammar_notes": [],
           "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
-          "text": "אֵינֶנִּי עִם תּוֹם.",
-          "en": "I am not with Tom. (formal)",
+          "text": "אֵינֶנִּי עִם יוֹסִי.",
+          "en": "I am not with Yossi. (formal)",
           "grammar_notes": []
         },
         {
-          "text": "הוּא לֹא עִם זִירִי יוֹתֵר.",
-          "en": "He's not with Ziri anymore.",
+          "text": "הוּא לֹא עִם עִידּוֹ יוֹתֵר.",
+          "en": "He's not with Ido anymore.",
           "grammar_notes": []
         },
         {
-          "text": "טוֹב לִי עִם זִירִי.",
-          "en": "I'm happy with Ziri.",
+          "text": "טוֹב לִי עִם עִידּוֹ.",
+          "en": "I'm happy with Ido.",
           "grammar_notes": []
         }
       ]

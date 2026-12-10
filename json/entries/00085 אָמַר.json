@@ -31,15 +31,15 @@
           "grammar_notes": []
         },
         {
-          "text": "דָּן אָמַר שֶׁהוּא לֹא יָכוֹל.",
-          "en": "Dan said he couldn't.",
+          "text": "דָּנִי אָמַר שֶׁהוּא לֹא יָכוֹל.",
+          "en": "Dani said he couldn't.",
           "grammar_notes": [
             "reported_speech.tense"
           ]
         },
         {
-          "text": "בִּיל אָמַר שֶׁזֶּה טוֹב מְאוֹד.",
-          "en": "Bill said it was very good.",
+          "text": "יוֹסִי אָמַר שֶׁזֶּה טוֹב מְאוֹד.",
+          "en": "Yossi said it was very good.",
           "grammar_notes": []
         },
         {
@@ -73,8 +73,8 @@
           "grammar_notes": []
         },
         {
-          "text": "גֶ'ק אָמַר לִי שֶׁהוּא בַּבַּיִת.",
-          "en": "Jack told me he was at home.",
+          "text": "יוֹסִי אָמַר לִי שֶׁהוּא בַּבַּיִת.",
+          "en": "Yossi told me he was at home.",
           "grammar_notes": []
         }
       ]

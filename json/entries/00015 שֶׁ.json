@@ -13,20 +13,20 @@
       "pos": "SCONJ",
       "sentences": [
         {
-          "text": "טוֹב שֶׁאַתָּה בְּלוֹנְדּוֹן.",
-          "en": "It's good that you're in London. (to a man)",
+          "text": "טוֹב שֶׁאַתָּה בְּחֵיפָה.",
+          "en": "It's good that you're in Haifa. (to a man)",
           "grammar_notes": [
             "prefix.she"
           ]
         },
         {
-          "text": "זֶה טוֹב שֶׁהוּא בְּרוֹמָא.",
-          "en": "It's good that he's in Rome.",
+          "text": "זֶה טוֹב שֶׁהוּא בְּעַכּוֹ.",
+          "en": "It's good that he's in Akko.",
           "grammar_notes": []
         },
         {
-          "text": "זֶה לֹא טוֹב שֶׁהִיא בְּטוֹקְיוֹ.",
-          "en": "It's not good that she's in Tokyo.",
+          "text": "זֶה לֹא טוֹב שֶׁהִיא בְּאֵילַת.",
+          "en": "It's not good that she's in Eilat.",
           "grammar_notes": []
         },
         {
@@ -47,8 +47,8 @@
           "grammar_notes": []
         },
         {
-          "text": "מָה שֶׁטּוֹב לְג'וֹן, טוֹב לְסָמִי.",
-          "en": "What's good for John is good for Sami.",
+          "text": "מָה שֶׁטּוֹב לְעִידּוֹ, טוֹב לְדָנִי.",
+          "en": "What's good for Ido is good for Dani.",
           "grammar_notes": []
         }
       ]

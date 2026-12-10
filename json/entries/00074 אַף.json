@@ -52,8 +52,8 @@
       "pos": "DET",
       "sentences": [
         {
-          "text": "אַף פַּעַם לֹא הָיִיתִי בְּטוֹקְיוֹ.",
-          "en": "I've never been to Tokyo.",
+          "text": "אַף פַּעַם לֹא הָיִיתִי בְּאֵילַת.",
+          "en": "I've never been to Eilat.",
           "grammar_notes": []
         },
         {
@@ -67,8 +67,8 @@
           "grammar_notes": []
         },
         {
-          "text": "בֶּטִי אַף פַּעַם לֹא הָיְיתָה בְּרוֹמָא.",
-          "en": "Betty has never been to Rome.",
+          "text": "לִיאַת אַף פַּעַם לֹא הָיְיתָה בְּעַכּוֹ.",
+          "en": "Liat has never been to Akko.",
           "grammar_notes": []
         },
         {

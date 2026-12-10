@@ -14,8 +14,8 @@
       "morph": "3rd person masculine singular",
       "sentences": [
         {
-          "text": "הוּא מַייק.",
-          "en": "He's Mike.",
+          "text": "הוּא יוֹסִי.",
+          "en": "He's Yossi.",
           "grammar_notes": []
         },
         {
@@ -24,13 +24,13 @@
           "grammar_notes": []
         },
         {
-          "text": "הוּא לֹא ג'וֹן.",
-          "en": "He's not John.",
+          "text": "הוּא לֹא עִידּוֹ.",
+          "en": "He's not Ido.",
           "grammar_notes": []
         },
         {
-          "text": "הוּא ג'וֹן? כֵּן.",
-          "en": "Is he John? Yes.",
+          "text": "הוּא עִידּוֹ? כֵּן.",
+          "en": "Is he Ido? Yes.",
           "grammar_notes": []
         },
         {

@@ -14,20 +14,20 @@
       "morph": "1st person singular",
       "sentences": [
         {
-          "text": "אֲנִי מַייק.",
-          "en": "I'm Mike.",
+          "text": "אֲנִי יוֹסִי.",
+          "en": "I'm Yossi.",
           "grammar_notes": [
             "present.no_copula"
           ]
         },
         {
-          "text": "אֲנִי אַן.",
-          "en": "I'm Ann.",
+          "text": "אֲנִי רוֹנִית.",
+          "en": "I'm Ronit.",
           "grammar_notes": []
         },
         {
-          "text": "אֲנִי זִירִי.",
-          "en": "I'm Ziri.",
+          "text": "אֲנִי עִידּוֹ.",
+          "en": "I'm Ido.",
           "grammar_notes": []
         }
       ]

@@ -14,35 +14,35 @@
       "morph": "1st person plural",
       "sentences": [
         {
-          "text": "אָנוּ בְּלוֹנְדּוֹן.",
-          "en": "We are in London.",
+          "text": "אָנוּ בְּחֵיפָה.",
+          "en": "We are in Haifa.",
           "grammar_notes": [
             "pronoun.anu"
           ]
         },
         {
-          "text": "אָנוּ מֵרוֹמָא.",
-          "en": "We are from Rome.",
+          "text": "אָנוּ מֵעַכּוֹ.",
+          "en": "We are from Akko.",
           "grammar_notes": []
         },
         {
-          "text": "אָנוּ עִם תּוֹם.",
-          "en": "We are with Tom.",
+          "text": "אָנוּ עִם יוֹסִי.",
+          "en": "We are with Yossi.",
           "grammar_notes": []
         },
         {
-          "text": "אָנוּ לֹא מִלּוֹנְדּוֹן.",
-          "en": "We are not from London.",
+          "text": "אָנוּ לֹא מֵחֵיפָה.",
+          "en": "We are not from Haifa.",
           "grammar_notes": []
         },
         {
-          "text": "טוֹב שֶׁאָנוּ בְּרוֹמָא.",
-          "en": "It's good that we're in Rome.",
+          "text": "טוֹב שֶׁאָנוּ בְּעַכּוֹ.",
+          "en": "It's good that we're in Akko.",
           "grammar_notes": []
         },
         {
-          "text": "אָנוּ עִם זִירִי בְּטוֹקְיוֹ.",
-          "en": "We are with Ziri in Tokyo.",
+          "text": "אָנוּ עִם עִידּוֹ בְּאֵילַת.",
+          "en": "We are with Ido in Eilat.",
           "grammar_notes": []
         }
       ]

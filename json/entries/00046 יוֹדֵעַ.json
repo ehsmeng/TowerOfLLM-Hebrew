@@ -46,8 +46,8 @@
           "grammar_notes": []
         },
         {
-          "text": "טוֹם לֹא יוֹדֵעַ כַּמָּה זֶה.",
-          "en": "Tom doesn't know how much it is.",
+          "text": "יוֹסִי לֹא יוֹדֵעַ כַּמָּה זֶה.",
+          "en": "Yossi doesn't know how much it is.",
           "grammar_notes": []
         },
         {
@@ -56,13 +56,13 @@
           "grammar_notes": []
         },
         {
-          "text": "אַתָּה יוֹדֵעַ אִם הוּא בְּבֶרְלִין?",
-          "en": "Do you know whether he's in Berlin? (to a man)",
+          "text": "אַתָּה יוֹדֵעַ אִם הוּא בִּנְתַנְיָה?",
+          "en": "Do you know whether he's in Netanya? (to a man)",
           "grammar_notes": []
         },
         {
-          "text": "בּוֹב יוֹדֵעַ שֶׁאֵין זְמַן.",
-          "en": "Bob knows there's no time.",
+          "text": "דָּנִי יוֹדֵעַ שֶׁאֵין זְמַן.",
+          "en": "Dani knows there's no time.",
           "grammar_notes": []
         }
       ]
@@ -84,8 +84,8 @@
           "grammar_notes": []
         },
         {
-          "text": "טוֹם יוֹדֵעַ לַעֲשׂוֹת אֶת זֶה טוֹב מְאוֹד.",
-          "en": "Tom knows how to do it very well.",
+          "text": "יוֹסִי יוֹדֵעַ לַעֲשׂוֹת אֶת זֶה טוֹב מְאוֹד.",
+          "en": "Yossi knows how to do it very well.",
           "grammar_notes": []
         }
       ]

@@ -13,35 +13,35 @@
       "pos": "ADP",
       "sentences": [
         {
-          "text": "זֶה שֶׁל דָּן.",
-          "en": "This is Dan's.",
+          "text": "זֶה שֶׁל דָּנִי.",
+          "en": "This is Dani's.",
           "grammar_notes": [
             "possession.shel"
           ]
         },
         {
-          "text": "זֶה שֶׁל תּוֹם?",
-          "en": "Is this Tom's?",
+          "text": "זֶה שֶׁל יוֹסִי?",
+          "en": "Is this Yossi's?",
           "grammar_notes": []
         },
         {
-          "text": "לֹא, זֶה לֹא שֶׁל תּוֹם, זֶה שֶׁל טוֹנִי.",
-          "en": "No, it's not Tom's, it's Tony's.",
+          "text": "לֹא, זֶה לֹא שֶׁל יוֹסִי, זֶה שֶׁל עִידּוֹ.",
+          "en": "No, it's not Yossi's, it's Ido's.",
           "grammar_notes": []
         },
         {
-          "text": "כׇּל זֶה שֶׁל מַייק.",
-          "en": "All of this is Mike's.",
+          "text": "כׇּל זֶה שֶׁל יוֹסִי.",
+          "en": "All of this is Yossi's.",
           "grammar_notes": []
         },
         {
-          "text": "זֶה שֶׁל דָּן, וְזֶה שֶׁל טוֹנִי.",
-          "en": "This is Dan's, and this is Tony's.",
+          "text": "זֶה שֶׁל דָּנִי, וְזֶה שֶׁל עִידּוֹ.",
+          "en": "This is Dani's, and this is Ido's.",
           "grammar_notes": []
         },
         {
-          "text": "זֶה לֹא שֶׁל תּוֹם.",
-          "en": "This isn't Tom's.",
+          "text": "זֶה לֹא שֶׁל יוֹסִי.",
+          "en": "This isn't Yossi's.",
           "grammar_notes": [],
           "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }

@@ -25,8 +25,8 @@
           "grammar_notes": []
         },
         {
-          "text": "אֲנִי לֹא ג'וֹן.",
-          "en": "I'm not John.",
+          "text": "אֲנִי לֹא עִידּוֹ.",
+          "en": "I'm not Ido.",
           "grammar_notes": []
         },
         {
@@ -35,8 +35,8 @@
           "grammar_notes": []
         },
         {
-          "text": "זֶה לֹא זִירִי?",
-          "en": "Isn't that Ziri?",
+          "text": "זֶה לֹא עִידּוֹ?",
+          "en": "Isn't that Ido?",
           "grammar_notes": [],
           "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
@@ -48,8 +48,8 @@
       "pos": "INTJ",
       "sentences": [
         {
-          "text": "לֹא, אֲנִי לֹא מַייק.",
-          "en": "No, I'm not Mike.",
+          "text": "לֹא, אֲנִי לֹא יוֹסִי.",
+          "en": "No, I'm not Yossi.",
           "grammar_notes": []
         },
         {

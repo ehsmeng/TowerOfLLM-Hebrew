@@ -14,20 +14,20 @@
       "morph": "feminine singular",
       "sentences": [
         {
-          "text": "זֹאת שֶׁל דָּן?",
-          "en": "Is this one Dan's?",
+          "text": "זֹאת שֶׁל דָּנִי?",
+          "en": "Is this one Dani's?",
           "grammar_notes": [
             "demonstrative.gender"
           ]
         },
         {
-          "text": "לֹא, זֹאת שֶׁל טוֹנִי.",
-          "en": "No, this one is Tony's.",
+          "text": "לֹא, זֹאת שֶׁל עִידּוֹ.",
+          "en": "No, this one is Ido's.",
           "grammar_notes": []
         },
         {
-          "text": "וְזֹאת? שֶׁל דָּן?",
-          "en": "And this one? Dan's?",
+          "text": "וְזֹאת? שֶׁל דָּנִי?",
+          "en": "And this one? Dani's?",
           "grammar_notes": [],
           "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
@@ -42,8 +42,8 @@
           "grammar_notes": []
         },
         {
-          "text": "זֹאת מִלּוֹנְדּוֹן, וְזֹאת מֵרוֹמָא.",
-          "en": "This one's from London, and this one's from Rome.",
+          "text": "זֹאת מֵחֵיפָה, וְזֹאת מֵעַכּוֹ.",
+          "en": "This one's from Haifa, and this one's from Akko.",
           "grammar_notes": []
         }
       ]

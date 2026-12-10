@@ -34,8 +34,8 @@
           "grammar_notes": []
         },
         {
-          "text": "אֲנַחְנוּ בְּפָרִיז עַכְשָׁיו.",
-          "en": "We're in Paris now.",
+          "text": "אֲנַחְנוּ בִּירוּשָׁלַיִם עַכְשָׁיו.",
+          "en": "We're in Jerusalem now.",
           "grammar_notes": []
         },
         {
@@ -44,20 +44,20 @@
           "grammar_notes": []
         },
         {
-          "text": "אֲנַחְנוּ עִם קֵייט.",
-          "en": "We're with Kate.",
+          "text": "אֲנַחְנוּ עִם רוֹנִית.",
+          "en": "We're with Ronit.",
           "grammar_notes": []
         },
         {
-          "text": "אַתֶּם בַּבַּיִת, וַאֲנַחְנוּ בְּרוֹמָא.",
-          "en": "You (all) are at home, and we're in Rome.",
+          "text": "אַתֶּם בַּבַּיִת, וַאֲנַחְנוּ בְּעַכּוֹ.",
+          "en": "You (all) are at home, and we're in Akko.",
           "grammar_notes": [
             "prefix.ve_hataf"
           ]
         },
         {
-          "text": "כְּשֶׁאֲנַחְנוּ בְּלוֹנְדּוֹן, טוֹב לָנוּ.",
-          "en": "When we're in London, we're happy.",
+          "text": "כְּשֶׁאֲנַחְנוּ בְּחֵיפָה, טוֹב לָנוּ.",
+          "en": "When we're in Haifa, we're happy.",
           "grammar_notes": []
         },
         {

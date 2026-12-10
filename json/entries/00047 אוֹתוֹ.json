@@ -26,8 +26,8 @@
           "grammar_notes": []
         },
         {
-          "text": "טוֹם לֹא רוֹצֶה אוֹתוֹ.",
-          "en": "Tom doesn't want it.",
+          "text": "יוֹסִי לֹא רוֹצֶה אוֹתוֹ.",
+          "en": "Yossi doesn't want it.",
           "grammar_notes": []
         },
         {
@@ -54,15 +54,15 @@
       "morph": "masculine singular",
       "sentences": [
         {
-          "text": "בְּאוֹתוֹ זְמַן הָיִיתִי בְּלוֹנְדּוֹן.",
-          "en": "At that time I was in London.",
+          "text": "בְּאוֹתוֹ זְמַן הָיִיתִי בְּחֵיפָה.",
+          "en": "At that time I was in Haifa.",
           "grammar_notes": [
             "same.oto"
           ]
         },
         {
-          "text": "בְּאוֹתוֹ זְמַן הוּא הָיָה עִם מָארִי.",
-          "en": "At that time he was with Marie.",
+          "text": "בְּאוֹתוֹ זְמַן הוּא הָיָה עִם מָאיָה.",
+          "en": "At that time he was with Maya.",
           "grammar_notes": []
         }
       ]

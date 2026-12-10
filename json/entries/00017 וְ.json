@@ -13,15 +13,15 @@
       "pos": "CCONJ",
       "sentences": [
         {
-          "text": "ג'וֹן וּמָארִי בְּרוֹמָא.",
-          "en": "John and Mari are in Rome.",
+          "text": "עִידּוֹ וּמָאיָה בְּעַכּוֹ.",
+          "en": "Ido and Maya are in Akko.",
           "grammar_notes": [
             "prefix.ve"
           ]
         },
         {
-          "text": "הוּא וְהִיא מִלּוֹנְדּוֹן.",
-          "en": "He and she are from London.",
+          "text": "הוּא וְהִיא מֵחֵיפָה.",
+          "en": "He and she are from Haifa.",
           "grammar_notes": []
         },
         {
@@ -30,13 +30,13 @@
           "grammar_notes": []
         },
         {
-          "text": "וְהִיא? הִיא מִטּוֹקְיוֹ.",
-          "en": "And her? She's from Tokyo.",
+          "text": "וְהִיא? הִיא מֵאֵילַת.",
+          "en": "And her? She's from Eilat.",
           "grammar_notes": []
         },
         {
-          "text": "הוּא מִלּוֹנְדּוֹן, וְהִיא מִפָּרִיז.",
-          "en": "He's from London, and she's from Paris.",
+          "text": "הוּא מֵחֵיפָה, וְהִיא מִירוּשָׁלַיִם.",
+          "en": "He's from Haifa, and she's from Jerusalem.",
           "grammar_notes": []
         },
         {
@@ -45,8 +45,8 @@
           "grammar_notes": []
         },
         {
-          "text": "פָאדִיל וְיָאנִי מִבּוֹסְטוֹן?",
-          "en": "Are Fadil and Yani from Boston?",
+          "text": "יוֹסִי וְדָנִי מִטְּבֶרְיָה?",
+          "en": "Are Yossi and Dani from Tiberias?",
           "grammar_notes": []
         }
       ]

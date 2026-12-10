@@ -14,8 +14,8 @@
       "morph": "present, masculine singular",
       "sentences": [
         {
-          "text": "אֲנִי אוֹהֵב אֶת מֶרִי.",
-          "en": "I love Mary. (man speaking)",
+          "text": "אֲנִי אוֹהֵב אֶת מָאיָה.",
+          "en": "I love Maya. (man speaking)",
           "grammar_notes": []
         },
         {
@@ -39,8 +39,8 @@
           "grammar_notes": []
         },
         {
-          "text": "בִּיל אוֹהֵב אֶת רוֹמָא.",
-          "en": "Bill loves Rome.",
+          "text": "יוֹסִי אוֹהֵב אֶת עַכּוֹ.",
+          "en": "Yossi loves Akko.",
           "grammar_notes": []
         },
         {
@@ -54,8 +54,8 @@
           "grammar_notes": []
         },
         {
-          "text": "מַרְקוֹ אוֹהֵב אֶת הַבַּיִת שֶׁלּוֹ.",
-          "en": "Marco loves his house.",
+          "text": "עִידּוֹ אוֹהֵב אֶת הַבַּיִת שֶׁלּוֹ.",
+          "en": "Ido loves his house.",
           "grammar_notes": []
         }
       ]
@@ -77,8 +77,8 @@
           "grammar_notes": []
         },
         {
-          "text": "הוּא אוֹהֵב לִהְיוֹת עִם ג'וּדִי.",
-          "en": "He likes being with Judy.",
+          "text": "הוּא אוֹהֵב לִהְיוֹת עִם רוֹנִית.",
+          "en": "He likes being with Ronit.",
           "grammar_notes": []
         }
       ]

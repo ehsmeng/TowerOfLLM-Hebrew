@@ -46,8 +46,8 @@
       "pos": "ADV",
       "sentences": [
         {
-          "text": "פַּעַם הָיִיתִי בְּרוֹמָא.",
-          "en": "I was in Rome once.",
+          "text": "פַּעַם הָיִיתִי בְּעַכּוֹ.",
+          "en": "I was in Akko once.",
           "grammar_notes": []
         },
         {
@@ -56,13 +56,13 @@
           "grammar_notes": []
         },
         {
-          "text": "פַּעַם הָיָה לוֹ בַּיִת בְּבוֹסְטוֹן.",
-          "en": "He once had a house in Boston.",
+          "text": "פַּעַם הָיָה לוֹ בַּיִת בִּטְבֶרְיָה.",
+          "en": "He once had a house in Tiberias.",
           "grammar_notes": []
         },
         {
-          "text": "הַאִם הוּא הָיָה פַּעַם בְּפָרִיז?",
-          "en": "Has he ever been to Paris?",
+          "text": "הַאִם הוּא הָיָה פַּעַם בִּירוּשָׁלַיִם?",
+          "en": "Has he ever been to Jerusalem?",
           "grammar_notes": []
         }
       ]

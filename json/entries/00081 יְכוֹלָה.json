@@ -29,8 +29,8 @@
           "grammar_notes": []
         },
         {
-          "text": "קֵייט לֹא יְכוֹלָה הַיּוֹם.",
-          "en": "Kate can't today.",
+          "text": "רוֹנִית לֹא יְכוֹלָה הַיּוֹם.",
+          "en": "Ronit can't today.",
           "grammar_notes": []
         },
         {
@@ -67,8 +67,8 @@
       "morph": "present, feminine singular",
       "sentences": [
         {
-          "text": "זֹאת יְכוֹלָה לִהְיוֹת קֵייט.",
-          "en": "That could be Kate.",
+          "text": "זֹאת יְכוֹלָה לִהְיוֹת רוֹנִית.",
+          "en": "That could be Ronit.",
           "grammar_notes": [],
           "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
@@ -79,8 +79,8 @@
           "notes": "added by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
-          "text": "זֹאת לֹא יְכוֹלָה לִהְיוֹת קֵייט!",
-          "en": "That can't be Kate!",
+          "text": "זֹאת לֹא יְכוֹלָה לִהְיוֹת רוֹנִית!",
+          "en": "That can't be Ronit!",
           "grammar_notes": [],
           "notes": "added by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
