@@ -38,10 +38,10 @@
           "grammar_notes": []
         },
         {
-          "text": "הֵם עִם סָאמִי.",
-          "en": "They're with Sammy.",
+          "text": "הֵם עִם סָמִי.",
+          "en": "They're with Sami.",
           "grammar_notes": [],
-          "review": "The name is spelled סָאמִי ('Sammy') here but סָמִי ('Sami') everywhere else, which will confuse learners; use סָמִי / 'Sami' consistently."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "אֵינֶנִּי עִם תּוֹם.",
