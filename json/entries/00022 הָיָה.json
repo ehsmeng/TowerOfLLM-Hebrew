@@ -56,10 +56,10 @@
           "grammar_notes": []
         },
         {
-          "text": "מָה הָיָה?",
-          "en": "What happened?",
+          "text": "מָה זֶה הָיָה?",
+          "en": "What was that?",
           "grammar_notes": [],
-          "review": "מָה הָיָה? 'What happened?' is impersonal and does not illustrate 'he / it was'; it fits better under the 'there was' meaning. Niqqud: the nakdan points מֶה where the text has מָה."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     },
@@ -73,7 +73,6 @@
           "text": "מָה הָיָה בְּטוֹקְיוֹ?",
           "en": "What was there in Tokyo?",
           "grammar_notes": [],
-          "review": "Niqqud: the nakdan points מֶה where the text has מָה.",
           "notes": "Can also mean 'What happened in Tokyo?'"
         }
       ]

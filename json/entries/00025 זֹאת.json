@@ -26,10 +26,10 @@
           "grammar_notes": []
         },
         {
-          "text": "מָה זֹאת?",
-          "en": "What's this?",
+          "text": "וְזֹאת? שֶׁל דָּן?",
+          "en": "And this one? Dan's?",
           "grammar_notes": [],
-          "review": "Pointing at an unknown object, natives say מָה זֶה? regardless of gender, and the course's own note says זֶה is the default. מָה זֹאת? sounds odd out of context; consider replacing it or explaining that it refers to a feminine noun already mentioned."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "זֹאת לִי?",

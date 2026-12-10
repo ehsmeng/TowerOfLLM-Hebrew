@@ -40,10 +40,10 @@
           "grammar_notes": []
         },
         {
-          "text": "זֶה לֹא שֶׁל טוֹם.",
+          "text": "זֶה לֹא שֶׁל תּוֹם.",
           "en": "This isn't Tom's.",
           "grammar_notes": [],
-          "review": "Tom is spelled טוֹם here but תּוֹם elsewhere in the entry and in the concept example; the standard spelling is תּוֹם, so use זֶה לֹא שֶׁל תּוֹם."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     }
