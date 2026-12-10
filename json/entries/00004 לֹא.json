@@ -38,7 +38,7 @@
           "text": "זֶה לֹא קֵייט?",
           "en": "Isn't that Kate?",
           "grammar_notes": [],
-          "review": "Kate is a woman, so the demonstrative should be feminine: זֹאת לֹא קֵייט? Niqqud: the nakdan points קֵיְיט where the text has קֵייט."
+          "review": "Kate is a woman, so the demonstrative should be feminine: זֹאת לֹא קֵייט?"
         }
       ]
     },
@@ -50,8 +50,7 @@
         {
           "text": "לֹא, אֲנִי לֹא מַייק.",
           "en": "No, I'm not Mike.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק."
+          "grammar_notes": []
         },
         {
           "text": "זֶה טוֹב? לֹא.",

@@ -11,13 +11,11 @@
       "examples": [
         {
           "text": "אֲנִי מַייק.",
-          "en": "I'm Mike.",
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק."
+          "en": "I'm Mike."
         },
         {
           "text": "אֲנִי קֵייט.",
-          "en": "I'm Kate.",
-          "review": "Niqqud: the nakdan points קֵיְיט where the text has קֵייט."
+          "en": "I'm Kate."
         },
         {
           "text": "אֲנִי ג'וֹן.",
@@ -62,8 +60,7 @@
         },
         {
           "text": "אֲנִי לֹא מַייק.",
-          "en": "I'm not Mike.",
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק."
+          "en": "I'm not Mike."
         },
         {
           "text": "זֶה לֹא אֲנִי.",
@@ -83,13 +80,11 @@
       "examples": [
         {
           "text": "הוּא מַייק, הִיא אַן.",
-          "en": "He's Mike, she's Ann.",
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק, אָן where the text has אַן."
+          "en": "He's Mike, she's Ann."
         },
         {
           "text": "הִיא קֵייט.",
-          "en": "She's Kate.",
-          "review": "Niqqud: the nakdan points קֵיְיט where the text has קֵייט."
+          "en": "She's Kate."
         },
         {
           "text": "הוּא לֹא ג'וֹן.",
@@ -109,8 +104,7 @@
       "examples": [
         {
           "text": "אַתָּה מַייק?",
-          "en": "Are you Mike? (to a man)",
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק."
+          "en": "Are you Mike? (to a man)"
         },
         {
           "text": "אַתָּה טוֹב.",
@@ -164,8 +158,7 @@
         },
         {
           "text": "מָה יֵשׁ, אַן?",
-          "en": "What's wrong, Ann?",
-          "review": "Niqqud: the nakdan points אָן where the text has אַן."
+          "en": "What's wrong, Ann?"
         },
         {
           "text": "כֵּן, יֵשׁ.",

@@ -18,14 +18,12 @@
           "en": "He's Mike, she's Ann.",
           "grammar_notes": [
             "pronoun.gender"
-          ],
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק, אָן where the text has אַן."
+          ]
         },
         {
           "text": "הִיא קֵייט.",
           "en": "She's Kate.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points קֵיְיט where the text has קֵייט."
+          "grammar_notes": []
         },
         {
           "text": "הִיא זִירִי?",
@@ -35,14 +33,12 @@
         {
           "text": "לֹא, הִיא לֹא אֶמִילִי.",
           "en": "No, she's not Emily.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points אֵמִילִי where the text has אֶמִילִי."
+          "grammar_notes": []
         },
         {
           "text": "כֵּן, הִיא אַן.",
           "en": "Yes, she's Ann.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points אָן where the text has אַן."
+          "grammar_notes": []
         }
       ]
     },

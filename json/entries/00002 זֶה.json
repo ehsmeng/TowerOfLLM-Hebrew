@@ -16,8 +16,7 @@
         {
           "text": "זֶה מַייק.",
           "en": "This is Mike.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points מַיְיק where the text has מַייק."
+          "grammar_notes": []
         },
         {
           "text": "זֶה ג'וֹן?",
@@ -30,7 +29,7 @@
           "text": "זֶה קֵייט.",
           "en": "This is Kate.",
           "grammar_notes": [],
-          "review": "Kate is a woman, so the demonstrative should be feminine: זֹאת קֵייט (זֶה here is only colloquial and a bad model for learners). Niqqud: the nakdan points קֵיְיט where the text has קֵייט."
+          "review": "Kate is a woman, so the demonstrative should be feminine: זֹאת קֵייט (זֶה here is only colloquial and a bad model for learners)."
         }
       ]
     },
@@ -47,8 +46,7 @@
         {
           "text": "זֶה אֲנִי, אֶמִילִי.",
           "en": "It's me, Emily.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points אֵמִילִי where the text has אֶמִילִי."
+          "grammar_notes": []
         }
       ]
     }
