@@ -30,10 +30,10 @@
           "grammar_notes": []
         },
         {
-          "text": "יֵשׁ לוֹ הַרְבֵּה יוֹתֵר זְמַן.",
-          "en": "He has much more time.",
+          "text": "אֵין לוֹ הַרְבֵּה זְמַן.",
+          "en": "He doesn't have much time.",
           "grammar_notes": [],
-          "review": "Here הַרְבֵּה modifies יוֹתֵר ('much more'), not a noun. This sentence belongs under the second meaning ('much (+ יוֹתֵר)'), not under 'a lot of (before a noun)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     },

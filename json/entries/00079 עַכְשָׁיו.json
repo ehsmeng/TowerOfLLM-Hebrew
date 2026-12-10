@@ -54,9 +54,9 @@
         },
         {
           "text": "אַתָּה יָכוֹל עַכְשָׁיו?",
-          "en": "Can you now? (to a man)",
+          "en": "Can you do it now? (to a man)",
           "grammar_notes": [],
-          "review": "'Can you now?' is unnatural English. The Hebrew means 'Are you free now? / Can you (do it) now?'; suggested: 'Can you (do it) now? (to a man)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "מֵעַכְשָׁיו זֶה שֶׁלְּךָ.",
