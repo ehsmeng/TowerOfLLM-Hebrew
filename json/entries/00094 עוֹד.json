@@ -25,10 +25,10 @@
           "grammar_notes": []
         },
         {
-          "text": "יֵשׁ לָנוּ עוֹד זְמַן.",
-          "en": "We have more time.",
+          "text": "אֲנִי צָרִיךְ עוֹד זְמַן.",
+          "en": "I need more time. (man speaking)",
           "grammar_notes": [],
-          "review": "יֵשׁ לָנוּ עוֹד זְמַן is most naturally read as 'We still have time', which belongs to the 'still' meaning; the translation 'We have more time' misses this nuance. Suggest 'We still have time / We have more time.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "אֲנִי צָרִיךְ עוֹד סֵפֶר.",

@@ -33,10 +33,10 @@
           "grammar_notes": []
         },
         {
-          "text": "אַתָּה רוֹצֶה לָלֶכֶת אוֹ לִהְיוֹת פֹּה?",
-          "en": "Do you want to go or stay here? (to a man)",
+          "text": "אַתָּה רוֹצֶה לָלֶכֶת אוֹ לֹא?",
+          "en": "Do you want to go or not? (to a man)",
           "grammar_notes": [],
-          "review": "Wanting 'לִהְיוֹת פֹּה' as the opposite of לָלֶכֶת is slightly unidiomatic (natives say לְהִישָּׁאֵר), and the English 'stay' hides the literal 'be here'. Suggest translating 'Do you want to go or (to) be here?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "הִיא בַּבַּיִת אוֹ בְּבֵית הַסֵּפֶר?",

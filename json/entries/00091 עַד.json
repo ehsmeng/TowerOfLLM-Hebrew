@@ -40,10 +40,10 @@
           "grammar_notes": []
         },
         {
-          "text": "אַתָּה יוֹדֵעַ עַד כַּמָּה אֲנִי אוֹהֵב אוֹתְךָ?",
-          "en": "Do you know how much I love you? (to a man)",
+          "text": "עַד אֵיפֹה?",
+          "en": "How far? (lit. up to where?)",
           "grammar_notes": [],
-          "review": "עַד כַּמָּה means 'to what extent / how much', a degree sense, not time or place as the meaning's gloss says; either move this sentence or widen the gloss to include extent."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     },
