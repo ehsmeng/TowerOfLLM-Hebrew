@@ -24,16 +24,10 @@
           "grammar_notes": []
         },
         {
-          "text": "מַייק טוֹב.",
-          "en": "Mike is good.",
-          "grammar_notes": [],
-          "review": "מַייק טוֹב. is an odd standalone statement in Hebrew; it only works in a context such as judging someone's skill or character."
-        },
-        {
           "text": "אֲנִי טוֹב.",
-          "en": "I'm good.",
+          "en": "I'm good (a good person).",
           "grammar_notes": [],
-          "review": "אֲנִי טוֹב means 'I'm a good person / I'm good at it', not the English 'I'm fine' (that is אֲנִי בְּסֵדֶר); the translation 'I'm good' misleads learners, so clarify it, e.g. 'I'm good (a good person).'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     },

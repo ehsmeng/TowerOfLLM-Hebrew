@@ -38,10 +38,10 @@
           "grammar_notes": []
         },
         {
-          "text": "כֵּן? זֶה לֹא טוֹב?",
-          "en": "Yes? It's not good?",
+          "text": "כֵּן, זֶה לֹא טוֹב.",
+          "en": "Yes, that's not good.",
           "grammar_notes": [],
-          "review": "כֵּן? זֶה לֹא טוֹב? is an unnatural exchange with no clear context, and it does not show כֵּן as 'yes'; consider replacing it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     }

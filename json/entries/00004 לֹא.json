@@ -35,10 +35,10 @@
           "grammar_notes": []
         },
         {
-          "text": "זֶה לֹא קֵייט?",
-          "en": "Isn't that Kate?",
+          "text": "זֶה לֹא זִירִי?",
+          "en": "Isn't that Ziri?",
           "grammar_notes": [],
-          "review": "Kate is a woman, so the demonstrative should be feminine: זֹאת לֹא קֵייט?"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     },

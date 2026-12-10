@@ -14,12 +14,12 @@
       "morph": "existential, present",
       "sentences": [
         {
-          "text": "מָה יֵשׁ?",
-          "en": "What's up? / What's the matter?",
+          "text": "יֵשׁ? כֵּן, יֵשׁ.",
+          "en": "Is there any? Yes, there is.",
           "grammar_notes": [
             "yesh.existential"
           ],
-          "review": "The idiom מָה יֵשׁ? does not really show the existential 'there is' meaning that the yesh.existential note teaches; the note would fit better on a sentence like כֵּן, יֵשׁ."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "מָה יֵשׁ, מַייק?",
@@ -27,10 +27,10 @@
           "grammar_notes": []
         },
         {
-          "text": "מָה יֵשׁ? אַתָּה לֹא טוֹב?",
-          "en": "What's wrong? Aren't you well?",
+          "text": "מָה יֵשׁ? זֶה לֹא טוֹב?",
+          "en": "What's wrong? Isn't it good?",
           "grammar_notes": [],
-          "review": "אַתָּה לֹא טוֹב? means 'You're not good?', not 'Aren't you well?' (that would be לֹא טוֹב לְךָ? or אַתָּה לֹא מַרְגִּישׁ טוֹב?); fix the translation or the sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "כֵּן, יֵשׁ.",

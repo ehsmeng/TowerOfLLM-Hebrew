@@ -26,10 +26,10 @@
           ]
         },
         {
-          "text": "זֶה קֵייט.",
-          "en": "This is Kate.",
+          "text": "זֶה זִירִי.",
+          "en": "This is Ziri.",
           "grammar_notes": [],
-          "review": "Kate is a woman, so the demonstrative should be feminine: זֹאת קֵייט (זֶה here is only colloquial and a bad model for learners)."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         }
       ]
     },
