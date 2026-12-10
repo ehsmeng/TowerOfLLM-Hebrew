@@ -42,9 +42,9 @@
         },
         {
           "text": "אֲנִי הָיִיתִי עִם מָארִי.",
-          "en": "I was the one with Marie.",
+          "en": "I was with Marie.",
           "grammar_notes": [],
-          "review": "Adding אֲנִי before הָיִיתִי gives only optional, mild emphasis, so 'I was the one with Marie' over-reads the sentence and may mislead learners; translate it as 'I was with Marie.' (or 'I was with Marie' with stress on I)."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-10)"
         },
         {
           "text": "הָיִיתִי צָרִיךְ לַעֲשׂוֹת אֶת זֶה.",
