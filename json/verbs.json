@@ -1,0 +1,4349 @@
+{
+  "schema_version": 1,
+  "language": "he",
+  "verbs": [
+    {
+      "base": "הָיָה",
+      "translation": "to be",
+      "total_count": 18603,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "הָיִיתִי",
+            "אַתָּה": "הָיִיתָ",
+            "אַתְּ": "הָיִית",
+            "הוּא": "הָיָה",
+            "הִיא": "הָיְיתָה",
+            "אֲנַחְנוּ": "הָיִינוּ",
+            "אַתֶּם": "הֱיִיתֶם",
+            "אַתֶּן": "הֱיִיתֶן",
+            "הֵם": "הָיוּ",
+            "הֵן": "הָיוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "הָיִיתִי בְּחֵיפָה אֶתְמוֹל.",
+              "en": "I was in Haifa yesterday."
+            },
+            "אַתָּה": {
+              "text": "הָיִיתָ בַּבַּיִת כָּל הַיּוֹם?",
+              "en": "Were you (to a man) home all day?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ הָיִית מְאוֹד עֲיֵפָה.",
+              "en": "You (to a woman) were very tired."
+            },
+            "הוּא": {
+              "text": "דָּנִי הָיָה חוֹלֶה בַּשָּׁבוּעַ שֶׁעָבַר.",
+              "en": "Dani was sick last week."
+            },
+            "הִיא": {
+              "text": "רוֹנִית הָיְיתָה מוֹרָה בְּאֵילַת.",
+              "en": "Ronit was a teacher in Eilat."
+            },
+            "אֲנַחְנוּ": {
+              "text": "הָיִינוּ חֲבֵרִים טוֹבִים בַּצָּבָא.",
+              "en": "We were good friends in the army."
+            },
+            "אַתֶּם": {
+              "text": "הֱיִיתֶם בִּירוּשָׁלַיִם בַּקַּיִץ?",
+              "en": "Were you (plural) in Jerusalem in the summer?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן הֱיִיתֶן מַמָּשׁ נֶהְדָּרוֹת הָעֶרֶב.",
+              "en": "You (women) were really wonderful tonight."
+            },
+            "הֵם": {
+              "text": "הַיְּלָדִים הָיוּ שְׂמֵחִים בַּמְּסִיבָּה.",
+              "en": "The kids were happy at the party."
+            },
+            "הֵן": {
+              "text": "הַחֲנוּיוֹת הָיוּ סְגוּרוֹת בְּשַׁבָּת.",
+              "en": "The shops were closed on Saturday."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present; literary: \"is, exists\")",
+          "forms": {
+            "אֲנִי": "הוֹוֶה / הוֹוָה",
+            "אַתָּה": "הוֹוֶה",
+            "אַתְּ": "הוֹוָה",
+            "הוּא": "הוֹוֶה",
+            "הִיא": "הוֹוָה",
+            "אֲנַחְנוּ": "הוֹוִים / הוֹווֹת",
+            "אַתֶּם": "הוֹוִים",
+            "אַתֶּן": "הוֹווֹת",
+            "הֵם": "הוֹוִים",
+            "הֵן": "הוֹווֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי הוֹוָה וְאֶהְיֶה לְעוֹלָם.",
+              "en": "I (a woman) exist and will exist forever."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה הָיִיתָ, וְאַתָּה הוֹוֶה.",
+              "en": "You (to a man) were, and you still are."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ הוֹוָה עִמָּנוּ גַּם הַיּוֹם.",
+              "en": "You (to a woman) are present with us today too."
+            },
+            "הוּא": {
+              "text": "הוּא הוֹוֶה בְּכָל מָקוֹם.",
+              "en": "He is present everywhere."
+            },
+            "הִיא": {
+              "text": "הָאַהֲבָה הָיְיתָה, וְהִיא הוֹוָה עַד הַיּוֹם.",
+              "en": "The love was, and it still exists today."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ הָיִינוּ, הוֹוִים וְנִהְיֶה.",
+              "en": "We were, we are, and we will be."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם הוֹוִים בְּלִבֵּנוּ תָּמִיד.",
+              "en": "You (plural) are always present in our hearts."
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן הוֹווֹת בְּכָל סִיפּוּר שֶׁלָּנוּ.",
+              "en": "You (women) are present in every story of ours."
+            },
+            "הֵם": {
+              "text": "הֵם הָיוּ, הֵם הוֹוִים וְהֵם יִהְיוּ.",
+              "en": "They were, they are, and they will be."
+            },
+            "הֵן": {
+              "text": "הֵן הוֹווֹת בַּזִּיכָּרוֹן שֶׁל הָעִיר.",
+              "en": "They (women) are present in the city's memory."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶהְיֶה",
+            "אַתָּה": "תִּהְיֶה",
+            "אַתְּ": "תִּהְיִי",
+            "הוּא": "יִהְיֶה",
+            "הִיא": "תִּהְיֶה",
+            "אֲנַחְנוּ": "נִהְיֶה",
+            "אַתֶּם": "תִּהְיוּ",
+            "אַתֶּן": "תִּהְיוּ",
+            "הֵם": "יִהְיוּ",
+            "הֵן": "יִהְיוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶהְיֶה בַּבַּיִת בְּשֵׁשׁ.",
+              "en": "I'll be home at six."
+            },
+            "אַתָּה": {
+              "text": "מָחָר תִּהְיֶה בְּעַכּוֹ?",
+              "en": "Will you (to a man) be in Acre tomorrow?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ תִּהְיִי רוֹפְאָה מְצוּיֶּנֶת.",
+              "en": "You (to a woman) will be an excellent doctor."
+            },
+            "הוּא": {
+              "text": "עִידּוֹ יִהְיֶה בִּנְתַנְיָה בְּשַׁבָּת.",
+              "en": "Ido will be in Netanya on Saturday."
+            },
+            "הִיא": {
+              "text": "מָאיָה תִּהְיֶה פֹּה עוֹד מְעַט.",
+              "en": "Maya will be here soon."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נִהְיֶה מוּכָנִים בְּעוֹד שָׁעָה.",
+              "en": "We'll be ready in an hour."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם תִּהְיוּ בִּטְבֶרְיָה בַּחַג?",
+              "en": "Will you (plural) be in Tiberias for the holiday?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תִּהְיוּ הָרִאשׁוֹנוֹת בַּתּוֹר.",
+              "en": "You (women) will be first in line."
+            },
+            "הֵם": {
+              "text": "הָאוֹרְחִים יִהְיוּ כָּאן בָּעֶרֶב.",
+              "en": "The guests will be here in the evening."
+            },
+            "הֵן": {
+              "text": "הַבָּנוֹת יִהְיוּ בַּגַּן עַד אַרְבַּע.",
+              "en": "The girls will be at kindergarten until four."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "הֱיֵה",
+            "אַתְּ": "הֲיִי",
+            "אַתֶּם": "הֱיוּ",
+            "אַתֶּן": "הֱיוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "הֱיֵה חָזָק, יוֹסִי!",
+              "en": "Be strong, Yossi!"
+            },
+            "אַתְּ": {
+              "text": "הֲיִי סַבְלָנִית, לִיאַת.",
+              "en": "Be patient, Liat."
+            },
+            "אַתֶּם": {
+              "text": "הֱיוּ בְּשֶׁקֶט, יְלָדִים!",
+              "en": "Be quiet, kids!"
+            },
+            "אַתֶּן": {
+              "text": "הֱיוּ זְהִירוֹת בַּדֶּרֶךְ!",
+              "en": "Be careful on the way! (to women)"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִהְיוֹת"
+      },
+      "count_splits": [
+        {
+          "form": "נִהְיֶה",
+          "count": 224,
+          "verb_share": 0.97,
+          "notes": "rest: 'נִהְיָה' 2%, non-verb 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 18603 = הָיָה 6559, הָיִיתִי 2817, לִהְיוֹת 2256, הָיְיתָה 1911, הָיוּ 1383, יִהְיֶה 980, הָיִיתָ 735, תִּהְיֶה 565, הָיִינוּ 398, אֶהְיֶה 250, הָיִית 129, יִהְיוּ 128, תִּהְיִי 104, הֱיִיתֶם 100, תִּהְיוּ 71; split: נִהְיֶה 217 of 224 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "יָכוֹל",
+      "translation": "can, to be able",
+      "total_count": 8962,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "יָכוֹלְתִּי",
+            "אַתָּה": "יָכוֹלְתָּ",
+            "אַתְּ": "יָכוֹלְתְּ",
+            "הוּא": "יָכוֹל",
+            "הִיא": "יָכְלָה",
+            "אֲנַחְנוּ": "יָכוֹלְנוּ",
+            "אַתֶּם": "יְכׇולְתֶּם",
+            "אַתֶּן": "יְכׇולְתֶּן",
+            "הֵם": "יָכְלוּ",
+            "הֵן": "יָכְלוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "לֹא יָכוֹלְתִּי לִישׁוֹן אֶתְמוֹל.",
+              "en": "I couldn't sleep yesterday."
+            },
+            "אַתָּה": {
+              "text": "יָכוֹלְתָּ לְהִתְקַשֵּׁר אֵלַיי.",
+              "en": "You (to a man) could have called me."
+            },
+            "אַתְּ": {
+              "text": "יָכוֹלְתְּ לְבַקֵּשׁ עֶזְרָה.",
+              "en": "You (to a woman) could have asked for help."
+            },
+            "הוּא": {
+              "text": "אֶתְמוֹל הוּא לֹא יָכוֹל לָבוֹא.",
+              "en": "Yesterday he couldn't come."
+            },
+            "הִיא": {
+              "text": "הִיא לֹא יָכְלָה לִמְצוֹא אֶת הַמַּפְתְּחוֹת.",
+              "en": "She couldn't find the keys."
+            },
+            "אֲנַחְנוּ": {
+              "text": "יָכוֹלְנוּ לִרְאוֹת אֶת הַיָּם.",
+              "en": "We could see the sea."
+            },
+            "אַתֶּם": {
+              "text": "יְכׇולְתֶּם לְהַגִּיעַ מוּקְדָּם יוֹתֵר.",
+              "en": "You (plural) could have come earlier."
+            },
+            "אַתֶּן": {
+              "text": "יְכׇולְתֶּן לְהִישָּׁאֵר אֶצְלֵנוּ.",
+              "en": "You (women) could have stayed with us."
+            },
+            "הֵם": {
+              "text": "הֵם לֹא יָכְלוּ לִשְׁמוֹעַ אוֹתִי.",
+              "en": "They couldn't hear me."
+            },
+            "הֵן": {
+              "text": "הֵן יָכְלוּ לְנַצֵּחַ בַּמִּשְׂחָק.",
+              "en": "They (women) could have won the game."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "יָכוֹל / יְכוֹלָה",
+            "אַתָּה": "יָכוֹל",
+            "אַתְּ": "יְכוֹלָה",
+            "הוּא": "יָכוֹל",
+            "הִיא": "יְכוֹלָה",
+            "אֲנַחְנוּ": "יְכוֹלִים / יְכוֹלוֹת",
+            "אַתֶּם": "יְכוֹלִים",
+            "אַתֶּן": "יְכוֹלוֹת",
+            "הֵם": "יְכוֹלִים",
+            "הֵן": "יְכוֹלוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי לֹא יְכוֹלָה לֶאֱכוֹל עַכְשָׁיו.",
+              "en": "I (a woman) can't eat now."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה יָכוֹל לִפְתּוֹחַ אֶת הַחַלּוֹן?",
+              "en": "Can you (to a man) open the window?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ יְכוֹלָה לַעֲזוֹר לִי?",
+              "en": "Can you (to a woman) help me?"
+            },
+            "הוּא": {
+              "text": "הוּא יָכוֹל לְדַבֵּר שָׁלוֹשׁ שָׂפוֹת.",
+              "en": "He can speak three languages."
+            },
+            "הִיא": {
+              "text": "הִיא יְכוֹלָה לָרוּץ מַהֵר מְאוֹד.",
+              "en": "She can run very fast."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ יְכוֹלִים לְהַתְחִיל.",
+              "en": "We can start."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם יְכוֹלִים לָשֶׁבֶת כָּאן.",
+              "en": "You (plural) can sit here."
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן יְכוֹלוֹת לְהִיכָּנֵס עַכְשָׁיו.",
+              "en": "You (women) can come in now."
+            },
+            "הֵם": {
+              "text": "הֵם יְכוֹלִים לִנְסוֹעַ לְחֵיפָה מָחָר.",
+              "en": "They can go to Haifa tomorrow."
+            },
+            "הֵן": {
+              "text": "הֵן לֹא יְכוֹלוֹת לִשְׁמוֹר סוֹד.",
+              "en": "They (women) can't keep a secret."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אוּכַל",
+            "אַתָּה": "תּוּכַל",
+            "אַתְּ": "תּוּכְלִי",
+            "הוּא": "יוּכַל",
+            "הִיא": "תּוּכַל",
+            "אֲנַחְנוּ": "נוּכַל",
+            "אַתֶּם": "תּוּכְלוּ",
+            "אַתֶּן": "תּוּכְלוּ",
+            "הֵם": "יוּכְלוּ",
+            "הֵן": "יוּכְלוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אוּכַל לָבוֹא רַק בָּעֶרֶב.",
+              "en": "I'll only be able to come in the evening."
+            },
+            "אַתָּה": {
+              "text": "תּוּכַל לְהַחֲזִיר לִי אֶת הַסֵּפֶר?",
+              "en": "Could you (to a man) give me back the book?"
+            },
+            "אַתְּ": {
+              "text": "תּוּכְלִי לִקְנוֹת לֶחֶם בַּדֶּרֶךְ?",
+              "en": "Could you (to a woman) buy bread on the way?"
+            },
+            "הוּא": {
+              "text": "הוּא יוּכַל לְסַיֵּים עַד מָחָר.",
+              "en": "He'll be able to finish by tomorrow."
+            },
+            "הִיא": {
+              "text": "הִיא תּוּכַל לָגוּר בִּירוּשָׁלַיִם.",
+              "en": "She'll be able to live in Jerusalem."
+            },
+            "אֲנַחְנוּ": {
+              "text": "בַּקַּיִץ נוּכַל לִשְׂחוֹת בַּיָּם.",
+              "en": "In the summer we'll be able to swim in the sea."
+            },
+            "אַתֶּם": {
+              "text": "תּוּכְלוּ לָנוּחַ אַחֲרֵי הָאֲרוּחָה.",
+              "en": "You (plural) will be able to rest after the meal."
+            },
+            "אַתֶּן": {
+              "text": "תּוּכְלוּ לְבַקֵּר אוֹתָנוּ בְּאֵילַת.",
+              "en": "You (women) will be able to visit us in Eilat."
+            },
+            "הֵם": {
+              "text": "הֵם לֹא יוּכְלוּ לְהַגִּיעַ בַּזְּמַן.",
+              "en": "They won't be able to arrive on time."
+            },
+            "הֵן": {
+              "text": "הֵן יוּכְלוּ לְשַׂחֵק בַּחוּץ.",
+              "en": "They (women) will be able to play outside."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִהְיוֹת יָכוֹל"
+      },
+      "count_splits": [
+        {
+          "form": "יְכוֹלוֹת",
+          "count": 82,
+          "verb_share": 0.85,
+          "notes": "rest: non-verb 15%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 8962 = יָכוֹל 4205, יְכוֹלָה 1583, יְכוֹלִים 865, תּוּכַל 655, יָכוֹלְתִּי 385, אוּכַל 341, נוּכַל 268, תּוּכְלִי 177, יוּכַל 121, יָכוֹלְנוּ 77, יָכוֹלְתָּ 58, יָכְלָה 56, תּוּכְלוּ 46, יָכְלוּ 29, יוּכְלוּ 26; split: יְכוֹלוֹת 70 of 82 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "עָשָׂה",
+      "translation": "to do, to make",
+      "total_count": 7422,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "עָשִׂיתִי",
+            "אַתָּה": "עָשִׂיתָ",
+            "אַתְּ": "עָשִׂית",
+            "הוּא": "עָשָׂה",
+            "הִיא": "עָשְׂתָה",
+            "אֲנַחְנוּ": "עָשִׂינוּ",
+            "אַתֶּם": "עֲשִׂיתֶם",
+            "אַתֶּן": "עֲשִׂיתֶן",
+            "הֵם": "עָשׂוּ",
+            "הֵן": "עָשׂוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "עָשִׂיתִי מִקְלַחַת וְהָלַכְתִּי לִישׁוֹן.",
+              "en": "I showered and went to sleep."
+            },
+            "אַתָּה": {
+              "text": "מָה עָשִׂיתָ אֶתְמוֹל?",
+              "en": "What did you (a man) do yesterday?"
+            },
+            "אַתְּ": {
+              "text": "עָשִׂית עֲבוֹדָה טוֹבָה.",
+              "en": "You (a woman) did a good job."
+            },
+            "הוּא": {
+              "text": "הוּא עָשָׂה טָעוּת גְּדוֹלָה.",
+              "en": "He made a big mistake."
+            },
+            "הִיא": {
+              "text": "הִיא עָשְׂתָה סָלָט טָעִים.",
+              "en": "She made a tasty salad."
+            },
+            "אֲנַחְנוּ": {
+              "text": "עָשִׂינוּ מְסִיבָּה בַּבַּיִת.",
+              "en": "We had a party at home."
+            },
+            "אַתֶּם": {
+              "text": "עֲשִׂיתֶם הַרְבֵּה רַעַשׁ.",
+              "en": "You (plural) made a lot of noise."
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן עֲשִׂיתֶן אֶת זֶה לְבַד?",
+              "en": "Did you (women) do this by yourselves?"
+            },
+            "הֵם": {
+              "text": "הֵם עָשׂוּ קְנִיּוֹת בַּשּׁוּק.",
+              "en": "They went shopping at the market."
+            },
+            "הֵן": {
+              "text": "הֵן עָשׂוּ אֶת כָּל הַדֶּרֶךְ בָּרֶגֶל.",
+              "en": "They (women) walked the whole way."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "עוֹשֶׂה / עוֹשָׂה",
+            "אַתָּה": "עוֹשֶׂה",
+            "אַתְּ": "עוֹשָׂה",
+            "הוּא": "עוֹשֶׂה",
+            "הִיא": "עוֹשָׂה",
+            "אֲנַחְנוּ": "עוֹשִׂים / עוֹשׂוֹת",
+            "אַתֶּם": "עוֹשִׂים",
+            "אַתֶּן": "עוֹשׂוֹת",
+            "הֵם": "עוֹשִׂים",
+            "הֵן": "עוֹשׂוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי עוֹשָׂה יוֹגָה כָּל יוֹם.",
+              "en": "I (a woman) do yoga every day."
+            },
+            "אַתָּה": {
+              "text": "מָה אַתָּה עוֹשֶׂה עַכְשָׁיו?",
+              "en": "What are you (a man) doing now?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ עוֹשָׂה קָפֶה טוֹב מְאוֹד.",
+              "en": "You (a woman) make very good coffee."
+            },
+            "הוּא": {
+              "text": "הוּא עוֹשֶׂה אֶת הַכֵּלִים אַחֲרֵי הָאֲרוּחָה.",
+              "en": "He does the dishes after the meal."
+            },
+            "הִיא": {
+              "text": "הִיא עוֹשָׂה שִׁיעוּרֵי בַּיִת בַּחֶדֶר.",
+              "en": "She's doing homework in her room."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ עוֹשִׂים הַפְסָקָה קְצָרָה.",
+              "en": "We're taking a short break."
+            },
+            "אַתֶּם": {
+              "text": "מָה אַתֶּם עוֹשִׂים בְּסוֹף הַשָּׁבוּעַ?",
+              "en": "What are you (plural) doing this weekend?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן עוֹשׂוֹת טִיּוּל בַּצָּפוֹן?",
+              "en": "Are you (women) taking a trip up north?"
+            },
+            "הֵם": {
+              "text": "הֵם עוֹשִׂים חֲזָרוֹת כָּל עֶרֶב.",
+              "en": "They rehearse every evening."
+            },
+            "הֵן": {
+              "text": "הֵן עוֹשׂוֹת הַכּוֹל בְּיַחַד.",
+              "en": "They (women) do everything together."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶעֱשֶׂה",
+            "אַתָּה": "תַּעֲשֶׂה",
+            "אַתְּ": "תַּעֲשִׂי",
+            "הוּא": "יַעֲשֶׂה",
+            "הִיא": "תַּעֲשֶׂה",
+            "אֲנַחְנוּ": "נַעֲשֶׂה",
+            "אַתֶּם": "תַּעֲשׂוּ",
+            "אַתֶּן": "תַּעֲשׂוּ",
+            "הֵם": "יַעֲשׂוּ",
+            "הֵן": "יַעֲשׂוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶעֱשֶׂה אֶת זֶה מָחָר.",
+              "en": "I'll do it tomorrow."
+            },
+            "אַתָּה": {
+              "text": "מָה תַּעֲשֶׂה בַּקַּיִץ?",
+              "en": "What will you (a man) do in the summer?"
+            },
+            "אַתְּ": {
+              "text": "תַּעֲשִׂי לִי טוֹבָה?",
+              "en": "Will you (a woman) do me a favor?"
+            },
+            "הוּא": {
+              "text": "הוּא יַעֲשֶׂה תּוֹאַר בִּירוּשָׁלַיִם.",
+              "en": "He'll do a degree in Jerusalem."
+            },
+            "הִיא": {
+              "text": "הִיא תַּעֲשֶׂה מָה שֶׁהִיא רוֹצָה.",
+              "en": "She'll do whatever she wants."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נַעֲשֶׂה הַכּוֹל כְּדֵי לַעֲזוֹר.",
+              "en": "We'll do everything we can to help."
+            },
+            "אַתֶּם": {
+              "text": "מָה תַּעֲשׂוּ בַּחוּפְשָׁה?",
+              "en": "What will you (plural) do on vacation?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תַּעֲשׂוּ אֶת הַסָּלָט?",
+              "en": "Will you (women) make the salad?"
+            },
+            "הֵם": {
+              "text": "הֵם יַעֲשׂוּ שִׁיפּוּץ בַּדִּירָה.",
+              "en": "They'll renovate the apartment."
+            },
+            "הֵן": {
+              "text": "הֵן יַעֲשׂוּ סֵדֶר בָּאָרוֹן.",
+              "en": "They (women) will tidy up the closet."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "עֲשֵׂה",
+            "אַתְּ": "עֲשִׂי",
+            "אַתֶּם": "עֲשׂוּ",
+            "אַתֶּן": "עֲשׂוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "עֲשֵׂה אֶת זֶה עַכְשָׁיו!",
+              "en": "Do it now! (to a man)"
+            },
+            "אַתְּ": {
+              "text": "עֲשִׂי מָה שֶׁאַתְּ אוֹהֶבֶת.",
+              "en": "Do what you love. (to a woman)"
+            },
+            "אַתֶּם": {
+              "text": "עֲשׂוּ שֶׁקֶט, בְּבַקָּשָׁה!",
+              "en": "Be quiet, please! (to a group)"
+            },
+            "אַתֶּן": {
+              "text": "עֲשׂוּ חַיִּים בְּאֵילַת!",
+              "en": "Have a great time in Eilat! (to women)"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לַעֲשׂוֹת"
+      },
+      "count_splits": [
+        {
+          "form": "עָשָׂה",
+          "count": 656,
+          "verb_share": 0.98,
+          "notes": "rest: 'נַעֲשָׂה' 1%, non-verb 1%"
+        },
+        {
+          "form": "נַעֲשֶׂה",
+          "count": 171,
+          "verb_share": 0.7,
+          "notes": "rest: 'נַעֲשָׂה' 28%, non-verb 2%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 7422 = לַעֲשׂוֹת 3221, עוֹשֶׂה 815, עָשִׂיתִי 469, תַּעֲשֶׂה 349, עָשִׂיתָ 286, עוֹשִׂים 265, אֶעֱשֶׂה 263, עוֹשָׂה 180, עָשְׂתָה 168, יַעֲשֶׂה 154, עָשִׂינוּ 108, תַּעֲשִׂי 87, עָשׂוּ 78, תַּעֲשׂוּ 61, עֲשִׂיתֶם 44, יַעֲשׂוּ 31, עֲשִׂי 31, עֲשֵׂה 28, עֲשׂוּ 21; split: עָשָׂה 643 of 656, נַעֲשֶׂה 120 of 171 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "רָצָה",
+      "translation": "to want",
+      "total_count": 7011,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "רָצִיתִי",
+            "אַתָּה": "רָצִיתָ",
+            "אַתְּ": "רָצִית",
+            "הוּא": "רָצָה",
+            "הִיא": "רָצְתָה",
+            "אֲנַחְנוּ": "רָצִינוּ",
+            "אַתֶּם": "רְצִיתֶם",
+            "אַתֶּן": "רְצִיתֶן",
+            "הֵם": "רָצוּ",
+            "הֵן": "רָצוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "רָצִיתִי לָלֶכֶת הַבַּיְתָה.",
+              "en": "I wanted to go home."
+            },
+            "אַתָּה": {
+              "text": "רָצִיתָ קָפֶה?",
+              "en": "Did you (to a man) want coffee?"
+            },
+            "אַתְּ": {
+              "text": "רָצִית לְדַבֵּר עִם רוֹנִית.",
+              "en": "You (to a woman) wanted to talk with Ronit."
+            },
+            "הוּא": {
+              "text": "הוּא רָצָה לָגוּר בְּחֵיפָה.",
+              "en": "He wanted to live in Haifa."
+            },
+            "הִיא": {
+              "text": "הִיא רָצְתָה כֶּלֶב קָטָן.",
+              "en": "She wanted a small dog."
+            },
+            "אֲנַחְנוּ": {
+              "text": "רָצִינוּ לִנְסוֹעַ לְאֵילַת.",
+              "en": "We wanted to travel to Eilat."
+            },
+            "אַתֶּם": {
+              "text": "מָה רְצִיתֶם לֶאֱכוֹל?",
+              "en": "What did you (plural) want to eat?"
+            },
+            "אַתֶּן": {
+              "text": "רְצִיתֶן לִרְאוֹת סֶרֶט?",
+              "en": "Did you (women) want to see a movie?"
+            },
+            "הֵם": {
+              "text": "הֵם רָצוּ עוֹד מַיִם.",
+              "en": "They wanted more water."
+            },
+            "הֵן": {
+              "text": "הֵן רָצוּ לָשִׁיר בַּמְּסִיבָּה.",
+              "en": "They (women) wanted to sing at the party."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "רוֹצֶה / רוֹצָה",
+            "אַתָּה": "רוֹצֶה",
+            "אַתְּ": "רוֹצָה",
+            "הוּא": "רוֹצֶה",
+            "הִיא": "רוֹצָה",
+            "אֲנַחְנוּ": "רוֹצִים / רוֹצוֹת",
+            "אַתֶּם": "רוֹצִים",
+            "אַתֶּן": "רוֹצוֹת",
+            "הֵם": "רוֹצִים",
+            "הֵן": "רוֹצוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי רוֹצָה תֵּה.",
+              "en": "I (a woman) want tea."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה רוֹצֶה לָבוֹא אִיתָּנוּ?",
+              "en": "Do you (to a man) want to come with us?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ רוֹצָה עוּגָה?",
+              "en": "Do you (to a woman) want some cake?"
+            },
+            "הוּא": {
+              "text": "הוּא רוֹצֶה לִישׁוֹן עַכְשָׁיו.",
+              "en": "He wants to sleep now."
+            },
+            "הִיא": {
+              "text": "הִיא רוֹצָה לִלְמוֹד רְפוּאָה.",
+              "en": "She wants to study medicine."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ רוֹצִים שֶׁקֶט.",
+              "en": "We want quiet."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם רוֹצִים לְשַׂחֵק בַּחוּץ?",
+              "en": "Do you (plural) want to play outside?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן רוֹצוֹת עוֹד זְמַן?",
+              "en": "Do you (women) want more time?"
+            },
+            "הֵם": {
+              "text": "הֵם רוֹצִים לְהַגִּיעַ לִירוּשָׁלַיִם.",
+              "en": "They want to get to Jerusalem."
+            },
+            "הֵן": {
+              "text": "הֵן רוֹצוֹת לִשְׂחוֹת בַּיָּם.",
+              "en": "They (women) want to swim in the sea."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶרְצֶה",
+            "אַתָּה": "תִּרְצֶה",
+            "אַתְּ": "תִּרְצִי",
+            "הוּא": "יִרְצֶה",
+            "הִיא": "תִּרְצֶה",
+            "אֲנַחְנוּ": "נִרְצֶה",
+            "אַתֶּם": "תִּרְצוּ",
+            "אַתֶּן": "תִּרְצוּ",
+            "הֵם": "יִרְצוּ",
+            "הֵן": "יִרְצוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אוּלַי אֶרְצֶה לְהִישָּׁאֵר.",
+              "en": "Maybe I'll want to stay."
+            },
+            "אַתָּה": {
+              "text": "אִם תִּרְצֶה, נֵלֵךְ לַיָּם.",
+              "en": "If you (to a man) want, we'll go to the beach."
+            },
+            "אַתְּ": {
+              "text": "תִּרְצִי לִשְׁתּוֹת מַשֶּׁהוּ?",
+              "en": "Would you (to a woman) like something to drink?"
+            },
+            "הוּא": {
+              "text": "הוּא יִרְצֶה לִשְׁמוֹעַ אֶת זֶה.",
+              "en": "He'll want to hear this."
+            },
+            "הִיא": {
+              "text": "הִיא תִּרְצֶה לִפְגּוֹשׁ אוֹתְךָ.",
+              "en": "She'll want to meet you."
+            },
+            "אֲנַחְנוּ": {
+              "text": "מָחָר נִרְצֶה לָנוּחַ.",
+              "en": "Tomorrow we'll want to rest."
+            },
+            "אַתֶּם": {
+              "text": "תִּרְצוּ לָשֶׁבֶת בַּחוּץ?",
+              "en": "Will you (plural) want to sit outside?"
+            },
+            "אַתֶּן": {
+              "text": "אִם תִּרְצוּ, אֶפְשָׁר לְהַתְחִיל.",
+              "en": "If you (women) want, we can start."
+            },
+            "הֵם": {
+              "text": "הֵם יִרְצוּ לִנְסוֹעַ לִטְבֶרְיָה.",
+              "en": "They'll want to go to Tiberias."
+            },
+            "הֵן": {
+              "text": "הֵן יִרְצוּ לֶאֱכוֹל פִּיצָה.",
+              "en": "They (women) will want to eat pizza."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative; biblical: \"be pleased with, accept\")",
+          "forms": {
+            "אַתָּה": "רְצֵה",
+            "אַתְּ": "רְצִי",
+            "אַתֶּם": "רְצוּ",
+            "אַתֶּן": "רְצוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "רְצֵה נָא אֶת תְּפִילָּתֵנוּ.",
+              "en": "Please accept our prayer."
+            },
+            "אַתְּ": {
+              "text": "רְצִי נָא אֶת מִנְחָתִי.",
+              "en": "Please accept my offering (to a woman)."
+            },
+            "אַתֶּם": {
+              "text": "רְצוּ נָא אֶת בַּקָּשָׁתֵנוּ.",
+              "en": "Please accept our request (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "רְצוּ נָא אֶת הַמַּתָּנָה הַזֹּאת.",
+              "en": "Please accept this gift (to women)."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִרְצוֹת"
+      },
+      "count_splits": [
+        {
+          "form": "רָצָה",
+          "count": 422,
+          "verb_share": 0.75,
+          "notes": "rest: 'רָץ' 23%, non-verb 2%"
+        },
+        {
+          "form": "רָצוּ",
+          "count": 70,
+          "verb_share": 0.85,
+          "notes": "rest: 'רָץ' 13%, non-verb 2%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 7011 = רוֹצֶה 3962, רוֹצָה 1158, רוֹצִים 449, רָצִיתִי 421, תִּרְצֶה 298, רָצְתָה 85, תִּרְצִי 82, רָצִיתָ 49, יִרְצֶה 42, אֶרְצֶה 35, תִּרְצוּ 33, רוֹצוֹת 21; split: רָצָה 316 of 422, רָצוּ 60 of 70 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "יָדַע",
+      "translation": "to know",
+      "total_count": 5565,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "יָדַעְתִּי",
+            "אַתָּה": "יָדַעְתָּ",
+            "אַתְּ": "יָדַעַתְּ",
+            "הוּא": "יָדַע",
+            "הִיא": "יָדְעָה",
+            "אֲנַחְנוּ": "יָדַעְנוּ",
+            "אַתֶּם": "יְדַעְתֶּם",
+            "אַתֶּן": "יְדַעְתֶּן",
+            "הֵם": "יָדְעוּ",
+            "הֵן": "יָדְעוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "לֹא יָדַעְתִּי אֶת הַתְּשׁוּבָה.",
+              "en": "I didn't know the answer."
+            },
+            "אַתָּה": {
+              "text": "יָדַעְתָּ שֶׁהוּא בָּא?",
+              "en": "Did you know he was coming?"
+            },
+            "אַתְּ": {
+              "text": "אֵיךְ יָדַעַתְּ אֶת זֶה?",
+              "en": "How did you (a woman) know that?"
+            },
+            "הוּא": {
+              "text": "הוּא יָדַע אֶת הַדֶּרֶךְ לְחֵיפָה.",
+              "en": "He knew the way to Haifa."
+            },
+            "הִיא": {
+              "text": "הִיא יָדְעָה אֶת הַשֵּׁם שֶׁלִּי.",
+              "en": "She knew my name."
+            },
+            "אֲנַחְנוּ": {
+              "text": "יָדַעְנוּ שֶׁזֶּה יִקְרֶה.",
+              "en": "We knew this would happen."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם יְדַעְתֶּם עַל הַמְּסִיבָּה?",
+              "en": "Did you (plural) know about the party?"
+            },
+            "אַתֶּן": {
+              "text": "יְדַעְתֶּן מָה לַעֲשׂוֹת.",
+              "en": "You (women) knew what to do."
+            },
+            "הֵם": {
+              "text": "הֵם לֹא יָדְעוּ אֶת הַכְּתוֹבֶת.",
+              "en": "They didn't know the address."
+            },
+            "הֵן": {
+              "text": "הֵן יָדְעוּ לְדַבֵּר עִבְרִית.",
+              "en": "They (women) knew how to speak Hebrew."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "יוֹדֵעַ / יוֹדַעַת",
+            "אַתָּה": "יוֹדֵעַ",
+            "אַתְּ": "יוֹדַעַת",
+            "הוּא": "יוֹדֵעַ",
+            "הִיא": "יוֹדַעַת",
+            "אֲנַחְנוּ": "יוֹדְעִים / יוֹדְעוֹת",
+            "אַתֶּם": "יוֹדְעִים",
+            "אַתֶּן": "יוֹדְעוֹת",
+            "הֵם": "יוֹדְעִים",
+            "הֵן": "יוֹדְעוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי לֹא יוֹדַעַת אֵיפֹה הוּא.",
+              "en": "I (a woman) don't know where he is."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה יוֹדֵעַ מָה הַשָּׁעָה?",
+              "en": "Do you know what time it is?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ יוֹדַעַת לְבַשֵּׁל?",
+              "en": "Do you (a woman) know how to cook?"
+            },
+            "הוּא": {
+              "text": "הוּא יוֹדֵעַ שָׁלוֹשׁ שָׂפוֹת.",
+              "en": "He knows three languages."
+            },
+            "הִיא": {
+              "text": "הִיא יוֹדַעַת לִשְׂחוֹת טוֹב.",
+              "en": "She knows how to swim well."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ יוֹדְעִים מִי עָשָׂה אֶת זֶה.",
+              "en": "We know who did it."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם יוֹדְעִים אֵיפֹה הַתַּחֲנָה?",
+              "en": "Do you (plural) know where the station is?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן יוֹדְעוֹת אֶת הַשִּׁיר הַזֶּה?",
+              "en": "Do you (women) know this song?"
+            },
+            "הֵם": {
+              "text": "הֵם יוֹדְעִים הַרְבֵּה עַל יְרוּשָׁלַיִם.",
+              "en": "They know a lot about Jerusalem."
+            },
+            "הֵן": {
+              "text": "הֵן לֹא יוֹדְעוֹת כְּלוּם.",
+              "en": "They (women) don't know anything."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֵדַע",
+            "אַתָּה": "תֵּדַע",
+            "אַתְּ": "תֵּדְעִי",
+            "הוּא": "יֵדַע",
+            "הִיא": "תֵּדַע",
+            "אֲנַחְנוּ": "נֵדַע",
+            "אַתֶּם": "תֵּדְעוּ",
+            "אַתֶּן": "תֵּדְעוּ",
+            "הֵם": "יֵדְעוּ",
+            "הֵן": "יֵדְעוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֵדַע מָחָר בַּבּוֹקֶר.",
+              "en": "I'll know tomorrow morning."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה תֵּדַע מָה לְהַגִּיד.",
+              "en": "You'll know what to say."
+            },
+            "אַתְּ": {
+              "text": "תֵּדְעִי אֶת זֶה בְּקָרוֹב.",
+              "en": "You (a woman) will know it soon."
+            },
+            "הוּא": {
+              "text": "הוּא לֹא יֵדַע שֶׁהָיִינוּ פֹּה.",
+              "en": "He won't know we were here."
+            },
+            "הִיא": {
+              "text": "מָאיָה תֵּדַע אֶת הַתּוֹצָאוֹת בְּיוֹם רִאשׁוֹן.",
+              "en": "Maya will know the results on Sunday."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נֵדַע יוֹתֵר אַחֲרֵי הַפְּגִישָׁה.",
+              "en": "We'll know more after the meeting."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם תֵּדְעוּ רַק בָּעֶרֶב.",
+              "en": "You (plural) will only know in the evening."
+            },
+            "אַתֶּן": {
+              "text": "תֵּדְעוּ הַכֹּל בַּשָּׁבוּעַ הַבָּא.",
+              "en": "You (women) will know everything next week."
+            },
+            "הֵם": {
+              "text": "הֵם לֹא יֵדְעוּ מִי אֲנַחְנוּ.",
+              "en": "They won't know who we are."
+            },
+            "הֵן": {
+              "text": "הֵן יֵדְעוּ מָתַי לָבוֹא.",
+              "en": "They (women) will know when to come."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "דַּע",
+            "אַתְּ": "דְּעִי",
+            "אַתֶּם": "דְּעוּ",
+            "אַתֶּן": "דְּעוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "דַּע שֶׁאֲנִי תָּמִיד פֹּה.",
+              "en": "Know that I'm always here."
+            },
+            "אַתְּ": {
+              "text": "דְּעִי שֶׁאַתְּ לֹא לְבַד.",
+              "en": "Know (to a woman) that you're not alone."
+            },
+            "אַתֶּם": {
+              "text": "דְּעוּ שֶׁהַדֶּלֶת תָּמִיד פְּתוּחָה.",
+              "en": "Know (to a group) that the door is always open."
+            },
+            "אַתֶּן": {
+              "text": "דְּעוּ שֶׁאֲנַחְנוּ גֵּאִים בָּכֶן.",
+              "en": "Know (to women) that we're proud of you."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לָדַעַת"
+      },
+      "count_splits": [
+        {
+          "form": "יָדַע",
+          "count": 275,
+          "verb_share": 0.99,
+          "notes": "rest: 'נוֹדַע' 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 5565 = יוֹדֵעַ 2547, יוֹדַעַת 1060, לָדַעַת 630, יָדַעְתִּי 424, יוֹדְעִים 350, יָדַעְתָּ 79, יָדְעָה 47, תֵּדַע 41, יָדְעוּ 33, יָדַעְנוּ 33, נֵדַע 27, יֵדַע 22; split: יָדַע 272 of 275 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "הָלַךְ",
+      "translation": "to go, to walk",
+      "total_count": 4362,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "הָלַכְתִּי",
+            "אַתָּה": "הָלַכְתָּ",
+            "אַתְּ": "הָלַכְתְּ",
+            "הוּא": "הָלַךְ",
+            "הִיא": "הָלְכָה",
+            "אֲנַחְנוּ": "הָלַכְנוּ",
+            "אַתֶּם": "הֲלַכְתֶּם",
+            "אַתֶּן": "הֲלַכְתֶּן",
+            "הֵם": "הָלְכוּ",
+            "הֵן": "הָלְכוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "הָלַכְתִּי הַבַּיְתָה בָּרֶגֶל.",
+              "en": "I walked home."
+            },
+            "אַתָּה": {
+              "text": "הָלַכְתָּ לַמִּשְׂרָד אֶתְמוֹל?",
+              "en": "Did you (a man) go to the office yesterday?"
+            },
+            "אַתְּ": {
+              "text": "הָלַכְתְּ לַיָּם בַּבֹּקֶר?",
+              "en": "Did you (a woman) go to the beach this morning?"
+            },
+            "הוּא": {
+              "text": "הוּא הָלַךְ לַעֲבוֹדָה מוּקְדָּם.",
+              "en": "He went to work early."
+            },
+            "הִיא": {
+              "text": "הִיא הָלְכָה לִישׁוֹן מְאוּחָר.",
+              "en": "She went to bed late."
+            },
+            "אֲנַחְנוּ": {
+              "text": "הָלַכְנוּ יַחַד לַסֶּרֶט.",
+              "en": "We went to the movie together."
+            },
+            "אַתֶּם": {
+              "text": "הֲלַכְתֶּם לַחֲתוּנָּה שֶׁל דָּנִי?",
+              "en": "Did you (plural) go to Dani's wedding?"
+            },
+            "אַתֶּן": {
+              "text": "הֲלַכְתֶּן לַשּׁוּק בִּירוּשָׁלַיִם?",
+              "en": "Did you (women) go to the market in Jerusalem?"
+            },
+            "הֵם": {
+              "text": "הֵם הָלְכוּ לְבַקֵּר אֶת סַבְתָּא.",
+              "en": "They went to visit Grandma."
+            },
+            "הֵן": {
+              "text": "הֵן הָלְכוּ לַגִּינָּה אַחֲרֵי הַשִּׁיעוּר.",
+              "en": "They (women) went to the park after class."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "הוֹלֵךְ / הוֹלֶכֶת",
+            "אַתָּה": "הוֹלֵךְ",
+            "אַתְּ": "הוֹלֶכֶת",
+            "הוּא": "הוֹלֵךְ",
+            "הִיא": "הוֹלֶכֶת",
+            "אֲנַחְנוּ": "הוֹלְכִים / הוֹלְכוֹת",
+            "אַתֶּם": "הוֹלְכִים",
+            "אַתֶּן": "הוֹלְכוֹת",
+            "הֵם": "הוֹלְכִים",
+            "הֵן": "הוֹלְכוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי הוֹלֶכֶת לָרוֹפֵא הַיּוֹם.",
+              "en": "I (a woman) am going to the doctor today."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה הוֹלֵךְ מַהֵר מִדַּי.",
+              "en": "You (a man) walk too fast."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ הוֹלֶכֶת לַמְּסִיבָּה?",
+              "en": "Are you (a woman) going to the party?"
+            },
+            "הוּא": {
+              "text": "הוּא הוֹלֵךְ לְבֵית הַסֵּפֶר.",
+              "en": "He goes to school."
+            },
+            "הִיא": {
+              "text": "הִיא הוֹלֶכֶת לַבְּרֵיכָה כָּל בֹּקֶר.",
+              "en": "She goes to the pool every morning."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ הוֹלְכִים לֶאֱכוֹל עַכְשָׁיו.",
+              "en": "We're going to eat now."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם הוֹלְכִים לַתַּחֲנָה?",
+              "en": "Are you (plural) walking to the station?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן הוֹלְכוֹת לַהוֹפָעָה הָעֶרֶב?",
+              "en": "Are you (women) going to the show tonight?"
+            },
+            "הֵם": {
+              "text": "הֵם הוֹלְכִים לַמִּסְעָדָה בְּשַׁבָּת.",
+              "en": "They're going to the restaurant on Saturday."
+            },
+            "הֵן": {
+              "text": "הֵן הוֹלְכוֹת לְאַט בָּרְחוֹב.",
+              "en": "They (women) walk slowly down the street."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֵלֵךְ",
+            "אַתָּה": "תֵּלֵךְ",
+            "אַתְּ": "תֵּלְכִי",
+            "הוּא": "יֵלֵךְ",
+            "הִיא": "תֵּלֵךְ",
+            "אֲנַחְנוּ": "נֵלֵךְ",
+            "אַתֶּם": "תֵּלְכוּ",
+            "אַתֶּן": "תֵּלְכוּ",
+            "הֵם": "יֵלְכוּ",
+            "הֵן": "יֵלְכוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "מָחָר אֵלֵךְ לַבַּנְק.",
+              "en": "Tomorrow I'll go to the bank."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה תֵּלֵךְ אִיתִּי?",
+              "en": "Will you (a man) go with me?"
+            },
+            "אַתְּ": {
+              "text": "מָתַי תֵּלְכִי לַסַּפָּר?",
+              "en": "When will you (a woman) go to the hairdresser?"
+            },
+            "הוּא": {
+              "text": "הוּא יֵלֵךְ לַצָּבָא בַּקַּיִץ.",
+              "en": "He'll go into the army in the summer."
+            },
+            "הִיא": {
+              "text": "הִיא תֵּלֵךְ לְבַד הַבַּיְתָה.",
+              "en": "She'll walk home alone."
+            },
+            "אֲנַחְנוּ": {
+              "text": "בּוֹאוּ נֵלֵךְ לְטַיֵּל.",
+              "en": "Let's go for a walk."
+            },
+            "אַתֶּם": {
+              "text": "תֵּלְכוּ לַחוֹף בְּאֵילַת?",
+              "en": "Will you (plural) go to the beach in Eilat?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תֵּלְכוּ לְבַקֵּר אֶת רוֹנִית?",
+              "en": "Will you (women) go visit Ronit?"
+            },
+            "הֵם": {
+              "text": "הֵם יֵלְכוּ לַבַּיִת שֶׁל עִידּוֹ.",
+              "en": "They'll go to Ido's house."
+            },
+            "הֵן": {
+              "text": "הֵן יֵלְכוּ לַקּוֹלְנוֹעַ בָּעֶרֶב.",
+              "en": "They (women) will go to the cinema in the evening."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "לֵךְ",
+            "אַתְּ": "לְכִי",
+            "אַתֶּם": "לְכוּ",
+            "אַתֶּן": "לְכוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "לֵךְ לִישׁוֹן, כְּבָר מְאוּחָר.",
+              "en": "Go to bed (to a man), it's already late."
+            },
+            "אַתְּ": {
+              "text": "לְכִי יָשָׁר וְאַחַר כָּךְ שְׂמֹאלָה.",
+              "en": "Go straight and then left (to a woman)."
+            },
+            "אַתֶּם": {
+              "text": "לְכוּ הַחוּצָה לְשַׂחֵק.",
+              "en": "Go outside and play (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "לְכוּ מַהֵר, הָאוֹטוֹבּוּס מַגִּיעַ.",
+              "en": "Go quickly (to women), the bus is coming."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לָלֶכֶת"
+      },
+      "count_splits": [
+        {
+          "form": "הוֹלֵךְ",
+          "count": 622,
+          "verb_share": 0.97,
+          "notes": "rest: non-verb 3%"
+        },
+        {
+          "form": "אֵלֵךְ",
+          "count": 174,
+          "verb_share": 0.99,
+          "notes": "rest: non-verb 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 4362 = לָלֶכֶת 1422, הָלַךְ 397, הָלַכְתִּי 216, נֵלֵךְ 206, הוֹלְכִים 200, הוֹלֶכֶת 199, לֵךְ 193, תֵּלֵךְ 152, הָלְכָה 114, הָלְכוּ 99, הָלַכְנוּ 96, יֵלֵךְ 61, לְכִי 60, תֵּלְכִי 56, הָלַכְתָּ 45, לְכוּ 36, תֵּלְכוּ 35; split: הוֹלֵךְ 603 of 622, אֵלֵךְ 172 of 174 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "אָמַר",
+      "translation": "to say, to tell",
+      "total_count": 4333,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "אָמַרְתִּי",
+            "אַתָּה": "אָמַרְתָּ",
+            "אַתְּ": "אָמַרְתְּ",
+            "הוּא": "אָמַר",
+            "הִיא": "אָמְרָה",
+            "אֲנַחְנוּ": "אָמַרְנוּ",
+            "אַתֶּם": "אֲמַרְתֶּם",
+            "אַתֶּן": "אֲמַרְתֶּן",
+            "הֵם": "אָמְרוּ",
+            "הֵן": "אָמְרוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אָמַרְתִּי לְךָ אֶת הָאֱמֶת.",
+              "en": "I told you the truth."
+            },
+            "אַתָּה": {
+              "text": "אָמַרְתָּ שֶׁתָּבוֹא בְּשֶׁבַע.",
+              "en": "You said you'd come at seven."
+            },
+            "אַתְּ": {
+              "text": "מָה אָמַרְתְּ לְרוֹנִית?",
+              "en": "What did you (to a woman) say to Ronit?"
+            },
+            "הוּא": {
+              "text": "הוּא אָמַר תּוֹדָה.",
+              "en": "He said thank you."
+            },
+            "הִיא": {
+              "text": "הִיא אָמְרָה שֶׁהִיא עֲסוּקָה.",
+              "en": "She said she's busy."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אָמַרְנוּ שָׁלוֹם לַשְּׁכֵנִים.",
+              "en": "We said hello to the neighbors."
+            },
+            "אַתֶּם": {
+              "text": "אֲמַרְתֶּם שֶׁהַסֶּרֶט טוֹב.",
+              "en": "You (plural) said the movie was good."
+            },
+            "אַתֶּן": {
+              "text": "מָה אֲמַרְתֶּן לַמּוֹרָה?",
+              "en": "What did you (women) tell the teacher?"
+            },
+            "הֵם": {
+              "text": "הֵם אָמְרוּ שֶׁיֵּשׁ גֶּשֶׁם בְּחֵיפָה.",
+              "en": "They said it's raining in Haifa."
+            },
+            "הֵן": {
+              "text": "הֵן אָמְרוּ לָנוּ לְחַכּוֹת.",
+              "en": "They (women) told us to wait."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "אוֹמֵר / אוֹמֶרֶת",
+            "אַתָּה": "אוֹמֵר",
+            "אַתְּ": "אוֹמֶרֶת",
+            "הוּא": "אוֹמֵר",
+            "הִיא": "אוֹמֶרֶת",
+            "אֲנַחְנוּ": "אוֹמְרִים / אוֹמְרוֹת",
+            "אַתֶּם": "אוֹמְרִים",
+            "אַתֶּן": "אוֹמְרוֹת",
+            "הֵם": "אוֹמְרִים",
+            "הֵן": "אוֹמְרוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי אוֹמֶרֶת אֶת זֶה כָּל יוֹם.",
+              "en": "I (a woman) say this every day."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה אוֹמֵר שֶׁזֶּה קַל?",
+              "en": "You're saying it's easy?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ אוֹמֶרֶת דְּבָרִים יָפִים.",
+              "en": "You (to a woman) say nice things."
+            },
+            "הוּא": {
+              "text": "הוּא תָּמִיד אוֹמֵר בּוֹקֶר טוֹב.",
+              "en": "He always says good morning."
+            },
+            "הִיא": {
+              "text": "הִיא אוֹמֶרֶת שֶׁהַקָּפֶה קַר.",
+              "en": "She says the coffee is cold."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ אוֹמְרִים תּוֹדָה לְדָנִי.",
+              "en": "We say thanks to Dani."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם אוֹמְרִים אֶת זֶה בְּעִבְרִית?",
+              "en": "Do you (plural) say that in Hebrew?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן אוֹמְרוֹת שֶׁיּוֹסִי צוֹדֵק?",
+              "en": "You (women) are saying Yossi is right?"
+            },
+            "הֵם": {
+              "text": "הֵם אוֹמְרִים שֶׁמָּחָר יִהְיֶה חַם.",
+              "en": "They say it will be hot tomorrow."
+            },
+            "הֵן": {
+              "text": "הֵן אוֹמְרוֹת שֶׁהָאוֹכֶל טָעִים.",
+              "en": "They (women) say the food is tasty."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אוֹמַר",
+            "אַתָּה": "תֹּאמַר",
+            "אַתְּ": "תֹּאמְרִי",
+            "הוּא": "יֹאמַר",
+            "הִיא": "תֹּאמַר",
+            "אֲנַחְנוּ": "נֹאמַר",
+            "אַתֶּם": "תֹּאמְרוּ",
+            "אַתֶּן": "תֹּאמְרוּ",
+            "הֵם": "יֹאמְרוּ",
+            "הֵן": "יֹאמְרוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אוֹמַר לוֹ מָחָר.",
+              "en": "I'll tell him tomorrow."
+            },
+            "אַתָּה": {
+              "text": "מָה תֹּאמַר לְאַבָּא?",
+              "en": "What will you say to Dad?"
+            },
+            "אַתְּ": {
+              "text": "מָתַי תֹּאמְרִי לְלִיאַת?",
+              "en": "When will you (to a woman) tell Liat?"
+            },
+            "הוּא": {
+              "text": "הוּא יֹאמַר לָנוּ מָה לַעֲשׂוֹת.",
+              "en": "He'll tell us what to do."
+            },
+            "הִיא": {
+              "text": "הִיא תֹּאמַר כֵּן.",
+              "en": "She'll say yes."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נֹאמַר לָהֶם בָּעֶרֶב.",
+              "en": "We'll tell them in the evening."
+            },
+            "אַתֶּם": {
+              "text": "תֹּאמְרוּ לִי אִם אַתֶּם רְעֵבִים.",
+              "en": "Let me know if you (plural) are hungry."
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תֹּאמְרוּ לְעִידּוֹ אוֹ אֲנִי?",
+              "en": "Will you (women) tell Ido, or will I?"
+            },
+            "הֵם": {
+              "text": "הֵם לֹא יֹאמְרוּ כְּלוּם.",
+              "en": "They won't say anything."
+            },
+            "הֵן": {
+              "text": "הֵן יֹאמְרוּ לָנוּ אֶת הַתְּשׁוּבָה בַּשָּׁבוּעַ הַבָּא.",
+              "en": "They (women) will tell us the answer next week."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "אֱמוֹר",
+            "אַתְּ": "אִמְרִי",
+            "אַתֶּם": "אִמְרוּ",
+            "אַתֶּן": "אִמְרוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "אֱמוֹר לִי מָה קָרָה.",
+              "en": "Tell me what happened."
+            },
+            "אַתְּ": {
+              "text": "אִמְרִי לְמָאיָה לָבוֹא.",
+              "en": "Tell Maya to come (to a woman)."
+            },
+            "אַתֶּם": {
+              "text": "אִמְרוּ שָׁלוֹם לְסַבְתָּא.",
+              "en": "Say hi to Grandma (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "אִמְרוּ לָנוּ אִם אַתֶּן מַגִּיעוֹת.",
+              "en": "Tell us if you're coming (to women)."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לוֹמַר"
+      },
+      "count_splits": [],
+      "notes": "binyan: pa'al | total_count 4333 = אָמַר 1456, אוֹמֵר 652, לוֹמַר 629, אָמַרְתִּי 441, אָמְרָה 265, אָמַרְתָּ 245, אוֹמְרִים 245, אָמְרוּ 149, אוֹמֶרֶת 145, אֱמוֹר 43, תֹּאמַר 32, אֲמַרְתֶּם 31 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "אָהַב",
+      "translation": "to love, to like",
+      "total_count": 4251,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "אָהַבְתִּי",
+            "אַתָּה": "אָהַבְתָּ",
+            "אַתְּ": "אָהַבְתְּ",
+            "הוּא": "אָהַב",
+            "הִיא": "אָהֲבָה",
+            "אֲנַחְנוּ": "אָהַבְנוּ",
+            "אַתֶּם": "אֲהַבְתֶּם",
+            "אַתֶּן": "אֲהַבְתֶּן",
+            "הֵם": "אָהֲבוּ",
+            "הֵן": "אָהֲבוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אָהַבְתִּי אֶת הַסֶּרֶט.",
+              "en": "I loved the movie."
+            },
+            "אַתָּה": {
+              "text": "אָהַבְתָּ אֶת הָעוּגָה?",
+              "en": "Did you (a man) like the cake?"
+            },
+            "אַתְּ": {
+              "text": "פַּעַם אָהַבְתְּ קָפֶה שָׁחוֹר.",
+              "en": "You (a woman) once liked black coffee."
+            },
+            "הוּא": {
+              "text": "הוּא אָהַב אֶת רוֹנִית.",
+              "en": "He loved Ronit."
+            },
+            "הִיא": {
+              "text": "הִיא אָהֲבָה לָגוּר בְּחֵיפָה.",
+              "en": "She loved living in Haifa."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אָהַבְנוּ מְאוֹד אֶת אֵילַת.",
+              "en": "We really loved Eilat."
+            },
+            "אַתֶּם": {
+              "text": "אֲהַבְתֶּם אֶת הָאוֹכֶל?",
+              "en": "Did you (plural) like the food?"
+            },
+            "אַתֶּן": {
+              "text": "אֲהַבְתֶּן אֶת הַשִּׁיר הַזֶּה?",
+              "en": "Did you (women) like this song?"
+            },
+            "הֵם": {
+              "text": "הֵם אָהֲבוּ אֶת הַמּוֹרָה הַחֲדָשָׁה.",
+              "en": "They loved the new teacher."
+            },
+            "הֵן": {
+              "text": "הֵן אָהֲבוּ אֶת הַיָּם.",
+              "en": "They (women) loved the sea."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "אוֹהֵב / אוֹהֶבֶת",
+            "אַתָּה": "אוֹהֵב",
+            "אַתְּ": "אוֹהֶבֶת",
+            "הוּא": "אוֹהֵב",
+            "הִיא": "אוֹהֶבֶת",
+            "אֲנַחְנוּ": "אוֹהֲבִים / אוֹהֲבוֹת",
+            "אַתֶּם": "אוֹהֲבִים",
+            "אַתֶּן": "אוֹהֲבוֹת",
+            "הֵם": "אוֹהֲבִים",
+            "הֵן": "אוֹהֲבוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי אוֹהֵב שׁוֹקוֹלָד.",
+              "en": "I (a man) love chocolate."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה אוֹהֵב לְבַשֵּׁל?",
+              "en": "Do you (a man) like to cook?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ אוֹהֶבֶת חֲתוּלִים?",
+              "en": "Do you (a woman) like cats?"
+            },
+            "הוּא": {
+              "text": "הוּא אוֹהֵב אֶת מָאיָה.",
+              "en": "He loves Maya."
+            },
+            "הִיא": {
+              "text": "הִיא אוֹהֶבֶת לִקְרוֹא סְפָרִים.",
+              "en": "She loves reading books."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ אוֹהֲבוֹת אֶת יְרוּשָׁלַיִם.",
+              "en": "We (women) love Jerusalem."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם אוֹהֲבִים פִּיצָה?",
+              "en": "Do you (plural) like pizza?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן אוֹהֲבוֹת לִרְקוֹד?",
+              "en": "Do you (women) like to dance?"
+            },
+            "הֵם": {
+              "text": "הֵם אוֹהֲבִים אֶת הַכֶּלֶב שֶׁלָּהֶם.",
+              "en": "They love their dog."
+            },
+            "הֵן": {
+              "text": "הֵן אוֹהֲבוֹת מוּזִיקָה שְׁקֵטָה.",
+              "en": "They (women) like quiet music."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אוֹהַב",
+            "אַתָּה": "תֹּאהַב",
+            "אַתְּ": "תֹּאהֲבִי",
+            "הוּא": "יֹאהַב",
+            "הִיא": "תֹּאהַב",
+            "אֲנַחְנוּ": "נֹאהַב",
+            "אַתֶּם": "תֹּאהֲבוּ",
+            "אַתֶּן": "תֹּאהֲבוּ",
+            "הֵם": "יֹאהֲבוּ",
+            "הֵן": "יֹאהֲבוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי אוֹהַב אוֹתָךְ לָנֶצַח.",
+              "en": "I will love you (a woman) forever."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה תֹּאהַב אֶת הַסֵּפֶר הַזֶּה.",
+              "en": "You (a man) will love this book."
+            },
+            "אַתְּ": {
+              "text": "תֹּאהֲבִי אֶת הַדִּירָה הַחֲדָשָׁה.",
+              "en": "You (a woman) will love the new apartment."
+            },
+            "הוּא": {
+              "text": "הוּא יֹאהַב אֶת הַמַּתָּנָה.",
+              "en": "He will love the gift."
+            },
+            "הִיא": {
+              "text": "הִיא תֹּאהַב אֶת עַכּוֹ.",
+              "en": "She will love Acre."
+            },
+            "אֲנַחְנוּ": {
+              "text": "בֶּטַח נֹאהַב אֶת טְבֶרְיָה.",
+              "en": "We'll surely love Tiberias."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם תֹּאהֲבוּ אֶת הַמָּקוֹם הַזֶּה.",
+              "en": "You (plural) will love this place."
+            },
+            "אַתֶּן": {
+              "text": "תֹּאהֲבוּ אֶת הַחוֹף בִּנְתַנְיָה.",
+              "en": "You (women) will love the beach in Netanya."
+            },
+            "הֵם": {
+              "text": "הֵם יֹאהֲבוּ אֶת הַמִּשְׂחָק הַזֶּה.",
+              "en": "They will love this game."
+            },
+            "הֵן": {
+              "text": "הֵן יֹאהֲבוּ אֶת הַהַפְתָּעָה.",
+              "en": "They (women) will love the surprise."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "אֱהַב",
+            "אַתְּ": "אֶהֱבִי",
+            "אַתֶּם": "אֶהֱבוּ",
+            "אַתֶּן": "אֶהֱבוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "אֱהַב אֶת הָעֲבוֹדָה שֶׁלְּךָ.",
+              "en": "Love your work (to a man)."
+            },
+            "אַתְּ": {
+              "text": "אֶהֱבִי אֶת עַצְמֵךְ.",
+              "en": "Love yourself (to a woman)."
+            },
+            "אַתֶּם": {
+              "text": "אֶהֱבוּ אֶת הַשְּׁכֵנִים שֶׁלָּכֶם.",
+              "en": "Love your neighbors (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "אֶהֱבוּ אֶת הַחַיִּים שֶׁלָּכֶן.",
+              "en": "Love your lives (to a group of women)."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לֶאֱהוֹב"
+      },
+      "count_splits": [
+        {
+          "form": "אָהַב",
+          "count": 109,
+          "verb_share": 0.99,
+          "notes": "rest: 'נֶאֱהַב' 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 4251 = אוֹהֵב 2237, אוֹהֶבֶת 1141, אוֹהֲבִים 372, אָהַבְתִּי 107, לֶאֱהוֹב 64, תֹּאהַב 59, יֹאהַב 51, אָהֲבָה 36, אוֹהֲבוֹת 32, אָהֲבוּ 23, אָהַבְתָּ 21; split: אָהַב 108 of 109 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "חָשַׁב",
+      "translation": "to think",
+      "total_count": 4061,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "חָשַׁבְתִּי",
+            "אַתָּה": "חָשַׁבְתָּ",
+            "אַתְּ": "חָשַׁבְתְּ",
+            "הוּא": "חָשַׁב",
+            "הִיא": "חָשְׁבָה",
+            "אֲנַחְנוּ": "חָשַׁבְנוּ",
+            "אַתֶּם": "חֲשַׁבְתֶּם",
+            "אַתֶּן": "חֲשַׁבְתֶּן",
+            "הֵם": "חָשְׁבוּ",
+            "הֵן": "חָשְׁבוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "חָשַׁבְתִּי עָלֶיךָ הַבּוֹקֶר.",
+              "en": "I thought about you this morning."
+            },
+            "אַתָּה": {
+              "text": "חָשַׁבְתָּ שֶׁהוּא בַּבַּיִת?",
+              "en": "Did you think he was home?"
+            },
+            "אַתְּ": {
+              "text": "מָה חָשַׁבְתְּ עַל הַסֶּרֶט?",
+              "en": "What did you (to a woman) think of the movie?"
+            },
+            "הוּא": {
+              "text": "הוּא חָשַׁב שֶׁזֶּה קַל.",
+              "en": "He thought it was easy."
+            },
+            "הִיא": {
+              "text": "רוֹנִית חָשְׁבָה שֶׁאֲנִי בְּחֵיפָה.",
+              "en": "Ronit thought I was in Haifa."
+            },
+            "אֲנַחְנוּ": {
+              "text": "חָשַׁבְנוּ לִנְסוֹעַ לְאֵילַת.",
+              "en": "We thought about going to Eilat."
+            },
+            "אַתֶּם": {
+              "text": "מָה חֲשַׁבְתֶּם עַל הָאוֹכֶל?",
+              "en": "What did you (plural) think of the food?"
+            },
+            "אַתֶּן": {
+              "text": "חֲשַׁבְתֶּן שֶׁהַחֲנוּת סְגוּרָה?",
+              "en": "Did you (women) think the store was closed?"
+            },
+            "הֵם": {
+              "text": "הֵם חָשְׁבוּ שֶׁיֵּרֵד גֶּשֶׁם.",
+              "en": "They thought it would rain."
+            },
+            "הֵן": {
+              "text": "הֵן חָשְׁבוּ עַל רַעְיוֹן חָדָשׁ.",
+              "en": "They (women) came up with a new idea."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "חוֹשֵׁב / חוֹשֶׁבֶת",
+            "אַתָּה": "חוֹשֵׁב",
+            "אַתְּ": "חוֹשֶׁבֶת",
+            "הוּא": "חוֹשֵׁב",
+            "הִיא": "חוֹשֶׁבֶת",
+            "אֲנַחְנוּ": "חוֹשְׁבִים / חוֹשְׁבוֹת",
+            "אַתֶּם": "חוֹשְׁבִים",
+            "אַתֶּן": "חוֹשְׁבוֹת",
+            "הֵם": "חוֹשְׁבִים",
+            "הֵן": "חוֹשְׁבוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי חוֹשֵׁב שֶׁאַתָּה צוֹדֵק.",
+              "en": "I (a man) think you're right."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה חוֹשֵׁב יוֹתֵר מִדַּי.",
+              "en": "You think too much."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ חוֹשֶׁבֶת שֶׁזֶּה יָקָר?",
+              "en": "Do you (to a woman) think it's expensive?"
+            },
+            "הוּא": {
+              "text": "הוּא חוֹשֵׁב עַל הָעֲבוֹדָה.",
+              "en": "He is thinking about work."
+            },
+            "הִיא": {
+              "text": "הִיא חוֹשֶׁבֶת שֶׁהוּא נֶחְמָד.",
+              "en": "She thinks he's nice."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ חוֹשְׁבוֹת לַעֲבוֹר לִנְתַנְיָה.",
+              "en": "We (women) are thinking of moving to Netanya."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם חוֹשְׁבִים שֶׁהוּא יָבוֹא?",
+              "en": "Do you (plural) think he'll come?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן חוֹשְׁבוֹת כְּמוֹ אִמָּא שֶׁלִּי.",
+              "en": "You (women) think like my mother."
+            },
+            "הֵם": {
+              "text": "הֵם חוֹשְׁבִים שֶׁהַמִּבְחָן קָשֶׁה.",
+              "en": "They think the test is hard."
+            },
+            "הֵן": {
+              "text": "הֵן חוֹשְׁבוֹת רַק עַל כֶּסֶף.",
+              "en": "They (women) only think about money."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶחְשׁוֹב",
+            "אַתָּה": "תַּחְשׁוֹב",
+            "אַתְּ": "תַּחְשְׁבִי",
+            "הוּא": "יַחְשׁוֹב",
+            "הִיא": "תַּחְשׁוֹב",
+            "אֲנַחְנוּ": "נַחְשׁוֹב",
+            "אַתֶּם": "תַּחְשְׁבוּ",
+            "אַתֶּן": "תַּחְשְׁבוּ",
+            "הֵם": "יַחְשְׁבוּ",
+            "הֵן": "יַחְשְׁבוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶחְשׁוֹב עַל זֶה מָחָר.",
+              "en": "I'll think about it tomorrow."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה תַּחְשׁוֹב שֶׁאֲנִי מְשׁוּגָּע.",
+              "en": "You'll think I'm crazy."
+            },
+            "אַתְּ": {
+              "text": "אוּלַי תַּחְשְׁבִי עַל זֶה שׁוּב?",
+              "en": "Maybe you (to a woman) will think it over again?"
+            },
+            "הוּא": {
+              "text": "הוּא יַחְשׁוֹב עַל תְּשׁוּבָה.",
+              "en": "He'll think of an answer."
+            },
+            "הִיא": {
+              "text": "מָאיָה תַּחְשׁוֹב שֶׁשָּׁכַחְנוּ אוֹתָהּ.",
+              "en": "Maya will think we forgot her."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נַחְשׁוֹב עַל פִּתְרוֹן בְּיַחַד.",
+              "en": "We'll think of a solution together."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם תַּחְשְׁבוּ שֶׁזֶּה מַצְחִיק.",
+              "en": "You (plural) will think it's funny."
+            },
+            "אַתֶּן": {
+              "text": "אוּלַי תַּחְשְׁבוּ אַחֶרֶת מָחָר.",
+              "en": "Maybe you (women) will think differently tomorrow."
+            },
+            "הֵם": {
+              "text": "הֵם יַחְשְׁבוּ שֶׁאֲנַחְנוּ לֹא בַּבַּיִת.",
+              "en": "They'll think we're not home."
+            },
+            "הֵן": {
+              "text": "הֵן יַחְשְׁבוּ שֶׁזֶּה רַעְיוֹן טוֹב.",
+              "en": "They (women) will think it's a good idea."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "חֲשׁוֹב",
+            "אַתְּ": "חִשְׁבִי",
+            "אַתֶּם": "חִשְׁבוּ",
+            "אַתֶּן": "חִשְׁבוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "חֲשׁוֹב לִפְנֵי שֶׁאַתָּה מְדַבֵּר!",
+              "en": "Think before you speak! (to a man)"
+            },
+            "אַתְּ": {
+              "text": "חִשְׁבִי טוֹב לִפְנֵי שֶׁאַתְּ עוֹנָה.",
+              "en": "Think carefully before you answer. (to a woman)"
+            },
+            "אַתֶּם": {
+              "text": "חִשְׁבוּ רֶגַע עַל זֶה.",
+              "en": "Think about it for a moment. (to a group)"
+            },
+            "אַתֶּן": {
+              "text": "חִשְׁבוּ עַל הַיְּלָדִים, בְּבַקָּשָׁה.",
+              "en": "Think of the kids, please. (to women)"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לַחְשׁוֹב"
+      },
+      "count_splits": [
+        {
+          "form": "חָשַׁב",
+          "count": 146,
+          "verb_share": 0.99,
+          "notes": "rest: 'נֶחְשַׁב' 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 4061 = חוֹשֵׁב 1886, חוֹשֶׁבֶת 801, חָשַׁבְתִּי 695, חוֹשְׁבִים 174, לַחֲשׁוֹב 152, תַּחֲשׁוֹב 49, לַחְשׁוֹב 44, חָשַׁבְתָּ 39, חָשַׁבְנוּ 34, חָשְׁבָה 21, נַחֲשׁוֹב 21; split: חָשַׁב 145 of 146 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "בָּא",
+      "translation": "to come",
+      "total_count": 3978,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "בָּאתִי",
+            "אַתָּה": "בָּאתָ",
+            "אַתְּ": "בָּאת",
+            "הוּא": "בָּא",
+            "הִיא": "בָּאָה",
+            "אֲנַחְנוּ": "בָּאנוּ",
+            "אַתֶּם": "בָּאתֶם",
+            "אַתֶּן": "בָּאתֶן",
+            "הֵם": "בָּאוּ",
+            "הֵן": "בָּאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "בָּאתִי הַבַּיְתָה מְאוּחָר.",
+              "en": "I came home late."
+            },
+            "אַתָּה": {
+              "text": "בָּאתָ בַּזְּמַן, יוֹסִי.",
+              "en": "You came on time, Yossi."
+            },
+            "אַתְּ": {
+              "text": "מָתַי בָּאת לְחֵיפָה?",
+              "en": "When did you (a woman) come to Haifa?"
+            },
+            "הוּא": {
+              "text": "הוּא בָּא אֶתְמוֹל בָּעֶרֶב.",
+              "en": "He came yesterday evening."
+            },
+            "הִיא": {
+              "text": "הִיא בָּאָה עִם הַחֲבֵרָה שֶׁלָּהּ.",
+              "en": "She came with her friend."
+            },
+            "אֲנַחְנוּ": {
+              "text": "בָּאנוּ לִירוּשָׁלַיִם בָּרַכֶּבֶת.",
+              "en": "We came to Jerusalem by train."
+            },
+            "אַתֶּם": {
+              "text": "בָּאתֶם לַמְּסִיבָּה?",
+              "en": "Did you (plural) come to the party?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן בָּאתֶן מוּקְדָּם הַיּוֹם.",
+              "en": "You (women) came early today."
+            },
+            "הֵם": {
+              "text": "הֵם בָּאוּ מֵאֵילַת.",
+              "en": "They came from Eilat."
+            },
+            "הֵן": {
+              "text": "הֵן בָּאוּ לְבַקֵּר אֶת סָבְתָא.",
+              "en": "They (women) came to visit Grandma."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "בָּא / בָּאָה",
+            "אַתָּה": "בָּא",
+            "אַתְּ": "בָּאָה",
+            "הוּא": "בָּא",
+            "הִיא": "בָּאָה",
+            "אֲנַחְנוּ": "בָּאִים / בָּאוֹת",
+            "אַתֶּם": "בָּאִים",
+            "אַתֶּן": "בָּאוֹת",
+            "הֵם": "בָּאִים",
+            "הֵן": "בָּאוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי בָּא מִיָּד.",
+              "en": "I (a man) am coming right away."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה בָּא אִיתָּנוּ?",
+              "en": "Are you (a man) coming with us?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ בָּאָה מָחָר לָעֲבוֹדָה?",
+              "en": "Are you (a woman) coming to work tomorrow?"
+            },
+            "הוּא": {
+              "text": "הוּא בָּא כָּל יוֹם בְּשֶׁבַע.",
+              "en": "He comes every day at seven."
+            },
+            "הִיא": {
+              "text": "הִיא בָּאָה מִנְּתַנְיָה.",
+              "en": "She comes from Netanya."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ בָּאוֹת עוֹד מְעַט.",
+              "en": "We (women) are coming soon."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם בָּאִים לַיָּם?",
+              "en": "Are you (plural) coming to the beach?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן בָּאוֹת לַהוֹפָעָה הָעֶרֶב?",
+              "en": "Are you (women) coming to the show tonight?"
+            },
+            "הֵם": {
+              "text": "הֵם בָּאִים לְכָאן כָּל שַׁבָּת.",
+              "en": "They come here every Saturday."
+            },
+            "הֵן": {
+              "text": "הֵן בָּאוֹת בָּאוֹטוֹבּוּס.",
+              "en": "They (women) are coming by bus."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אָבוֹא",
+            "אַתָּה": "תָּבוֹא",
+            "אַתְּ": "תָּבוֹאִי",
+            "הוּא": "יָבוֹא",
+            "הִיא": "תָּבוֹא",
+            "אֲנַחְנוּ": "נָבוֹא",
+            "אַתֶּם": "תָּבוֹאוּ",
+            "אַתֶּן": "תָּבוֹאוּ",
+            "הֵם": "יָבוֹאוּ",
+            "הֵן": "יָבוֹאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אָבוֹא אֵלֶיךָ אַחֲרֵי הָעֲבוֹדָה.",
+              "en": "I'll come to you (a man) after work."
+            },
+            "אַתָּה": {
+              "text": "תָּבוֹא לֶאֱכוֹל אִיתָּנוּ?",
+              "en": "Will you (a man) come eat with us?"
+            },
+            "אַתְּ": {
+              "text": "תָּבוֹאִי מָחָר, רוֹנִית?",
+              "en": "Will you come tomorrow, Ronit?"
+            },
+            "הוּא": {
+              "text": "הוּא יָבוֹא בְּעוֹד שָׁעָה.",
+              "en": "He'll come in an hour."
+            },
+            "הִיא": {
+              "text": "הִיא תָּבוֹא עִם הַיְּלָדִים.",
+              "en": "She'll come with the kids."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נָבוֹא לְעַכּוֹ בַּקַּיִץ.",
+              "en": "We'll come to Acre in the summer."
+            },
+            "אַתֶּם": {
+              "text": "תָּבוֹאוּ לַחֲתוּנָּה שֶׁלִּי?",
+              "en": "Will you (plural) come to my wedding?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תָּבוֹאוּ בְּשַׁבָּת?",
+              "en": "Will you (women) come on Saturday?"
+            },
+            "הֵם": {
+              "text": "הֵם יָבוֹאוּ בְּסוֹף הַשָּׁבוּעַ.",
+              "en": "They'll come at the end of the week."
+            },
+            "הֵן": {
+              "text": "הֵן יָבוֹאוּ לַאֲרוּחַת עֶרֶב.",
+              "en": "They (women) will come for dinner."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "בּוֹא",
+            "אַתְּ": "בּוֹאִי",
+            "אַתֶּם": "בּוֹאוּ",
+            "אַתֶּן": "בּוֹאוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "בּוֹא הֵנָּה, עִידּוֹ!",
+              "en": "Come here, Ido!"
+            },
+            "אַתְּ": {
+              "text": "בּוֹאִי אִיתִּי, מָאיָה.",
+              "en": "Come with me, Maya."
+            },
+            "אַתֶּם": {
+              "text": "בּוֹאוּ מַהֵר, הָאוֹכֶל מוּכָן!",
+              "en": "Come quickly, everyone, the food is ready!"
+            },
+            "אַתֶּן": {
+              "text": "בּוֹאוּ, בָּנוֹת, מַתְחִילִים!",
+              "en": "Come on, girls, we're starting!"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לָבוֹא"
+      },
+      "count_splits": [
+        {
+          "form": "בָּא",
+          "count": 851,
+          "verb_share": 0.7,
+          "notes": "rest: non-verb 30%"
+        },
+        {
+          "form": "בָּאָה",
+          "count": 371,
+          "verb_share": 0.65,
+          "notes": "rest: non-verb 35%"
+        },
+        {
+          "form": "בָּאִים",
+          "count": 94,
+          "verb_share": 0.8,
+          "notes": "rest: non-verb 20%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 3978 = בּוֹא 1204, בּוֹאוּ 461, לָבוֹא 436, בּוֹאִי 224, יָבוֹא 223, תָּבוֹא 166, בָּאתִי 98, אָבוֹא 72, בָּאתָ 52, בָּאוּ 51, תָּבוֹאִי 37, יָבוֹאוּ 21, תָּבוֹאוּ 21; split: בָּא 596 of 851, בָּאָה 241 of 371, בָּאִים 75 of 94 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "רָאָה",
+      "translation": "to see",
+      "total_count": 3616,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "רָאִיתִי",
+            "אַתָּה": "רָאִיתָ",
+            "אַתְּ": "רָאִית",
+            "הוּא": "רָאָה",
+            "הִיא": "רָאֲתָה",
+            "אֲנַחְנוּ": "רָאִינוּ",
+            "אַתֶּם": "רְאִיתֶם",
+            "אַתֶּן": "רְאִיתֶן",
+            "הֵם": "רָאוּ",
+            "הֵן": "רָאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "רָאִיתִי אֶת הַסֶּרֶט הַזֶּה.",
+              "en": "I saw this movie."
+            },
+            "אַתָּה": {
+              "text": "רָאִיתָ אֶת דָּנִי הַיּוֹם?",
+              "en": "Did you see Dani today?"
+            },
+            "אַתְּ": {
+              "text": "רָאִית אֶת הַמַּפְתְּחוֹת שֶׁלִּי?",
+              "en": "Did you (to a woman) see my keys?"
+            },
+            "הוּא": {
+              "text": "הוּא רָאָה אוֹתָנוּ בַּשּׁוּק.",
+              "en": "He saw us at the market."
+            },
+            "הִיא": {
+              "text": "הִיא רָאֲתָה אֶת הַיָּם מֵהַחַלּוֹן.",
+              "en": "She saw the sea from the window."
+            },
+            "אֲנַחְנוּ": {
+              "text": "רָאִינוּ אֶת מָאיָה בְּחֵיפָה.",
+              "en": "We saw Maya in Haifa."
+            },
+            "אַתֶּם": {
+              "text": "רְאִיתֶם אֶת הַחֲדָשׁוֹת אֶתְמוֹל?",
+              "en": "Did you (plural) see the news yesterday?"
+            },
+            "אַתֶּן": {
+              "text": "רְאִיתֶן אֶת הַשִּׂמְלָה הַחֲדָשָׁה?",
+              "en": "Did you (to women) see the new dress?"
+            },
+            "הֵם": {
+              "text": "הֵם רָאוּ צִיפּוֹר גְּדוֹלָה.",
+              "en": "They saw a big bird."
+            },
+            "הֵן": {
+              "text": "הֵן רָאוּ אֶת לִיאַת בָּאוֹטוֹבּוּס.",
+              "en": "They (women) saw Liat on the bus."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "רוֹאֶה / רוֹאָה",
+            "אַתָּה": "רוֹאֶה",
+            "אַתְּ": "רוֹאָה",
+            "הוּא": "רוֹאֶה",
+            "הִיא": "רוֹאָה",
+            "אֲנַחְנוּ": "רוֹאִים / רוֹאוֹת",
+            "אַתֶּם": "רוֹאִים",
+            "אַתֶּן": "רוֹאוֹת",
+            "הֵם": "רוֹאִים",
+            "הֵן": "רוֹאוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי לֹא רוֹאֶה כְּלוּם.",
+              "en": "I (a man) can't see anything."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה רוֹאֶה אֶת הַבַּיִת הַהוּא?",
+              "en": "Do you see that house?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ רוֹאָה אֶת יוֹסִי?",
+              "en": "Do you (to a woman) see Yossi?"
+            },
+            "הוּא": {
+              "text": "הוּא רוֹאֶה אֶת הֶהָרִים מִכָּאן.",
+              "en": "He sees the mountains from here."
+            },
+            "הִיא": {
+              "text": "הִיא רוֹאָה אֶת הַחֲבֵרִים שֶׁלָּהּ כָּל יוֹם.",
+              "en": "She sees her friends every day."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ רוֹאוֹת סֶרֶט עַכְשָׁיו.",
+              "en": "We (women) are watching a movie now."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם רוֹאִים אֶת הָאוֹר?",
+              "en": "Do you (plural) see the light?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן רוֹאוֹת אֶת הַיְּלָדִים?",
+              "en": "Do you (to women) see the children?"
+            },
+            "הֵם": {
+              "text": "הֵם רוֹאִים אֶת הַיָּם מֵהַמִּרְפֶּסֶת.",
+              "en": "They see the sea from the balcony."
+            },
+            "הֵן": {
+              "text": "הֵן רוֹאוֹת אֶת סַבְתָּא בְּשַׁבָּת.",
+              "en": "They (women) see Grandma on Shabbat."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶרְאֶה",
+            "אַתָּה": "תִּרְאֶה",
+            "אַתְּ": "תִּרְאִי",
+            "הוּא": "יִרְאֶה",
+            "הִיא": "תִּרְאֶה",
+            "אֲנַחְנוּ": "נִרְאֶה",
+            "אַתֶּם": "תִּרְאוּ",
+            "אַתֶּן": "תִּרְאוּ",
+            "הֵם": "יִרְאוּ",
+            "הֵן": "יִרְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶרְאֶה אוֹתְךָ מָחָר.",
+              "en": "I'll see you tomorrow."
+            },
+            "אַתָּה": {
+              "text": "תִּרְאֶה אֶת עַכּוֹ בַּטִּיּוּל.",
+              "en": "You'll see Akko on the trip."
+            },
+            "אַתְּ": {
+              "text": "תִּרְאִי שֶׁהַכּוֹל יִהְיֶה בְּסֵדֶר.",
+              "en": "You'll see (to a woman) that everything will be fine."
+            },
+            "הוּא": {
+              "text": "הוּא יִרְאֶה אֶת הַתְּמוּנוֹת בָּעֶרֶב.",
+              "en": "He'll see the pictures in the evening."
+            },
+            "הִיא": {
+              "text": "הִיא תִּרְאֶה אֶת עִידּוֹ בִּירוּשָׁלַיִם.",
+              "en": "She'll see Ido in Jerusalem."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נִרְאֶה מָה יִקְרֶה.",
+              "en": "We'll see what happens."
+            },
+            "אַתֶּם": {
+              "text": "תִּרְאוּ אֶת אֵילַת בַּקַּיִץ.",
+              "en": "You (plural) will see Eilat in the summer."
+            },
+            "אַתֶּן": {
+              "text": "תִּרְאוּ אֶת הַבַּיִת הֶחָדָשׁ שֶׁלָּנוּ.",
+              "en": "You (to women) will see our new house."
+            },
+            "הֵם": {
+              "text": "הֵם יִרְאוּ אֶת הַמִּכְתָּב מָחָר.",
+              "en": "They'll see the letter tomorrow."
+            },
+            "הֵן": {
+              "text": "הֵן יִרְאוּ אֶת הַיָּם בִּנְתַנְיָה.",
+              "en": "They (women) will see the sea in Netanya."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "רְאֵה",
+            "אַתְּ": "רְאִי",
+            "אַתֶּם": "רְאוּ",
+            "אַתֶּן": "רְאוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "רְאֵה אֶת הַשֶּׁלֶט הַזֶּה.",
+              "en": "Look at this sign."
+            },
+            "אַתְּ": {
+              "text": "רְאִי כַּמָּה הוּא גָּדַל.",
+              "en": "See (to a woman) how much he's grown."
+            },
+            "אַתֶּם": {
+              "text": "רְאוּ אֶת הַשָּׁמַיִם!",
+              "en": "Look at the sky (to a group)!"
+            },
+            "אַתֶּן": {
+              "text": "רְאוּ מָה מָצָאתִי.",
+              "en": "See (to women) what I found."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִרְאוֹת"
+      },
+      "count_splits": [
+        {
+          "form": "נִרְאֶה",
+          "count": 1727,
+          "verb_share": 0.2,
+          "notes": "rest: 'נִרְאָה' 77%, non-verb 3%"
+        },
+        {
+          "form": "רוֹאֶה",
+          "count": 344,
+          "verb_share": 0.98,
+          "notes": "rest: non-verb 2%"
+        },
+        {
+          "form": "רָאָה",
+          "count": 256,
+          "verb_share": 0.99,
+          "notes": "rest: 'נִרְאָה' 1%"
+        },
+        {
+          "form": "תִּרְאִי",
+          "count": 47,
+          "verb_share": 0.98,
+          "notes": "rest: non-verb 2%"
+        },
+        {
+          "form": "תִּרְאוּ",
+          "count": 24,
+          "verb_share": 0.97,
+          "notes": "rest: 'יָרֵא' 2%, non-verb 1%"
+        },
+        {
+          "form": "יִרְאוּ",
+          "count": 20,
+          "verb_share": 0.97,
+          "notes": "rest: 'יָרֵא' 2%, non-verb 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 3616 = לִרְאוֹת 1018, רָאִיתִי 692, רָאִיתָ 197, תִּרְאֶה 166, רָאִינוּ 105, רוֹאִים 88, אֶרְאֶה 70, רוֹאָה 67, רָאֲתָה 66, רָאוּ 47, רְאִיתֶם 32, יִרְאֶה 24, רְאֵה 21; split: נִרְאֶה 345 of 1727, רוֹאֶה 337 of 344, רָאָה 253 of 256, תִּרְאִי 46 of 47, תִּרְאוּ 23 of 24, יִרְאוּ 19 of 20 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "דִּיבֵּר",
+      "translation": "to speak, to talk",
+      "total_count": 3029,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "דִּיבַּרְתִּי",
+            "אַתָּה": "דִּיבַּרְתָּ",
+            "אַתְּ": "דִּיבַּרְתְּ",
+            "הוּא": "דִּיבֵּר",
+            "הִיא": "דִּיבְּרָה",
+            "אֲנַחְנוּ": "דִּיבַּרְנוּ",
+            "אַתֶּם": "דִּיבַּרְתֶּם",
+            "אַתֶּן": "דִּיבַּרְתֶּן",
+            "הֵם": "דִּיבְּרוּ",
+            "הֵן": "דִּיבְּרוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "דִּיבַּרְתִּי עִם אִמָּא אֶתְמוֹל.",
+              "en": "I talked with Mom yesterday."
+            },
+            "אַתָּה": {
+              "text": "דִּיבַּרְתָּ עִם יוֹסִי?",
+              "en": "Did you (a man) talk to Yossi?"
+            },
+            "אַתְּ": {
+              "text": "דִּיבַּרְתְּ יָפֶה מְאוֹד.",
+              "en": "You (to a woman) spoke very nicely."
+            },
+            "הוּא": {
+              "text": "הוּא דִּיבֵּר בַּטֶּלֶפוֹן כָּל הָעֶרֶב.",
+              "en": "He talked on the phone all evening."
+            },
+            "הִיא": {
+              "text": "הִיא דִּיבְּרָה עִם הַמּוֹרָה.",
+              "en": "She spoke with the teacher."
+            },
+            "אֲנַחְנוּ": {
+              "text": "דִּיבַּרְנוּ עַל זֶה בָּאוֹטוֹבּוּס.",
+              "en": "We talked about it on the bus."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם דִּיבַּרְתֶּם יוֹתֵר מִדַּי.",
+              "en": "You (plural) talked too much."
+            },
+            "אַתֶּן": {
+              "text": "דִּיבַּרְתֶּן עִם מָאיָה?",
+              "en": "Did you (women) talk with Maya?"
+            },
+            "הֵם": {
+              "text": "הֵם דִּיבְּרוּ עִבְרִית בַּבַּיִת.",
+              "en": "They spoke Hebrew at home."
+            },
+            "הֵן": {
+              "text": "הֵן דִּיבְּרוּ עַד מְאוּחָר.",
+              "en": "They (women) talked until late."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "מְדַבֵּר / מְדַבֶּרֶת",
+            "אַתָּה": "מְדַבֵּר",
+            "אַתְּ": "מְדַבֶּרֶת",
+            "הוּא": "מְדַבֵּר",
+            "הִיא": "מְדַבֶּרֶת",
+            "אֲנַחְנוּ": "מְדַבְּרִים / מְדַבְּרוֹת",
+            "אַתֶּם": "מְדַבְּרִים",
+            "אַתֶּן": "מְדַבְּרוֹת",
+            "הֵם": "מְדַבְּרִים",
+            "הֵן": "מְדַבְּרוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי מְדַבֶּרֶת אַנְגְּלִית.",
+              "en": "I (a woman) speak English."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה מְדַבֵּר מַהֵר מִדַּי.",
+              "en": "You (a man) talk too fast."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ מְדַבֶּרֶת עִם דָּנִי?",
+              "en": "Are you (to a woman) talking to Dani?"
+            },
+            "הוּא": {
+              "text": "הוּא מְדַבֵּר הַרְבֵּה.",
+              "en": "He talks a lot."
+            },
+            "הִיא": {
+              "text": "הִיא מְדַבֶּרֶת בְּשֶׁקֶט.",
+              "en": "She speaks quietly."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ מְדַבְּרִים כָּל יוֹם.",
+              "en": "We talk every day."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם מְדַבְּרִים רוּסִית?",
+              "en": "Do you (plural) speak Russian?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן מְדַבְּרוֹת חָזָק מְאוֹד.",
+              "en": "You (women) are talking very loudly."
+            },
+            "הֵם": {
+              "text": "הֵם מְדַבְּרִים עַל כַּדּוּרֶגֶל.",
+              "en": "They're talking about soccer."
+            },
+            "הֵן": {
+              "text": "הֵן מְדַבְּרוֹת בַּמִּטְבָּח.",
+              "en": "They (women) are talking in the kitchen."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֲדַבֵּר",
+            "אַתָּה": "תְּדַבֵּר",
+            "אַתְּ": "תְּדַבְּרִי",
+            "הוּא": "יְדַבֵּר",
+            "הִיא": "תְּדַבֵּר",
+            "אֲנַחְנוּ": "נְדַבֵּר",
+            "אַתֶּם": "תְּדַבְּרוּ",
+            "אַתֶּן": "תְּדַבְּרוּ",
+            "הֵם": "יְדַבְּרוּ",
+            "הֵן": "יְדַבְּרוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲדַבֵּר אִיתּוֹ מָחָר.",
+              "en": "I'll talk to him tomorrow."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה תְּדַבֵּר רִאשׁוֹן.",
+              "en": "You (a man) will speak first."
+            },
+            "אַתְּ": {
+              "text": "תְּדַבְּרִי עִם לִיאַת בָּעֶרֶב?",
+              "en": "Will you (a woman) talk to Liat in the evening?"
+            },
+            "הוּא": {
+              "text": "הוּא יְדַבֵּר עִם הַמְּנַהֵל.",
+              "en": "He'll speak with the manager."
+            },
+            "הִיא": {
+              "text": "מָחָר הִיא תְּדַבֵּר בַּכִּיתָּה.",
+              "en": "Tomorrow she'll speak in class."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נְדַבֵּר אַחַר כָּךְ.",
+              "en": "We'll talk later."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם תְּדַבְּרוּ עִם הַשְּׁכֵנִים?",
+              "en": "Will you (plural) talk to the neighbors?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תְּדַבְּרוּ אַחֲרֵי הָאוֹכֶל.",
+              "en": "You (women) will speak after the meal."
+            },
+            "הֵם": {
+              "text": "הֵם יְדַבְּרוּ עִם הַיְּלָדִים.",
+              "en": "They'll talk with the kids."
+            },
+            "הֵן": {
+              "text": "הֵן יְדַבְּרוּ בַּטֶּלֶפוֹן מֵאֵילַת.",
+              "en": "They (women) will talk on the phone from Eilat."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "דַּבֵּר",
+            "אַתְּ": "דַּבְּרִי",
+            "אַתֶּם": "דַּבְּרוּ",
+            "אַתֶּן": "דַּבְּרוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "דַּבֵּר לְאַט, בְּבַקָּשָׁה.",
+              "en": "Speak slowly, please (to a man)."
+            },
+            "אַתְּ": {
+              "text": "דַּבְּרִי אִיתִּי!",
+              "en": "Talk to me! (to a woman)"
+            },
+            "אַתֶּם": {
+              "text": "דַּבְּרוּ בְּשֶׁקֶט, הַתִּינוֹק יָשֵׁן.",
+              "en": "Talk quietly, the baby's sleeping (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "בָּנוֹת, דַּבְּרוּ עִבְרִית!",
+              "en": "Girls, speak Hebrew!"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לְדַבֵּר"
+      },
+      "count_splits": [
+        {
+          "form": "דִּיבֵּר",
+          "count": 178,
+          "verb_share": 0.99,
+          "notes": "rest: 'דֻּבַּר' 1%"
+        }
+      ],
+      "notes": "binyan: pi'el | total_count 3029 = לְדַבֵּר 1219, מְדַבֵּר 612, מְדַבֶּרֶת 276, מְדַבְּרִים 246, נְדַבֵּר 94, דִּיבַּרְתִּי 86, תְּדַבֵּר 80, דִּיבַּרְנוּ 51, דִּיבְּרָה 48, דִּיבְּרוּ 48, דַּבֵּר 36, אֲדַבֵּר 32, דִּיבַּרְתָּ 25; split: דִּיבֵּר 176 of 178 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "נָתַן",
+      "translation": "to give; to let",
+      "total_count": 2524,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "נָתַתִּי",
+            "אַתָּה": "נָתַתָּ",
+            "אַתְּ": "נָתַתְּ",
+            "הוּא": "נָתַן",
+            "הִיא": "נָתְנָה",
+            "אֲנַחְנוּ": "נָתַנּוּ",
+            "אַתֶּם": "נְתַתֶּם",
+            "אַתֶּן": "נְתַתֶּן",
+            "הֵם": "נָתְנוּ",
+            "הֵן": "נָתְנוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "נָתַתִּי לוֹ אֶת הַסֵּפֶר.",
+              "en": "I gave him the book."
+            },
+            "אַתָּה": {
+              "text": "נָתַתָּ לְדָנִי אֶת הַמַּפְתֵּחַ?",
+              "en": "Did you give Dani the key?"
+            },
+            "אַתְּ": {
+              "text": "נָתַתְּ לִי עֵצָה טוֹבָה.",
+              "en": "You (a woman) gave me good advice."
+            },
+            "הוּא": {
+              "text": "הוּא נָתַן לָהּ פֶּרַח.",
+              "en": "He gave her a flower."
+            },
+            "הִיא": {
+              "text": "הִיא נָתְנָה לַכֶּלֶב מַיִם.",
+              "en": "She gave the dog water."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נָתַנּוּ לְרוֹנִית מַתָּנָה.",
+              "en": "We gave Ronit a present."
+            },
+            "אַתֶּם": {
+              "text": "נְתַתֶּם לָנוּ הַרְבֵּה עֶזְרָה.",
+              "en": "You (plural) gave us a lot of help."
+            },
+            "אַתֶּן": {
+              "text": "נְתַתֶּן לָהֶם כֶּסֶף?",
+              "en": "Did you (women) give them money?"
+            },
+            "הֵם": {
+              "text": "הֵם נָתְנוּ לִי מָקוֹם לָשֶׁבֶת.",
+              "en": "They gave me a place to sit."
+            },
+            "הֵן": {
+              "text": "הֵן נָתְנוּ לְמָאיָה עוּגָה.",
+              "en": "They (women) gave Maya a cake."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "נוֹתֵן / נוֹתֶנֶת",
+            "אַתָּה": "נוֹתֵן",
+            "אַתְּ": "נוֹתֶנֶת",
+            "הוּא": "נוֹתֵן",
+            "הִיא": "נוֹתֶנֶת",
+            "אֲנַחְנוּ": "נוֹתְנִים / נוֹתְנוֹת",
+            "אַתֶּם": "נוֹתְנִים",
+            "אַתֶּן": "נוֹתְנוֹת",
+            "הֵם": "נוֹתְנִים",
+            "הֵן": "נוֹתְנוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי נוֹתֶנֶת לֶחָתוּל אוֹכֶל כָּל בּוֹקֶר.",
+              "en": "I (a woman) give the cat food every morning."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה נוֹתֵן לִי רַק בְּעָיוֹת.",
+              "en": "You give me nothing but problems."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ נוֹתֶנֶת לוֹ יוֹתֵר מִדַּי.",
+              "en": "You (a woman) give him too much."
+            },
+            "הוּא": {
+              "text": "הוּא נוֹתֵן שִׁיעוּרִים בְּחֵיפָה.",
+              "en": "He gives lessons in Haifa."
+            },
+            "הִיא": {
+              "text": "הִיא נוֹתֶנֶת לָנוּ כּוֹחַ.",
+              "en": "She gives us strength."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ נוֹתְנִים לָהֶם זְמַן לַחְשׁוֹב.",
+              "en": "We give them time to think."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם נוֹתְנִים לוֹ הִזְדַּמְּנוּת?",
+              "en": "Are you (plural) giving him a chance?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן נוֹתְנוֹת לָנוּ הַשְׁרָאָה.",
+              "en": "You (women) inspire us."
+            },
+            "הֵם": {
+              "text": "הֵם לֹא נוֹתְנִים לִי לִישׁוֹן.",
+              "en": "They don't let me sleep."
+            },
+            "הֵן": {
+              "text": "הֵן נוֹתְנוֹת פְּרָחִים לְכָל הָאוֹרְחִים.",
+              "en": "They (women) give flowers to all the guests."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶתֵּן",
+            "אַתָּה": "תִּתֵּן",
+            "אַתְּ": "תִּתְּנִי",
+            "הוּא": "יִתֵּן",
+            "הִיא": "תִּתֵּן",
+            "אֲנַחְנוּ": "נִתֵּן",
+            "אַתֶּם": "תִּתְּנוּ",
+            "אַתֶּן": "תִּתְּנוּ",
+            "הֵם": "יִתְּנוּ",
+            "הֵן": "יִתְּנוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶתֵּן לְךָ תְּשׁוּבָה מָחָר.",
+              "en": "I'll give you an answer tomorrow."
+            },
+            "אַתָּה": {
+              "text": "תִּתֵּן לִי אֶת הַטֶּלֶפוֹן?",
+              "en": "Will you give me the phone?"
+            },
+            "אַתְּ": {
+              "text": "תִּתְּנִי לְיוֹסִי לְנַסּוֹת?",
+              "en": "Will you (a woman) let Yossi try?"
+            },
+            "הוּא": {
+              "text": "הוּא יִתֵּן לָךְ אֶת הַכְּתוֹבֶת.",
+              "en": "He'll give you (a woman) the address."
+            },
+            "הִיא": {
+              "text": "הִיא תִּתֵּן הַרְצָאָה בִּירוּשָׁלַיִם.",
+              "en": "She'll give a lecture in Jerusalem."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נִתֵּן לָהֶם לְהַחְלִיט לְבַד.",
+              "en": "We'll let them decide on their own."
+            },
+            "אַתֶּם": {
+              "text": "תִּתְּנוּ לִי לַעֲזוֹר לָכֶם?",
+              "en": "Will you (plural) let me help you?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תִּתְּנוּ לָהּ אֶת הַמַּתָּנָה.",
+              "en": "You (women) will give her the present."
+            },
+            "הֵם": {
+              "text": "הֵם יִתְּנוּ לָנוּ אֶת הַחֶדֶר הַגָּדוֹל.",
+              "en": "They'll give us the big room."
+            },
+            "הֵן": {
+              "text": "הֵן יִתְּנוּ לְעִידּוֹ אֶת הַכַּדּוּר.",
+              "en": "They (women) will give Ido the ball."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "תֵּן",
+            "אַתְּ": "תְּנִי",
+            "אַתֶּם": "תְּנוּ",
+            "אַתֶּן": "תְּנוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "תֵּן לִי אֶת הַמֶּלַח, בְּבַקָּשָׁה.",
+              "en": "Pass me the salt, please."
+            },
+            "אַתְּ": {
+              "text": "תְּנִי לוֹ לְדַבֵּר!",
+              "en": "Let him speak! (to a woman)"
+            },
+            "אַתֶּם": {
+              "text": "תְּנוּ לָהֶם לְשַׂחֵק בַּחוּץ.",
+              "en": "Let them play outside. (to a group)"
+            },
+            "אַתֶּן": {
+              "text": "תְּנוּ לְלִיאַת אֶת הַמִּכְתָּב.",
+              "en": "Give Liat the letter. (to women)"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לָתֵת"
+      },
+      "count_splits": [
+        {
+          "form": "נָתַן",
+          "count": 349,
+          "verb_share": 0.99,
+          "notes": "rest: 'נִתַּן' 1%"
+        },
+        {
+          "form": "נוֹתֵן",
+          "count": 179,
+          "verb_share": 0.98,
+          "notes": "rest: non-verb 2%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 2524 = תֵּן 573, לָתֵת 466, תְּנִי 154, נָתַתִּי 139, תִּתֵּן 112, נָתְנָה 111, תְּנוּ 100, נָתְנוּ 62, נָתַתָּ 56, נִיתֵּן 47, נוֹתֶנֶת 47, נוֹתְנִים 44, תִּיתֵּן 44, יִתֵּן 27, תִּתְּנִי 21; split: נָתַן 346 of 349, נוֹתֵן 175 of 179 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "הִגִּיעַ",
+      "translation": "to arrive, to reach",
+      "total_count": 2445,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "הִגַּעְתִּי",
+            "אַתָּה": "הִגַּעְתָּ",
+            "אַתְּ": "הִגַּעַתְּ",
+            "הוּא": "הִגִּיעַ",
+            "הִיא": "הִגִּיעָה",
+            "אֲנַחְנוּ": "הִגַּעְנוּ",
+            "אַתֶּם": "הִגַּעְתֶּם",
+            "אַתֶּן": "הִגַּעְתֶּן",
+            "הֵם": "הִגִּיעוּ",
+            "הֵן": "הִגִּיעוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "הִגַּעְתִּי הַבַּיְתָה מְאוּחָר.",
+              "en": "I got home late."
+            },
+            "אַתָּה": {
+              "text": "מָתַי הִגַּעְתָּ לְחֵיפָה?",
+              "en": "When did you (to a man) get to Haifa?"
+            },
+            "אַתְּ": {
+              "text": "הִגַּעַתְּ בְּדִיּוּק בַּזְּמַן.",
+              "en": "You (to a woman) arrived right on time."
+            },
+            "הוּא": {
+              "text": "הוּא הִגִּיעַ לָעֲבוֹדָה בְּאוֹטוֹבּוּס.",
+              "en": "He came to work by bus."
+            },
+            "הִיא": {
+              "text": "הִיא הִגִּיעָה מִיְּרוּשָׁלַיִם אֶתְמוֹל.",
+              "en": "She came from Jerusalem yesterday."
+            },
+            "אֲנַחְנוּ": {
+              "text": "הִגַּעְנוּ לְאֵילַת בַּלַּיְלָה.",
+              "en": "We arrived in Eilat at night."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם הִגַּעְתֶּם מוּקְדָּם מִדַּי.",
+              "en": "You (plural) came too early."
+            },
+            "אַתֶּן": {
+              "text": "הִגַּעְתֶּן לַמְּסִיבָּה?",
+              "en": "Did you (women) make it to the party?"
+            },
+            "הֵם": {
+              "text": "הֵם הִגִּיעוּ לִטְבֶרְיָה בַּצָּהֳרַיִם.",
+              "en": "They got to Tiberias at noon."
+            },
+            "הֵן": {
+              "text": "הֵן הִגִּיעוּ עִם הַיְּלָדִים.",
+              "en": "They (women) came with the kids."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "מַגִּיעַ / מַגִּיעָה",
+            "אַתָּה": "מַגִּיעַ",
+            "אַתְּ": "מַגִּיעָה",
+            "הוּא": "מַגִּיעַ",
+            "הִיא": "מַגִּיעָה",
+            "אֲנַחְנוּ": "מַגִּיעִים / מַגִּיעוֹת",
+            "אַתֶּם": "מַגִּיעִים",
+            "אַתֶּן": "מַגִּיעוֹת",
+            "הֵם": "מַגִּיעִים",
+            "הֵן": "מַגִּיעוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי מַגִּיעָה בְּעוֹד עֶשֶׂר דַּקּוֹת.",
+              "en": "I (a woman) will be there in ten minutes."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה מַגִּיעַ הָעֶרֶב?",
+              "en": "Are you (to a man) coming tonight?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ מַגִּיעָה לַפְּגִישָׁה מָחָר?",
+              "en": "Are you (to a woman) coming to the meeting tomorrow?"
+            },
+            "הוּא": {
+              "text": "הוּא תָּמִיד מַגִּיעַ בִּזְמַן.",
+              "en": "He always arrives on time."
+            },
+            "הִיא": {
+              "text": "הִיא מַגִּיעָה מִנְּתַנְיָה.",
+              "en": "She's coming from Netanya."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ מַגִּיעִים בָּרַכֶּבֶת.",
+              "en": "We're coming by train."
+            },
+            "אַתֶּם": {
+              "text": "מָתַי אַתֶּם מַגִּיעִים?",
+              "en": "When are you (plural) arriving?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן מַגִּיעוֹת לַחֲתוּנָּה?",
+              "en": "Are you (women) coming to the wedding?"
+            },
+            "הֵם": {
+              "text": "הֵם מַגִּיעִים כָּל שָׁבוּעַ.",
+              "en": "They come every week."
+            },
+            "הֵן": {
+              "text": "הֵן מַגִּיעוֹת בְּשֶׁבַע בַּבֹּקֶר.",
+              "en": "They (women) arrive at seven in the morning."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אַגִּיעַ",
+            "אַתָּה": "תַּגִּיעַ",
+            "אַתְּ": "תַּגִּיעִי",
+            "הוּא": "יַגִּיעַ",
+            "הִיא": "תַּגִּיעַ",
+            "אֲנַחְנוּ": "נַגִּיעַ",
+            "אַתֶּם": "תַּגִּיעוּ",
+            "אַתֶּן": "תַּגִּיעוּ",
+            "הֵם": "יַגִּיעוּ",
+            "הֵן": "יַגִּיעוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אַגִּיעַ אֵלֶיךָ אַחֲרֵי הָעֲבוֹדָה.",
+              "en": "I'll come over to you (to a man) after work."
+            },
+            "אַתָּה": {
+              "text": "תַּגִּיעַ לְעַכּוֹ לִפְנֵי הַחוֹשֶׁךְ?",
+              "en": "Will you (to a man) reach Akko before dark?"
+            },
+            "אַתְּ": {
+              "text": "תַּגִּיעִי אֵלֵינוּ בְּשַׁבָּת?",
+              "en": "Will you (to a woman) come over to us on Saturday?"
+            },
+            "הוּא": {
+              "text": "הוּא יַגִּיעַ בְּעוֹד שָׁעָה.",
+              "en": "He'll arrive in an hour."
+            },
+            "הִיא": {
+              "text": "הִיא תַּגִּיעַ מָחָר בַּבֹּקֶר.",
+              "en": "She'll arrive tomorrow morning."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אוּלַי נַגִּיעַ קְצָת מְאוּחָר.",
+              "en": "We might arrive a bit late."
+            },
+            "אַתֶּם": {
+              "text": "תַּגִּיעוּ לַמִּשְׂחָק?",
+              "en": "Will you (plural) come to the game?"
+            },
+            "אַתֶּן": {
+              "text": "תַּגִּיעוּ אִיתָּנוּ לַיָּם?",
+              "en": "Will you (women) come to the beach with us?"
+            },
+            "הֵם": {
+              "text": "הֵם יַגִּיעוּ רַק בָּעֶרֶב.",
+              "en": "They'll only arrive in the evening."
+            },
+            "הֵן": {
+              "text": "הֵן יַגִּיעוּ לַכִּיתָּה בְּעוֹד רֶגַע.",
+              "en": "They (women) will get to class in a moment."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "הַגַּע",
+            "אַתְּ": "הַגִּיעִי",
+            "אַתֶּם": "הַגִּיעוּ",
+            "אַתֶּן": "הַגִּיעוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "הַגַּע לְכָאן מַהֵר!",
+              "en": "Get here fast! (to a man)"
+            },
+            "אַתְּ": {
+              "text": "הַגִּיעִי בְּשָׁעָה שְׁמוֹנֶה.",
+              "en": "Be here at eight o'clock. (to a woman)"
+            },
+            "אַתֶּם": {
+              "text": "הַגִּיעוּ בִּזְמַן, בְּבַקָּשָׁה.",
+              "en": "Please arrive on time. (to a group)"
+            },
+            "אַתֶּן": {
+              "text": "הַגִּיעוּ לַכְּנִיסָה הָרָאשִׁית.",
+              "en": "Come to the main entrance. (to women)"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לְהַגִּיעַ"
+      },
+      "count_splits": [],
+      "notes": "binyan: hif'il | total_count 2445 = הִגִּיעַ 622, לְהַגִּיעַ 352, מַגִּיעַ 329, הִגַּעְתִּי 197, יַגִּיעַ 172, הִגִּיעָה 130, הִגִּיעוּ 120, תַּגִּיעַ 106, הִגַּעְנוּ 93, מַגִּיעָה 74, אַגִּיעַ 70, הִגַּעְתָּ 60, מַגִּיעִים 54, נַגִּיעַ 43, יַגִּיעוּ 23 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "אָכַל",
+      "translation": "to eat",
+      "total_count": 1857,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "אָכַלְתִּי",
+            "אַתָּה": "אָכַלְתָּ",
+            "אַתְּ": "אָכַלְתְּ",
+            "הוּא": "אָכַל",
+            "הִיא": "אָכְלָה",
+            "אֲנַחְנוּ": "אָכַלְנוּ",
+            "אַתֶּם": "אֲכַלְתֶּם",
+            "אַתֶּן": "אֲכַלְתֶּן",
+            "הֵם": "אָכְלוּ",
+            "הֵן": "אָכְלוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אָכַלְתִּי פִּיצָה בַּצָּהֳרַיִם.",
+              "en": "I ate pizza at noon."
+            },
+            "אַתָּה": {
+              "text": "אָכַלְתָּ כְּבָר אֲרוּחַת בּוֹקֶר?",
+              "en": "Have you (a man) had breakfast yet?"
+            },
+            "אַתְּ": {
+              "text": "מָה אָכַלְתְּ אֶתְמוֹל, רוֹנִית?",
+              "en": "What did you eat yesterday, Ronit?"
+            },
+            "הוּא": {
+              "text": "הוּא אָכַל תַּפּוּחַ גָּדוֹל.",
+              "en": "He ate a big apple."
+            },
+            "הִיא": {
+              "text": "הִיא אָכְלָה סָלָט בַּמִּסְעָדָה.",
+              "en": "She ate a salad at the restaurant."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אָכַלְנוּ אֵצֶל סַבְתָּא בְּשַׁבָּת.",
+              "en": "We ate at Grandma's on Saturday."
+            },
+            "אַתֶּם": {
+              "text": "אֲכַלְתֶּם בְּמִסְעָדָה טוֹבָה בְּחֵיפָה?",
+              "en": "Did you (plural) eat at a good restaurant in Haifa?"
+            },
+            "אַתֶּן": {
+              "text": "אֲכַלְתֶּן אֶת הַלֶּחֶם?",
+              "en": "Did you (women) eat the bread?"
+            },
+            "הֵם": {
+              "text": "הֵם אָכְלוּ מְאוּחָר בַּלַּיְלָה.",
+              "en": "They ate late at night."
+            },
+            "הֵן": {
+              "text": "הֵן אָכְלוּ גְּלִידָה בַּיָּם.",
+              "en": "They (women) ate ice cream at the beach."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "אוֹכֵל / אוֹכֶלֶת",
+            "אַתָּה": "אוֹכֵל",
+            "אַתְּ": "אוֹכֶלֶת",
+            "הוּא": "אוֹכֵל",
+            "הִיא": "אוֹכֶלֶת",
+            "אֲנַחְנוּ": "אוֹכְלִים / אוֹכְלוֹת",
+            "אַתֶּם": "אוֹכְלִים",
+            "אַתֶּן": "אוֹכְלוֹת",
+            "הֵם": "אוֹכְלִים",
+            "הֵן": "אוֹכְלוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי לֹא אוֹכֵל בָּשָׂר.",
+              "en": "I (a man) don't eat meat."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה אוֹכֵל מַהֵר מִדַּי.",
+              "en": "You (a man) eat too fast."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ אוֹכֶלֶת אִיתָּנוּ הָעֶרֶב?",
+              "en": "Are you (a woman) eating with us tonight?"
+            },
+            "הוּא": {
+              "text": "הוּא אוֹכֵל תָּמִיד בַּמִּטְבָּח.",
+              "en": "He always eats in the kitchen."
+            },
+            "הִיא": {
+              "text": "הִיא אוֹכֶלֶת הַרְבֵּה פֵּירוֹת.",
+              "en": "She eats a lot of fruit."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ אוֹכְלִים אֲרוּחַת עֶרֶב בְּשֶׁבַע.",
+              "en": "We eat dinner at seven."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם אוֹכְלִים בַּבַּיִת אוֹ בַּחוּץ?",
+              "en": "Are you (plural) eating at home or out?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן אוֹכְלוֹת חוּמוּס?",
+              "en": "Do you (women) eat hummus?"
+            },
+            "הֵם": {
+              "text": "הֵם אוֹכְלִים בְּבֵית הַסֵּפֶר.",
+              "en": "They eat at school."
+            },
+            "הֵן": {
+              "text": "הֵן אוֹכְלוֹת לְאַט.",
+              "en": "They (women) eat slowly."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אוֹכַל",
+            "אַתָּה": "תֹּאכַל",
+            "אַתְּ": "תֹּאכְלִי",
+            "הוּא": "יֹאכַל",
+            "הִיא": "תֹּאכַל",
+            "אֲנַחְנוּ": "נֹאכַל",
+            "אַתֶּם": "תֹּאכְלוּ",
+            "אַתֶּן": "תֹּאכְלוּ",
+            "הֵם": "יֹאכְלוּ",
+            "הֵן": "יֹאכְלוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אוֹכַל אַחֲרֵי הָעֲבוֹדָה.",
+              "en": "I'll eat after work."
+            },
+            "אַתָּה": {
+              "text": "מָה תֹּאכַל לַאֲרוּחַת צָהֳרַיִם?",
+              "en": "What will you (a man) have for lunch?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ תֹּאכְלִי מַשֶּׁהוּ לִפְנֵי הַטִּיסָה?",
+              "en": "Will you (a woman) eat something before the flight?"
+            },
+            "הוּא": {
+              "text": "הוּא יֹאכַל אִיתָּנוּ מָחָר.",
+              "en": "He'll eat with us tomorrow."
+            },
+            "הִיא": {
+              "text": "הִיא תֹּאכַל אֵצֶל מָאיָה.",
+              "en": "She'll eat at Maya's."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נֹאכַל בְּמִסְעָדָה בְּאֵילַת.",
+              "en": "We'll eat at a restaurant in Eilat."
+            },
+            "אַתֶּם": {
+              "text": "תֹּאכְלוּ עוֹד קְצָת?",
+              "en": "Will you (plural) have a bit more?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תֹּאכְלוּ בַּדֶּרֶךְ?",
+              "en": "Will you (women) eat on the way?"
+            },
+            "הֵם": {
+              "text": "הֵם יֹאכְלוּ בְּשֵׁשׁ.",
+              "en": "They'll eat at six."
+            },
+            "הֵן": {
+              "text": "הֵן יֹאכְלוּ אַחֲרֵי הַהַצָּגָה.",
+              "en": "They (women) will eat after the show."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "אֱכוֹל",
+            "אַתְּ": "אִכְלִי",
+            "אַתֶּם": "אִכְלוּ",
+            "אַתֶּן": "אִכְלוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "אֱכוֹל לְאַט!",
+              "en": "Eat slowly! (to a man)"
+            },
+            "אַתְּ": {
+              "text": "אִכְלִי אֶת הַסָּלָט.",
+              "en": "Eat the salad. (to a woman)"
+            },
+            "אַתֶּם": {
+              "text": "אִכְלוּ לִפְנֵי שֶׁזֶּה מִתְקָרֵר!",
+              "en": "Eat before it gets cold! (to a group)"
+            },
+            "אַתֶּן": {
+              "text": "אִכְלוּ, יֵשׁ עוֹד הַרְבֵּה.",
+              "en": "Eat, there's plenty more. (to women)"
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לֶאֱכוֹל"
+      },
+      "count_splits": [
+        {
+          "form": "אָכַל",
+          "count": 189,
+          "verb_share": 0.99,
+          "notes": "rest: 'נֶאֱכַל' 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 1857 = לֶאֱכוֹל 666, אוֹכֵל 237, אָכַלְתִּי 181, אוֹכְלִים 139, אוֹכֶלֶת 114, אָכַלְתָּ 74, תֹּאכַל 73, אָכַלְנוּ 54, אָכְלוּ 37, נֹאכַל 37, אֱכוֹל 36, אָכְלָה 22; split: אָכַל 187 of 189 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "קָרָא",
+      "translation": "to read; to call",
+      "total_count": 1729,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "קָרָאתִי",
+            "אַתָּה": "קָרָאתָ",
+            "אַתְּ": "קָרָאת",
+            "הוּא": "קָרָא",
+            "הִיא": "קָרְאָה",
+            "אֲנַחְנוּ": "קָרָאנוּ",
+            "אַתֶּם": "קְרָאתֶם",
+            "אַתֶּן": "קְרָאתֶן",
+            "הֵם": "קָרְאוּ",
+            "הֵן": "קָרְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "קָרָאתִי סֵפֶר טוֹב אֶתְמוֹל.",
+              "en": "I read a good book yesterday."
+            },
+            "אַתָּה": {
+              "text": "קָרָאתָ אֶת הַמִּכְתָּב?",
+              "en": "Did you (to a man) read the letter?"
+            },
+            "אַתְּ": {
+              "text": "קָרָאת לְדָנִי בַּבּוֹקֶר?",
+              "en": "Did you (to a woman) call Dani in the morning?"
+            },
+            "הוּא": {
+              "text": "הוּא קָרָא אֶת הָעִיתּוֹן.",
+              "en": "He read the newspaper."
+            },
+            "הִיא": {
+              "text": "הִיא קָרְאָה לִי מֵהַחַלּוֹן.",
+              "en": "She called to me from the window."
+            },
+            "אֲנַחְנוּ": {
+              "text": "קָרָאנוּ אֶת הַשֶּׁלֶט בַּכְּנִיסָה.",
+              "en": "We read the sign at the entrance."
+            },
+            "אַתֶּם": {
+              "text": "קְרָאתֶם אֶת הַהוֹרָאוֹת?",
+              "en": "Did you (plural) read the instructions?"
+            },
+            "אַתֶּן": {
+              "text": "קְרָאתֶן שִׁיר יָפֶה מְאוֹד.",
+              "en": "You (women) read a very nice poem."
+            },
+            "הֵם": {
+              "text": "הֵם קָרְאוּ לַבֵּן שֶׁלָּהֶם עִידּוֹ.",
+              "en": "They named their son Ido."
+            },
+            "הֵן": {
+              "text": "הֵן קָרְאוּ סִיפּוּר לְמָאיָה.",
+              "en": "They (women) read Maya a story."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "קוֹרֵא / קוֹרֵאת",
+            "אַתָּה": "קוֹרֵא",
+            "אַתְּ": "קוֹרֵאת",
+            "הוּא": "קוֹרֵא",
+            "הִיא": "קוֹרֵאת",
+            "אֲנַחְנוּ": "קוֹרְאִים / קוֹרְאוֹת",
+            "אַתֶּם": "קוֹרְאִים",
+            "אַתֶּן": "קוֹרְאוֹת",
+            "הֵם": "קוֹרְאִים",
+            "הֵן": "קוֹרְאוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי קוֹרֵא כָּל עֶרֶב.",
+              "en": "I (a man) read every evening."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה קוֹרֵא מַהֵר מְאוֹד.",
+              "en": "You (to a man) read very fast."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ קוֹרֵאת עִבְרִית?",
+              "en": "Do you (to a woman) read Hebrew?"
+            },
+            "הוּא": {
+              "text": "הוּא קוֹרֵא לַמּוֹרָה.",
+              "en": "He is calling the teacher."
+            },
+            "הִיא": {
+              "text": "הִיא קוֹרֵאת סֵפֶר בַּגִּינָּה.",
+              "en": "She is reading a book in the garden."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ קוֹרְאוֹת אֶת אוֹתוֹ סֵפֶר.",
+              "en": "We (women) are reading the same book."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם קוֹרְאִים עִיתּוֹן כָּל יוֹם?",
+              "en": "Do you (plural) read a newspaper every day?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן קוֹרְאוֹת יָפֶה.",
+              "en": "You (women) read beautifully."
+            },
+            "הֵם": {
+              "text": "הֵם קוֹרְאִים לוֹ יוֹסִי.",
+              "en": "They call him Yossi."
+            },
+            "הֵן": {
+              "text": "הֵן קוֹרְאוֹת מִכְתָּבִים מֵהַבַּיִת.",
+              "en": "They (women) are reading letters from home."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶקְרָא",
+            "אַתָּה": "תִּקְרָא",
+            "אַתְּ": "תִּקְרְאִי",
+            "הוּא": "יִקְרָא",
+            "הִיא": "תִּקְרָא",
+            "אֲנַחְנוּ": "נִקְרָא",
+            "אַתֶּם": "תִּקְרְאוּ",
+            "אַתֶּן": "תִּקְרְאוּ",
+            "הֵם": "יִקְרְאוּ",
+            "הֵן": "יִקְרְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶקְרָא אֶת זֶה מָחָר.",
+              "en": "I'll read it tomorrow."
+            },
+            "אַתָּה": {
+              "text": "תִּקְרָא לִי כְּשֶׁאַתָּה מוּכָן.",
+              "en": "Call me when you're ready (to a man)."
+            },
+            "אַתְּ": {
+              "text": "מָתַי תִּקְרְאִי אֶת הַסֵּפֶר?",
+              "en": "When will you (to a woman) read the book?"
+            },
+            "הוּא": {
+              "text": "הוּא יִקְרָא לָנוּ בָּעֶרֶב.",
+              "en": "He'll call us in the evening."
+            },
+            "הִיא": {
+              "text": "הִיא תִּקְרָא אֶת הַשְּׁאֵלָה בְּקוֹל.",
+              "en": "She'll read the question aloud."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נִקְרָא לְרוֹנִית לֶאֱכוֹל.",
+              "en": "We'll call Ronit to come eat."
+            },
+            "אַתֶּם": {
+              "text": "תִּקְרְאוּ אֶת הַפֶּרֶק עַד יוֹם רִאשׁוֹן.",
+              "en": "You (plural) will read the chapter by Sunday."
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תִּקְרְאוּ רִאשׁוֹנוֹת.",
+              "en": "You (women) will read first."
+            },
+            "הֵם": {
+              "text": "הֵם יִקְרְאוּ אֶת הַמִּכְתָּב בַּבַּיִת.",
+              "en": "They'll read the letter at home."
+            },
+            "הֵן": {
+              "text": "הֵן יִקְרְאוּ לְךָ אַחַר כָּךְ.",
+              "en": "They (women) will call you later."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "קְרָא",
+            "אַתְּ": "קִרְאִי",
+            "אַתֶּם": "קִרְאוּ",
+            "אַתֶּן": "קִרְאוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "קְרָא אֶת הַשֶּׁלֶט, יוֹסִי.",
+              "en": "Read the sign, Yossi."
+            },
+            "אַתְּ": {
+              "text": "קִרְאִי לְאִמָּא, מָאיָה.",
+              "en": "Call Mom, Maya."
+            },
+            "אַתֶּם": {
+              "text": "קִרְאוּ אֶת הַשְּׁאֵלָה שׁוּב.",
+              "en": "Read the question again (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "קִרְאוּ בְּשֶׁקֶט, בָּנוֹת.",
+              "en": "Read quietly, girls."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִקְרוֹא"
+      },
+      "count_splits": [
+        {
+          "form": "קוֹרֵא",
+          "count": 244,
+          "verb_share": 0.9,
+          "notes": "rest: non-verb 10%"
+        },
+        {
+          "form": "קָרָא",
+          "count": 194,
+          "verb_share": 0.99,
+          "notes": "rest: 'נִקְרָא' 1%"
+        },
+        {
+          "form": "נִקְרָא",
+          "count": 63,
+          "verb_share": 0.23,
+          "notes": "rest: 'נִקְרָא' 75%, non-verb 2%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 1729 = לִקְרוֹא 553, קָרָאתִי 190, קוֹרְאִים 163, קוֹרֵאת 82, קְרָא 67, תִּקְרָא 62, קָרְאוּ 53, קָרְאָה 49, אֶקְרָא 40, תִּקְרְאִי 23, קָרָאתָ 21; split: קוֹרֵא 220 of 244, קָרָא 192 of 194, נִקְרָא 14 of 63 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "יָצָא",
+      "translation": "to go out, to leave",
+      "total_count": 1701,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "יָצָאתִי",
+            "אַתָּה": "יָצָאתָ",
+            "אַתְּ": "יָצָאת",
+            "הוּא": "יָצָא",
+            "הִיא": "יָצְאָה",
+            "אֲנַחְנוּ": "יָצָאנוּ",
+            "אַתֶּם": "יְצָאתֶם",
+            "אַתֶּן": "יְצָאתֶן",
+            "הֵם": "יָצְאוּ",
+            "הֵן": "יָצְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "יָצָאתִי מֵהַבַּיִת מוּקְדָּם.",
+              "en": "I left the house early."
+            },
+            "אַתָּה": {
+              "text": "יָצָאתָ עִם דָּנִי אֶתְמוֹל?",
+              "en": "Did you go out with Dani yesterday?"
+            },
+            "אַתְּ": {
+              "text": "מָתַי יָצָאת מֵהָעֲבוֹדָה?",
+              "en": "When did you (a woman) leave work?"
+            },
+            "הוּא": {
+              "text": "הוּא יָצָא מֵהַחֶדֶר בְּשֶׁקֶט.",
+              "en": "He left the room quietly."
+            },
+            "הִיא": {
+              "text": "רוֹנִית יָצְאָה לִקְנוֹת לֶחֶם.",
+              "en": "Ronit went out to buy bread."
+            },
+            "אֲנַחְנוּ": {
+              "text": "יָצָאנוּ מֵחֵיפָה בַּבּוֹקֶר.",
+              "en": "We left Haifa in the morning."
+            },
+            "אַתֶּם": {
+              "text": "יְצָאתֶם לְמִסְעָדָה אֶתְמוֹל בָּעֶרֶב?",
+              "en": "Did you (plural) go out to a restaurant last night?"
+            },
+            "אַתֶּן": {
+              "text": "יְצָאתֶן מֵהַסֶּרֶט לִפְנֵי הַסּוֹף.",
+              "en": "You (women) left the movie before the end."
+            },
+            "הֵם": {
+              "text": "הֵם יָצְאוּ לַיָּם עִם הַיְּלָדִים.",
+              "en": "They went to the sea with the kids."
+            },
+            "הֵן": {
+              "text": "הֵן יָצְאוּ לִרְקוֹד בְּאֵילַת.",
+              "en": "They (women) went out dancing in Eilat."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "יוֹצֵא / יוֹצֵאת",
+            "אַתָּה": "יוֹצֵא",
+            "אַתְּ": "יוֹצֵאת",
+            "הוּא": "יוֹצֵא",
+            "הִיא": "יוֹצֵאת",
+            "אֲנַחְנוּ": "יוֹצְאִים / יוֹצְאוֹת",
+            "אַתֶּם": "יוֹצְאִים",
+            "אַתֶּן": "יוֹצְאוֹת",
+            "הֵם": "יוֹצְאִים",
+            "הֵן": "יוֹצְאוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי יוֹצֵא עַכְשָׁיו לָעֲבוֹדָה.",
+              "en": "I'm (a man) leaving for work now."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה יוֹצֵא הָעֶרֶב?",
+              "en": "Are you going out tonight?"
+            },
+            "אַתְּ": {
+              "text": "אַתְּ יוֹצֵאת עִם יוֹסִי?",
+              "en": "Are you (a woman) going out with Yossi?"
+            },
+            "הוּא": {
+              "text": "הוּא יוֹצֵא מֵהַבַּיִת בְּשֶׁבַע.",
+              "en": "He leaves home at seven."
+            },
+            "הִיא": {
+              "text": "הִיא יוֹצֵאת לָרוּץ כָּל בּוֹקֶר.",
+              "en": "She goes out running every morning."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ יוֹצְאוֹת לְחוּפְשָׁה מָחָר.",
+              "en": "We (women) are leaving on vacation tomorrow."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם יוֹצְאִים מִירוּשָׁלַיִם בְּשָׁלוֹשׁ?",
+              "en": "Are you (plural) leaving Jerusalem at three?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן יוֹצְאוֹת לַקּוֹלְנוֹעַ?",
+              "en": "Are you (women) going out to the movies?"
+            },
+            "הֵם": {
+              "text": "הֵם יוֹצְאִים מֵהַכִּיתָּה עַכְשָׁיו.",
+              "en": "They're leaving the classroom now."
+            },
+            "הֵן": {
+              "text": "הֵן יוֹצְאוֹת לִקְנִיּוֹת בְּיוֹם שִׁישִּׁי.",
+              "en": "They (women) go out shopping on Friday."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֵצֵא",
+            "אַתָּה": "תֵּצֵא",
+            "אַתְּ": "תֵּצְאִי",
+            "הוּא": "יֵצֵא",
+            "הִיא": "תֵּצֵא",
+            "אֲנַחְנוּ": "נֵצֵא",
+            "אַתֶּם": "תֵּצְאוּ",
+            "אַתֶּן": "תֵּצְאוּ",
+            "הֵם": "יֵצְאוּ",
+            "הֵן": "יֵצְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֵצֵא מֵהָעֲבוֹדָה בְּחָמֵשׁ.",
+              "en": "I'll leave work at five."
+            },
+            "אַתָּה": {
+              "text": "מָתַי תֵּצֵא מֵהַבַּיִת?",
+              "en": "When will you leave the house?"
+            },
+            "אַתְּ": {
+              "text": "תֵּצְאִי אִיתָּנוּ הָעֶרֶב?",
+              "en": "Will you (a woman) go out with us tonight?"
+            },
+            "הוּא": {
+              "text": "עִידּוֹ יֵצֵא מֵהַצָּבָא בְּקָרוֹב.",
+              "en": "Ido will get out of the army soon."
+            },
+            "הִיא": {
+              "text": "מָאיָה תֵּצֵא לַגִּינָּה עִם הַכֶּלֶב.",
+              "en": "Maya will go out to the garden with the dog."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נֵצֵא לִטְבֶרְיָה בְּשַׁבָּת.",
+              "en": "We'll leave for Tiberias on Saturday."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם תֵּצְאוּ רִאשׁוֹנִים.",
+              "en": "You (plural) will go out first."
+            },
+            "אַתֶּן": {
+              "text": "מָתַי תֵּצְאוּ מֵהַשִּׁיעוּר?",
+              "en": "When will you (women) get out of class?"
+            },
+            "הֵם": {
+              "text": "הֵם יֵצְאוּ לַדֶּרֶךְ מָחָר.",
+              "en": "They'll set out tomorrow."
+            },
+            "הֵן": {
+              "text": "הֵן יֵצְאוּ מֵעַכּוֹ אַחֲרֵי הָאֲרוּחָה.",
+              "en": "They (women) will leave Akko after the meal."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "צֵא",
+            "אַתְּ": "צְאִי",
+            "אַתֶּם": "צְאוּ",
+            "אַתֶּן": "צְאוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "צֵא מִכָּאן מַהֵר!",
+              "en": "Get out of here, fast! (to a man)"
+            },
+            "אַתְּ": {
+              "text": "צְאִי לְשַׂחֵק בַּחוּץ.",
+              "en": "Go play outside. (to a girl)"
+            },
+            "אַתֶּם": {
+              "text": "צְאוּ מֵהַחֶדֶר, בְּבַקָּשָׁה.",
+              "en": "Please leave the room. (to a group)"
+            },
+            "אַתֶּן": {
+              "text": "בָּנוֹת, צְאוּ לַהַפְסָקָה.",
+              "en": "Girls, go out for recess."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לָצֵאת"
+      },
+      "count_splits": [],
+      "notes": "binyan: pa'al | total_count 1701 = לָצֵאת 474, יָצָא 291, יוֹצֵא 270, יוֹצֵאת 111, יוֹצְאִים 90, נֵצֵא 88, יָצְאָה 83, יָצָאתִי 76, יָצְאוּ 69, יָצָאנוּ 45, תֵּצֵא 37, צֵא 36, אֵצֵא 31 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "קָרָה",
+      "translation": "to happen",
+      "total_count": 1551,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past; 3rd person only; biblical also \"meet, befall\": אֲשֶׁר קָרְךָ)",
+          "forms": {
+            "הוּא": "קָרָה",
+            "הִיא": "קָרְתָה",
+            "הֵם": "קָרוּ",
+            "הֵן": "קָרוּ"
+          },
+          "examples": {
+            "הוּא": {
+              "text": "מָה קָרָה לְךָ אֶתְמוֹל?",
+              "en": "What happened to you yesterday?"
+            },
+            "הִיא": {
+              "text": "הַתְּאוּנָה קָרְתָה לְיַד חֵיפָה.",
+              "en": "The accident happened near Haifa."
+            },
+            "הֵם": {
+              "text": "הַדְּבָרִים הָאֵלֶּה קָרוּ מִזְּמַן.",
+              "en": "These things happened long ago."
+            },
+            "הֵן": {
+              "text": "שְׁתֵּי תְּאוּנוֹת קָרוּ הַבּוֹקֶר בִּירוּשָׁלַיִם.",
+              "en": "Two accidents happened this morning in Jerusalem."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present; 3rd person only)",
+          "forms": {
+            "הוּא": "קוֹרֶה",
+            "הִיא": "קוֹרָה",
+            "הֵם": "קוֹרִים",
+            "הֵן": "קוֹרוֹת"
+          },
+          "examples": {
+            "הוּא": {
+              "text": "מָה קוֹרֶה אִיתְּךָ, יוֹסִי?",
+              "en": "What's going on with you, Yossi?"
+            },
+            "הִיא": {
+              "text": "הַטָּעוּת הַזּוֹאת קוֹרָה לְכוּלָּם.",
+              "en": "This mistake happens to everyone."
+            },
+            "הֵם": {
+              "text": "דְּבָרִים כָּאֵלֶּה קוֹרִים כָּל יוֹם.",
+              "en": "Things like that happen every day."
+            },
+            "הֵן": {
+              "text": "תְּאוּנוֹת קוֹרוֹת בְּעִיקָּר בַּלַּיְלָה.",
+              "en": "Accidents happen mostly at night."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future; 3rd person only)",
+          "forms": {
+            "הוּא": "יִקְרֶה",
+            "הִיא": "תִּקְרֶה",
+            "הֵם": "יִקְרוּ",
+            "הֵן": "יִקְרוּ"
+          },
+          "examples": {
+            "הוּא": {
+              "text": "אַל תִּדְאַג, שׁוּם דָּבָר לֹא יִקְרֶה.",
+              "en": "Don't worry, nothing will happen."
+            },
+            "הִיא": {
+              "text": "הַטָּעוּת הַזּוֹאת לֹא תִּקְרֶה שׁוּב.",
+              "en": "This mistake won't happen again."
+            },
+            "הֵם": {
+              "text": "דְּבָרִים טוֹבִים יִקְרוּ לְךָ הַשָּׁנָה.",
+              "en": "Good things will happen to you this year."
+            },
+            "הֵן": {
+              "text": "תְּאוּנוֹת יִקְרוּ אִם לֹא נִיסַּע לְאַט.",
+              "en": "Accidents will happen if we don't drive slowly."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִקְרוֹת"
+      },
+      "count_splits": [
+        {
+          "form": "קָרָה",
+          "count": 679,
+          "verb_share": 0.95,
+          "notes": "rest: non-verb 5%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 1551 = קוֹרֶה 354, יִקְרֶה 230, לִקְרוֹת 172, קָרְתָה 74, קוֹרִים 41, קוֹרוֹת 35; split: קָרָה 645 of 679 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "לָמַד",
+      "translation": "to learn, to study",
+      "total_count": 1541,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "לָמַדְתִּי",
+            "אַתָּה": "לָמַדְתָּ",
+            "אַתְּ": "לָמַדְתְּ",
+            "הוּא": "לָמַד",
+            "הִיא": "לָמְדָה",
+            "אֲנַחְנוּ": "לָמַדְנוּ",
+            "אַתֶּם": "לְמַדְתֶּם",
+            "אַתֶּן": "לְמַדְתֶּן",
+            "הֵם": "לָמְדוּ",
+            "הֵן": "לָמְדוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "לָמַדְתִּי עִבְרִית בְּחֵיפָה.",
+              "en": "I studied Hebrew in Haifa."
+            },
+            "אַתָּה": {
+              "text": "לָמַדְתָּ לַמִּבְחָן?",
+              "en": "Did you study for the test?"
+            },
+            "אַתְּ": {
+              "text": "אֵיפֹה לָמַדְתְּ לְבַשֵּׁל?",
+              "en": "Where did you (a woman) learn to cook?"
+            },
+            "הוּא": {
+              "text": "הוּא לָמַד רְפוּאָה בִּירוּשָׁלַיִם.",
+              "en": "He studied medicine in Jerusalem."
+            },
+            "הִיא": {
+              "text": "רוֹנִית לָמְדָה לִשְׂחוֹת הַשָּׁנָה.",
+              "en": "Ronit learned to swim this year."
+            },
+            "אֲנַחְנוּ": {
+              "text": "לָמַדְנוּ בְּיַחַד כָּל הַלַּיְלָה.",
+              "en": "We studied together all night."
+            },
+            "אַתֶּם": {
+              "text": "מָה לְמַדְתֶּם הַיּוֹם בַּכִּיתָּה?",
+              "en": "What did you (plural) learn in class today?"
+            },
+            "אַתֶּן": {
+              "text": "לְמַדְתֶּן אַנְגְּלִית בְּבֵית הַסֵּפֶר?",
+              "en": "Did you (women) learn English at school?"
+            },
+            "הֵם": {
+              "text": "הֵם לָמְדוּ הַרְבֵּה מֵהַטָּעוּת.",
+              "en": "They learned a lot from the mistake."
+            },
+            "הֵן": {
+              "text": "הֵן לָמְדוּ יַחַד בָּאוּנִיבֶרְסִיטָה.",
+              "en": "They (women) studied together at the university."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "לוֹמֵד / לוֹמֶדֶת",
+            "אַתָּה": "לוֹמֵד",
+            "אַתְּ": "לוֹמֶדֶת",
+            "הוּא": "לוֹמֵד",
+            "הִיא": "לוֹמֶדֶת",
+            "אֲנַחְנוּ": "לוֹמְדִים / לוֹמְדוֹת",
+            "אַתֶּם": "לוֹמְדִים",
+            "אַתֶּן": "לוֹמְדוֹת",
+            "הֵם": "לוֹמְדִים",
+            "הֵן": "לוֹמְדוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי לוֹמֶדֶת לְנַגֵּן בְּגִיטָרָה.",
+              "en": "I (a woman) am learning to play the guitar."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה לוֹמֵד מַהֵר מְאוֹד.",
+              "en": "You learn very fast."
+            },
+            "אַתְּ": {
+              "text": "מָה אַתְּ לוֹמֶדֶת עַכְשָׁיו?",
+              "en": "What are you (a woman) studying now?"
+            },
+            "הוּא": {
+              "text": "הוּא לוֹמֵד בַּסִּפְרִיָּה כָּל עֶרֶב.",
+              "en": "He studies in the library every evening."
+            },
+            "הִיא": {
+              "text": "הִיא לוֹמֶדֶת מִשְׁפָּטִים בִּנְתַנְיָה.",
+              "en": "She studies law in Netanya."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ לוֹמְדִים עִבְרִית בַּבּוֹקֶר.",
+              "en": "We study Hebrew in the morning."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם לוֹמְדִים בְּאוֹתָהּ כִּיתָּה?",
+              "en": "Are you (plural) in the same class?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן לוֹמְדוֹת יַחַד לַמִּבְחָן?",
+              "en": "Are you (women) studying together for the test?"
+            },
+            "הֵם": {
+              "text": "הֵם לוֹמְדִים לִנְהוֹג.",
+              "en": "They are learning to drive."
+            },
+            "הֵן": {
+              "text": "הֵן לוֹמְדוֹת לִרְקוֹד.",
+              "en": "They (women) are learning to dance."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶלְמַד",
+            "אַתָּה": "תִּלְמַד",
+            "אַתְּ": "תִּלְמְדִי",
+            "הוּא": "יִלְמַד",
+            "הִיא": "תִּלְמַד",
+            "אֲנַחְנוּ": "נִלְמַד",
+            "אַתֶּם": "תִּלְמְדוּ",
+            "אַתֶּן": "תִּלְמְדוּ",
+            "הֵם": "יִלְמְדוּ",
+            "הֵן": "יִלְמְדוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "מָחָר אֶלְמַד אֶת כָּל הַחוֹמֶר.",
+              "en": "Tomorrow I'll study all the material."
+            },
+            "אַתָּה": {
+              "text": "תִּלְמַד מֵהַנִּיסָּיוֹן.",
+              "en": "You'll learn from experience."
+            },
+            "אַתְּ": {
+              "text": "תִּלְמְדִי אִיתִּי בָּעֶרֶב?",
+              "en": "Will you (a woman) study with me this evening?"
+            },
+            "הוּא": {
+              "text": "בַּשָּׁנָה הַבָּאָה עִידּוֹ יִלְמַד בְּעַכּוֹ.",
+              "en": "Next year Ido will study in Akko."
+            },
+            "הִיא": {
+              "text": "מָאיָה תִּלְמַד לְנַגֵּן בִּפְסַנְתֵּר.",
+              "en": "Maya will learn to play the piano."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נִלְמַד אֶת זֶה בְּיַחַד.",
+              "en": "We'll learn it together."
+            },
+            "אַתֶּם": {
+              "text": "בַּקּוּרְס הַזֶּה תִּלְמְדוּ הַרְבֵּה.",
+              "en": "In this course you (plural) will learn a lot."
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן תִּלְמְדוּ בַּסִּפְרִיָּה מָחָר?",
+              "en": "Will you (women) study at the library tomorrow?"
+            },
+            "הֵם": {
+              "text": "הֵם יִלְמְדוּ לִקְרוֹא וְלִכְתּוֹב.",
+              "en": "They will learn to read and write."
+            },
+            "הֵן": {
+              "text": "הֵן יִלְמְדוּ מָה לַעֲשׂוֹת.",
+              "en": "They (women) will learn what to do."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "לְמַד",
+            "אַתְּ": "לִמְדִי",
+            "אַתֶּם": "לִמְדוּ",
+            "אַתֶּן": "לִמְדוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "לְמַד לַמִּבְחָן, יוֹסִי!",
+              "en": "Study for the test, Yossi!"
+            },
+            "אַתְּ": {
+              "text": "לִמְדִי קְצָת כָּל יוֹם.",
+              "en": "Study a little every day (to a woman)."
+            },
+            "אַתֶּם": {
+              "text": "לִמְדוּ אֶת הַמִּילִּים הָאֵלֶּה.",
+              "en": "Learn these words (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "לִמְדוּ בְּשֶׁקֶט, בְּבַקָּשָׁה.",
+              "en": "Study quietly, please (to women)."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִלְמוֹד"
+      },
+      "count_splits": [],
+      "notes": "binyan: pa'al | total_count 1541 = לִלְמוֹד 676, לוֹמֵד 265, לָמַד 146, לוֹמְדִים 107, לָמַדְתִּי 106, לוֹמֶדֶת 106, לָמַדְתָּ 56, תִּלְמַד 28, לָמְדָה 26, לָמַדְנוּ 25 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    },
+    {
+      "base": "מָצָא",
+      "translation": "to find",
+      "total_count": 1538,
+      "tenses": [
+        {
+          "tense": "past",
+          "label": "עָבָר (past)",
+          "forms": {
+            "אֲנִי": "מָצָאתִי",
+            "אַתָּה": "מָצָאתָ",
+            "אַתְּ": "מָצָאת",
+            "הוּא": "מָצָא",
+            "הִיא": "מָצְאָה",
+            "אֲנַחְנוּ": "מָצָאנוּ",
+            "אַתֶּם": "מְצָאתֶם",
+            "אַתֶּן": "מְצָאתֶן",
+            "הֵם": "מָצְאוּ",
+            "הֵן": "מָצְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "מָצָאתִי אֶת הַמַּפְתְּחוֹת.",
+              "en": "I found the keys."
+            },
+            "אַתָּה": {
+              "text": "מָצָאתָ עֲבוֹדָה חֲדָשָׁה?",
+              "en": "Did you find a new job?"
+            },
+            "אַתְּ": {
+              "text": "מָצָאת דִּירָה בְּחֵיפָה?",
+              "en": "Did you (to a woman) find an apartment in Haifa?"
+            },
+            "הוּא": {
+              "text": "הוּא מָצָא כֶּסֶף בָּרְחוֹב.",
+              "en": "He found money in the street."
+            },
+            "הִיא": {
+              "text": "הִיא מָצְאָה אֶת הַטֵּלֵפוֹן שֶׁלָּהּ.",
+              "en": "She found her phone."
+            },
+            "אֲנַחְנוּ": {
+              "text": "מָצָאנוּ מָקוֹם לַחֲנָיָה.",
+              "en": "We found a parking spot."
+            },
+            "אַתֶּם": {
+              "text": "מְצָאתֶם אֶת הַבַּיִת בְּקַלּוּת?",
+              "en": "Did you (plural) find the house easily?"
+            },
+            "אַתֶּן": {
+              "text": "מְצָאתֶן מַשֶּׁהוּ טוֹב בַּשּׁוּק?",
+              "en": "Did you (women) find anything good at the market?"
+            },
+            "הֵם": {
+              "text": "הֵם מָצְאוּ חָתוּל קָטָן בַּגִּינָּה.",
+              "en": "They found a little cat in the garden."
+            },
+            "הֵן": {
+              "text": "הֵן מָצְאוּ מִסְעָדָה טוֹבָה בְּעַכּוֹ.",
+              "en": "They (women) found a good restaurant in Acre."
+            }
+          }
+        },
+        {
+          "tense": "present",
+          "label": "הוֹוֶה (present)",
+          "forms": {
+            "אֲנִי": "מוֹצֵא / מוֹצֵאת",
+            "אַתָּה": "מוֹצֵא",
+            "אַתְּ": "מוֹצֵאת",
+            "הוּא": "מוֹצֵא",
+            "הִיא": "מוֹצֵאת",
+            "אֲנַחְנוּ": "מוֹצְאִים / מוֹצְאוֹת",
+            "אַתֶּם": "מוֹצְאִים",
+            "אַתֶּן": "מוֹצְאוֹת",
+            "הֵם": "מוֹצְאִים",
+            "הֵן": "מוֹצְאוֹת"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֲנִי לֹא מוֹצֵא אֶת הַתִּיק שֶׁלִּי.",
+              "en": "I (a man) can't find my bag."
+            },
+            "אַתָּה": {
+              "text": "אַתָּה תָּמִיד מוֹצֵא חֲנָיָה.",
+              "en": "You always find parking."
+            },
+            "אַתְּ": {
+              "text": "אַתְּ מוֹצֵאת אֶת הַדֶּרֶךְ?",
+              "en": "Are you (to a woman) finding the way?"
+            },
+            "הוּא": {
+              "text": "הוּא מוֹצֵא פִּתְרוֹן לְכָל בְּעָיָה.",
+              "en": "He finds a solution to every problem."
+            },
+            "הִיא": {
+              "text": "הִיא מוֹצֵאת חֲבֵרִים בְּכָל מָקוֹם.",
+              "en": "She finds friends everywhere."
+            },
+            "אֲנַחְנוּ": {
+              "text": "אֲנַחְנוּ מוֹצְאִים אוֹכֶל טוֹב בְּאֵילַת.",
+              "en": "We find good food in Eilat."
+            },
+            "אַתֶּם": {
+              "text": "אַתֶּם מוֹצְאִים אֶת הַתְּשׁוּבָה?",
+              "en": "Are you (plural) finding the answer?"
+            },
+            "אַתֶּן": {
+              "text": "אַתֶּן מוֹצְאוֹת אֶת הַסְּפָרִים בַּסִּפְרִיָּה?",
+              "en": "Are you (women) finding the books in the library?"
+            },
+            "הֵם": {
+              "text": "הֵם לֹא מוֹצְאִים דִּירָה בִּירוּשָׁלַיִם.",
+              "en": "They can't find an apartment in Jerusalem."
+            },
+            "הֵן": {
+              "text": "הֵן מוֹצְאוֹת מַתָּנוֹת יָפוֹת בַּחֲנוּת.",
+              "en": "They (women) find nice gifts in the shop."
+            }
+          }
+        },
+        {
+          "tense": "future",
+          "label": "עָתִיד (future)",
+          "forms": {
+            "אֲנִי": "אֶמְצָא",
+            "אַתָּה": "תִּמְצָא",
+            "אַתְּ": "תִּמְצְאִי",
+            "הוּא": "יִמְצָא",
+            "הִיא": "תִּמְצָא",
+            "אֲנַחְנוּ": "נִמְצָא",
+            "אַתֶּם": "תִּמְצְאוּ",
+            "אַתֶּן": "תִּמְצְאוּ",
+            "הֵם": "יִמְצְאוּ",
+            "הֵן": "יִמְצְאוּ"
+          },
+          "examples": {
+            "אֲנִי": {
+              "text": "אֶמְצָא אֶת זֶה מָחָר.",
+              "en": "I'll find it tomorrow."
+            },
+            "אַתָּה": {
+              "text": "תִּמְצָא עֲבוֹדָה טוֹבָה, אַל תִּדְאַג.",
+              "en": "You'll find a good job, don't worry."
+            },
+            "אַתְּ": {
+              "text": "תִּמְצְאִי אֶת הַכְּתוֹבֶת בַּמַּפָּה.",
+              "en": "You (to a woman) will find the address on the map."
+            },
+            "הוּא": {
+              "text": "הוּא יִמְצָא אוֹתָנוּ בַּסּוֹף.",
+              "en": "He'll find us in the end."
+            },
+            "הִיא": {
+              "text": "הִיא תִּמְצָא חֲבֵרִים חֲדָשִׁים בַּכִּיתָּה.",
+              "en": "She'll find new friends in class."
+            },
+            "אֲנַחְנוּ": {
+              "text": "נִמְצָא מָלוֹן זוֹל בִּטְבֶרְיָה.",
+              "en": "We'll find a cheap hotel in Tiberias."
+            },
+            "אַתֶּם": {
+              "text": "תִּמְצְאוּ אֶת הַמַּפְתֵּחַ מִתַּחַת לַשָּׁטִיחַ.",
+              "en": "You (plural) will find the key under the rug."
+            },
+            "אַתֶּן": {
+              "text": "תִּמְצְאוּ עוּגָה עַל הַשּׁוּלְחָן.",
+              "en": "You (women) will find cake on the table."
+            },
+            "הֵם": {
+              "text": "הֵם יִמְצְאוּ אֶת הַדֶּרֶךְ הַבַּיְתָה.",
+              "en": "They'll find their way home."
+            },
+            "הֵן": {
+              "text": "הֵן יִמְצְאוּ מָקוֹם לָשֶׁבֶת.",
+              "en": "They (women) will find a place to sit."
+            }
+          }
+        },
+        {
+          "tense": "imperative",
+          "label": "צִיוּוּי (imperative)",
+          "forms": {
+            "אַתָּה": "מְצָא",
+            "אַתְּ": "מִצְאִי",
+            "אַתֶּם": "מִצְאוּ",
+            "אַתֶּן": "מִצְאוּ"
+          },
+          "examples": {
+            "אַתָּה": {
+              "text": "מְצָא לִי עֵט, בְּבַקָּשָׁה.",
+              "en": "Find me a pen, please."
+            },
+            "אַתְּ": {
+              "text": "מִצְאִי אֶת הַשְּׁגִיאָה בַּמִּשְׁפָּט.",
+              "en": "Find the mistake in the sentence (to a woman)."
+            },
+            "אַתֶּם": {
+              "text": "מִצְאוּ אֶת הַהֶבְדֵּלִים בַּתְּמוּנָה.",
+              "en": "Find the differences in the picture (to a group)."
+            },
+            "אַתֶּן": {
+              "text": "מִצְאוּ מָקוֹם שָׁקֵט לְדַבֵּר.",
+              "en": "Find a quiet place to talk (to women)."
+            }
+          }
+        }
+      ],
+      "participles": {
+        "infinitive": "לִמְצוֹא"
+      },
+      "count_splits": [
+        {
+          "form": "נִמְצָא",
+          "count": 510,
+          "verb_share": 0.08,
+          "notes": "rest: 'נִמְצָא' 90%, non-verb 2%"
+        },
+        {
+          "form": "מָצָא",
+          "count": 192,
+          "verb_share": 0.99,
+          "notes": "rest: 'נִמְצָא' 1%"
+        }
+      ],
+      "notes": "binyan: pa'al | total_count 1538 = לִמְצוֹא 452, מָצָאתִי 219, מוֹצֵא 191, מוֹצֵאת 86, תִּמְצָא 75, מָצְאָה 58, מָצְאוּ 48, מָצָאתָ 44, מָצָאנוּ 39, מוֹצְאִים 37, אֶמְצָא 30, יִמְצָא 28; split: נִמְצָא 41 of 510, מָצָא 190 of 192 | generated by claude-opus-5-5 (tools/verbs.py, 2026-12-11)"
+    }
+  ],
+  "persons": {
+    "אֲנִי": "I",
+    "אַתָּה": "you (to a man)",
+    "אַתְּ": "you (to a woman)",
+    "הוּא": "he / it",
+    "הִיא": "she / it",
+    "אֲנַחְנוּ": "we",
+    "אַתֶּם": "you (to men or a mixed group)",
+    "אַתֶּן": "you (to women)",
+    "הֵם": "they (men or mixed)",
+    "הֵן": "they (women)"
+  },
+  "notes": "Top 20 verbs by total_count, built by `python -m tools.verbs hebrew` on 2026-12-11. Ranking: words.json has no `base`, so each form's verb(s) come from its entry (VERB/AUX meanings[].base, orders 1-100) or, without an entry, from kaikki (the one verb paradigm containing the form under a key that ignores defective/plene spelling; several or none: ambiguous). Forms claimed by more than one reading (another verb, or a non-verb use like 'אוֹהֵב' = lover) get model-estimated shares (claude-opus-5-5); only the verb's share is counted and listed in `count_splits`. Auxiliary and modal uses count. Forms and examples generated by claude-opus-5-5; forms cross-checked against the kaikki.org English-Wiktionary Hebrew extract (kaikki.org-dictionary-Hebrew.jsonl, sha256 c1c6abf161b8a7ff..., indexed 2026-12-11); mismatches are reviewed by a human. Reviewer pass by the same model; every flag was acted on by a repair pass (example fixed, or flag dismissed as not an error) and re-reviewed; flags are not stored. Tables and examples are exempt from the known-words rule. Hebrew (owner, 2026-12-11): forms and examples are fully pointed in plene spelling (ktiv male), like the word list; verbs are named by the third person masculine singular past. Tenses: past, present, future, imperative; `participles.infinitive` is the infinitive and each verb's notes start with its binyan. The present tense is a participle with four forms (masculine/feminine, singular/plural), repeated under every person (for הָיָה it is literary, 'is, exists': modern Hebrew expresses present 'to be' without a verb); אֲנִי and אֲנַחְנוּ show both genders, masculine first (רוֹצֶה / רוֹצָה). Future and imperative אַתֶּן / הֵן use the modern masculine-plural form (תִּהְיוּ, הֱיוּ); the formal -נָה form (תִּהְיֶינָה) is accepted by the cross-check but not printed. The imperative of רָצָה is the biblical one ('be pleased with, accept'), labelled and exemplified in that sense; modern Hebrew does not use it for 'want'. kaikki points its tables in defective spelling, so forms are compared ignoring the defective/plene difference. Every example was pointed again by Dicta's nakdan and each disagreement acted on by the repair pass (pointing fixed, or the nakdan overruled)."
+}
