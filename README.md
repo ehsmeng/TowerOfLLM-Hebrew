@@ -6,15 +6,14 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. Every Hebrew word is
 printed with niqqud (vowel points).
 
-> **Status: in progress.** This is a proof of concept for a right-to-left
-> course: the first book covers 100 words (a 1,000-word book may follow). So
-> far this repo holds the word list ([`json/words.json`](json/words.json)):
-> 5,000 ranked forms in learning order. The entries, audio and book follow.
+> **Status: the first 100 words are complete**, with entries, audio and book.
+> This is a proof of concept for a right-to-left course; a 1,000-word book may
+> follow. The word list ([`json/words.json`](json/words.json)) already ranks
+> 5,000 forms in learning order.
 
-- **Book:** `first 100 hebrew words.pdf` — the course as one printable PDF
-  (not yet built).
+- **Book:** `first 100 hebrew words.pdf` — the course as one printable PDF.
 - **Audio:** `audio/` — one mp3 per word: the word, then each example
-  sentence in Hebrew followed by its English translation (not yet built).
+  sentence in Hebrew followed by its English translation.
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
   flashcard decks or your own tools.
 
