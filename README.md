@@ -91,5 +91,9 @@ welcome as issues on the [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues
   and [DictaBERT-seg](https://huggingface.co/dicta-il/dictabert-seg)
   (Dicta: The Israel Center for Text Analysis), licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Audio voice:** synthetic speech made with Chatterbox Multilingual; the
+  Hebrew voice is based on a recording from
+  [Google FLEURS](https://huggingface.co/datasets/google/fleurs), licensed
+  under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
