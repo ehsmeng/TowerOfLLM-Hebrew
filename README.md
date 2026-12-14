@@ -6,8 +6,8 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. Every Hebrew word is
 printed with niqqud (vowel points).
 
-> **Status: the first 200 words are complete**, with entries and book; audio
-> for words 101-200 is being recorded. This is a proof of concept for a
+> **Status: the first 200 words are complete**, with entries, audio and book.
+> This is a proof of concept for a
 > right-to-left course; a 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks
 > 5,000 forms in learning order.
 
