@@ -44,10 +44,10 @@
           "grammar_notes": []
         },
         {
-          "text": "אֲנִי בָּטוּחַ בְּזֶה.",
+          "text": "אֲנִי בָּטוּחַ בָּזֶה.",
           "en": "I'm sure of it. (man speaking)",
           "grammar_notes": [],
-          "review": "Niqqud: the nakdan points בָּזֶה where the text has בְּזֶה."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "הוּא לֹא בָּטוּחַ מָה לַעֲשׂוֹת.",
@@ -90,10 +90,10 @@
       "pos": "ADV",
       "sentences": [
         {
-          "text": "בָּטוּחַ, אֲנִי בָּא.",
-          "en": "Sure, I'm coming.",
+          "text": "בָּטוּחַ שֶׁאֲנִי בָּא!",
+          "en": "Of course I'm coming!",
           "grammar_notes": [],
-          "review": "As a stand-alone 'Sure!' in reply, Israelis say בֶּטַח, not בָּטוּחַ; 'בָּטוּחַ, אֲנִי בָּא' sounds odd. Consider dropping this meaning or rewording, e.g. 'בָּטוּחַ שֶׁאֲנִי בָּא' ('Of course I'm coming')."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         }
       ]
     }
