@@ -56,9 +56,9 @@
       "sentences": [
         {
           "text": "זֶה עָלֶיךָ.",
-          "en": "It's up to you. (to a man)",
+          "en": "That's on you. / That's your job. (to a man)",
           "grammar_notes": [],
-          "review": "זֶה עָלֶיךָ means \"it's on you\" (your job, your responsibility, or your treat), not \"it's up to you\" in the sense of your decision, which would be זֶה תָּלוּי בְּךָ. Suggest \"It's on you. / That's your job. (to a man)\", and drop \"up to you\" from the gloss."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "עִידוֹ, הַיְּלָדִים עָלֶיךָ הַיּוֹם.",
