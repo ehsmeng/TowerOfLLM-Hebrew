@@ -42,9 +42,9 @@
         },
         {
           "text": "טוֹב לִי אִיתְּךָ.",
-          "en": "I'm happy with you. (to a man)",
+          "en": "I feel good with you. (to a man)",
           "grammar_notes": [],
-          "review": "'I'm happy with you' suggests being satisfied with someone; טוֹב לִי אִיתְּךָ means 'I feel good with you / I'm happy being with you'. Suggest 'I feel good with you.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "אֲנִי אִיתְּךָ.",
