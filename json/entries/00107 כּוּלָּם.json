@@ -52,9 +52,9 @@
         },
         {
           "text": "אֲנִי רוֹצֶה אֶת כּוּלָּם פֹּה עַכְשָׁיו.",
-          "en": "I want everyone here now.",
+          "en": "I want everyone here now. (man speaking)",
           "grammar_notes": [],
-          "review": "רוֹצֶה is masculine, so the translation should mark the speaker like the other sentences do: 'I want everyone here now. (man speaking)'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         }
       ]
     },

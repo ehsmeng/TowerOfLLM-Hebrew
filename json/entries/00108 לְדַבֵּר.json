@@ -62,9 +62,9 @@
         },
         {
           "text": "הִיא יְכוֹלָה לְדַבֵּר עִם כּוּלָּם.",
-          "en": "She can talk with anyone.",
+          "en": "She can talk to everyone.",
           "grammar_notes": [],
-          "review": "כּוּלָּם means 'everyone', not 'anyone'. Translate as 'She can talk with everyone.' so learners don't connect כּוּלָּם with 'anyone'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         }
       ]
     }

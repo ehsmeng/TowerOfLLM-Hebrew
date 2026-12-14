@@ -44,10 +44,10 @@
           "grammar_notes": []
         },
         {
-          "text": "יֵשׁ שָׁם אָדָם.",
-          "en": "There's someone there.",
+          "text": "הָיָה שָׁם רַק אָדָם אֶחָד.",
+          "en": "There was only one person there.",
           "grammar_notes": [],
-          "review": "יֵשׁ שָׁם אָדָם for 'There's someone there' sounds stilted or literary. Natives would say יֵשׁ שָׁם מִישֶׁהוּ. Consider replacing it with a sentence where אָדָם is natural, e.g. יֵשׁ שָׁם אָדָם אֶחָד, or dropping it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "מִי הָיָה הָאָדָם הַזֶּה?",
