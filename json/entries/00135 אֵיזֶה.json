@@ -41,10 +41,10 @@
           "grammar_notes": []
         },
         {
-          "text": "אֵיזֶה בַּיִת שֶׁלּוֹ?",
+          "text": "אֵיזֶה בַּיִת הוּא שֶׁלּוֹ?",
           "en": "Which house is his?",
           "grammar_notes": [],
-          "review": "אֵיזֶה בַּיִת שֶׁלּוֹ? is ambiguous and slightly unnatural: it reads more like 'which house of his?' than 'Which house is his?'. A native speaker would say אֵיזֶה בַּיִת הוּא שֶׁלּוֹ? (or אֵיזֶה בַּיִת זֶה שֶׁלּוֹ?)."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "אֵיזֶה אֶחָד?",
