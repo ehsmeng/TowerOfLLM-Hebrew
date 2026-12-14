@@ -71,10 +71,10 @@
           "grammar_notes": []
         },
         {
-          "text": "אֲנִי בָּעֲבוֹדָה עַד אַחַת.",
+          "text": "אֲנִי בַּעֲבוֹדָה עַד אַחַת.",
           "en": "I'm at work until one.",
           "grammar_notes": [],
-          "review": "Niqqud: the nakdan points בַּעֲבוֹדָה where the text has בָּעֲבוֹדָה."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         }
       ]
     }

@@ -19,9 +19,9 @@
         },
         {
           "text": "הוּא שׁוּב לֹא בָּא.",
-          "en": "He didn't come again.",
+          "en": "Once again, he didn't come.",
           "grammar_notes": [],
-          "review": "The English 'He didn't come again' is ambiguous and can be read as 'he never came back', whereas the Hebrew means that once again he failed to come; suggest 'Again he didn't come.' or 'He didn't come, again.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "אַתָּה שׁוּב פֹּה?",
@@ -36,8 +36,7 @@
         {
           "text": "אֲנִי רוֹצֶה לִרְאוֹת אוֹתָהּ שׁוּב.",
           "en": "I want to see her again. (man speaking)",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points רוֹצָה where the text has רוֹצֶה."
+          "grammar_notes": []
         },
         {
           "text": "הוּא אָמַר אֶת זֶה שׁוּב.",
