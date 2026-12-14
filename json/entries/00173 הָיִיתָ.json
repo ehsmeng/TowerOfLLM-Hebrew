@@ -66,14 +66,12 @@
         {
           "text": "מָה הָיִיתָ עוֹשֶׂה?",
           "en": "What would you do? (to a man)",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points עוֹשָׂה where the text has עוֹשֶׂה."
+          "grammar_notes": []
         },
         {
           "text": "אִם הָיָה לְךָ כֶּסֶף, מָה הָיִיתָ עוֹשֶׂה?",
           "en": "If you had money, what would you do? (to a man)",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points עוֹשָׂה where the text has עוֹשֶׂה."
+          "grammar_notes": []
         },
         {
           "text": "הָיִיתָ צָרִיךְ לִרְאוֹת אֶת זֶה!",
@@ -93,8 +91,7 @@
         {
           "text": "הָיִיתָ רוֹצֶה לָלֶכֶת?",
           "en": "Would you want to go? (to a man)",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points רוֹצָה where the text has רוֹצֶה."
+          "grammar_notes": []
         }
       ]
     }
