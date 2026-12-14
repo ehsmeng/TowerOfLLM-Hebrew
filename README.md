@@ -6,12 +6,12 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. Every Hebrew word is
 printed with niqqud (vowel points).
 
-> **Status: the first 100 words are complete**, with entries, audio and book.
-> This is a proof of concept for a right-to-left course; a 1,000-word book may
-> follow. The word list ([`json/words.json`](json/words.json)) already ranks
+> **Status: the first 200 words are complete**, with entries and book; audio
+> for words 101-200 is being recorded. This is a proof of concept for a
+> right-to-left course; a 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks
 > 5,000 forms in learning order.
 
-- **Book:** `first 100 hebrew words.pdf` — the course as one printable PDF.
+- **Book:** `first 200 hebrew words.pdf` — the course as one printable PDF.
 - **Audio:** `audio/` — one mp3 per word: the word, then each example
   sentence in Hebrew followed by its English translation.
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
@@ -49,7 +49,7 @@ hub repo, [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
 Every word has a five-digit learning-order number and keeps it everywhere:
 
 ```
-first 100 hebrew words.pdf    the book
+first 200 hebrew words.pdf    the book
 audio/00001 <word>.mp3        word 1, audio
 json/entries/00001 <word>.json  word 1, text: meanings, sentences, translations, notes
 ...
