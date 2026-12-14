@@ -34,10 +34,10 @@
           "grammar_notes": []
         },
         {
-          "text": "אֵין מָקוֹם כְּמוֹ הַבַּיִת.",
-          "en": "There's no place like home.",
+          "text": "זֶה הַמָּקוֹם שֶׁלִּי.",
+          "en": "This is my place.",
           "grammar_notes": [],
-          "review": "'אֵין מָקוֹם כְּמוֹ הַבַּיִת' is a calque of the English saying; the idiomatic Hebrew is 'אֵין כְּמוֹ בַּבַּיִת'. Consider replacing it with a more natural sentence that still uses מָקוֹם."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-14)"
         },
         {
           "text": "לֹא הָיִיתִי בְּשׁוּם מָקוֹם.",
@@ -47,8 +47,7 @@
         {
           "text": "זֶה לֹא מָקוֹם לַיְּלָדִים.",
           "en": "This is no place for the kids.",
-          "grammar_notes": [],
-          "review": "Niqqud: the nakdan points לִילָדִים where the text has לַיְּלָדִים."
+          "grammar_notes": []
         },
         {
           "text": "אֵיפֹה הַמָּקוֹם?",
