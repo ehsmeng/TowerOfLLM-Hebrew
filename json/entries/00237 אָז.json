@@ -28,10 +28,10 @@
           "grammar_notes": []
         },
         {
-          "text": "עַד אָז אֲנִי בַּבַּיִת.",
-          "en": "Until then I'm at home.",
+          "text": "עַד אָז הָיִיתִי בַּבַּיִת.",
+          "en": "Until then I was at home.",
           "grammar_notes": [],
-          "review": "עַד אָז אֲנִי בַּבַּיִת is odd without a future context; natives would say something like עַד אָז אֲנִי אֶהְיֶה בַּבַּיִת. Consider replacing it with a more self-contained example."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-19)"
         },
         {
           "text": "עַד אָז יֵשׁ לָנוּ זְמַן.",
