@@ -60,9 +60,9 @@
         },
         {
           "text": "שְׁנֵי הָאֲנָשִׁים הָיוּ שָׁם.",
-          "en": "Both men were there.",
+          "en": "Both of the people were there.",
           "grammar_notes": [],
-          "review": "אֲנָשִׁים means 'people' and is not specifically male, so 'Both men' may mislead learners; consider 'Both of them were there' or 'Both people were there'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-19)"
         },
         {
           "text": "שְׁנֵי הַיְּלָדִים שֶׁלָּהּ בְּחֵיפָה.",
