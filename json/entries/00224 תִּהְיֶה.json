@@ -49,8 +49,7 @@
         {
           "text": "הִיא תִּהְיֶה כָּאן מָחָר.",
           "en": "She'll be here tomorrow.",
-          "grammar_notes": [],
-          "review": "The feminine 'will be' concept (future.tihye_fem) first appears in sentence 0 (הִיא תִּהְיֶה כָּאן מָחָר), but its grammar note is only attached to sentence 4. Move the note to the first sentence of this meaning."
+          "grammar_notes": []
         },
         {
           "text": "הָרַכֶּבֶת תִּהְיֶה כָּאן עוֹד רֶגַע.",
