@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 35,
+ "audio": "00035 אַל.mp3",
+ "audio_sha256": "7dd0380a1817df60a2c3054e80745e3ba573330d4466227bdc8320c724ebff0e",
+ "duration": 5.598,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.462},
+  {"kind": "target", "sentence": 0, "start": 1.999, "end": 3.044},
+  {"kind": "en", "sentence": 0, "start": 3.646, "end": 4.54}
+ ]
+}

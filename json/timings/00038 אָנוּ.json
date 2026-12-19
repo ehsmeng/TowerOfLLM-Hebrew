@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 38,
+ "audio": "00038 אָנוּ.mp3",
+ "audio_sha256": "7ab3a005dd0711776469c7ff1814163e1d00390812a70e1093bdf3fe5a25d6e6",
+ "duration": 28.193,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.943},
+  {"kind": "target", "sentence": 0, "start": 2.567, "end": 3.761},
+  {"kind": "en", "sentence": 0, "start": 4.327, "end": 5.22},
+  {"kind": "target", "sentence": 1, "start": 6.26, "end": 7.375},
+  {"kind": "en", "sentence": 1, "start": 7.985, "end": 8.983},
+  {"kind": "target", "sentence": 2, "start": 10.103, "end": 11.728},
+  {"kind": "en", "sentence": 2, "start": 12.489, "end": 13.378},
+  {"kind": "target", "sentence": 3, "start": 14.53, "end": 15.897},
+  {"kind": "en", "sentence": 3, "start": 16.514, "end": 17.582},
+  {"kind": "target", "sentence": 4, "start": 18.666, "end": 20.049},
+  {"kind": "en", "sentence": 4, "start": 20.599, "end": 21.652},
+  {"kind": "target", "sentence": 5, "start": 22.757, "end": 24.591},
+  {"kind": "en", "sentence": 5, "start": 25.157, "end": 27.133}
+ ]
+}

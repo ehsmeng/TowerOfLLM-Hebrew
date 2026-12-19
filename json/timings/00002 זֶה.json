@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 2,
+ "audio": "00002 זֶה.mp3",
+ "audio_sha256": "0a356a29e32ae45460d1438d37ea6c026ea327c379280c49ca6af2aad48f5ff7",
+ "duration": 19.69,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.553},
+  {"kind": "target", "sentence": 0, "start": 2.099, "end": 3.008},
+  {"kind": "en", "sentence": 0, "start": 3.566, "end": 4.289},
+  {"kind": "target", "sentence": 1, "start": 5.443, "end": 6.21},
+  {"kind": "en", "sentence": 1, "start": 6.804, "end": 7.609},
+  {"kind": "target", "sentence": 2, "start": 8.653, "end": 9.548},
+  {"kind": "en", "sentence": 2, "start": 10.104, "end": 11.04},
+  {"kind": "target", "sentence": 3, "start": 12.153, "end": 12.971},
+  {"kind": "en", "sentence": 3, "start": 13.537, "end": 14.083},
+  {"kind": "target", "sentence": 4, "start": 15.201, "end": 16.948},
+  {"kind": "en", "sentence": 4, "start": 17.53, "end": 18.696}
+ ]
+}

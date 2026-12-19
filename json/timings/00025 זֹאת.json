@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 25,
+ "audio": "00025 זֹאת.mp3",
+ "audio_sha256": "0f6eaf11364cd5b8845ab2ac1cbfcd4239129b837fcdd57cc7b8a1db7bab18bc",
+ "duration": 29.571,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.562},
+  {"kind": "target", "sentence": 0, "start": 2.253, "end": 3.285},
+  {"kind": "en", "sentence": 0, "start": 3.855, "end": 4.73},
+  {"kind": "target", "sentence": 1, "start": 5.874, "end": 7.365},
+  {"kind": "en", "sentence": 1, "start": 7.935, "end": 10.355},
+  {"kind": "target", "sentence": 2, "start": 11.47, "end": 13.472},
+  {"kind": "en", "sentence": 2, "start": 14.106, "end": 15.284},
+  {"kind": "target", "sentence": 3, "start": 16.477, "end": 17.492},
+  {"kind": "en", "sentence": 3, "start": 18.045, "end": 19.041},
+  {"kind": "target", "sentence": 4, "start": 20.14, "end": 21.045},
+  {"kind": "en", "sentence": 4, "start": 21.65, "end": 22.318},
+  {"kind": "target", "sentence": 5, "start": 23.358, "end": 25.726},
+  {"kind": "en", "sentence": 5, "start": 26.41, "end": 28.651}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 13,
+ "audio": "00013 אֶת.mp3",
+ "audio_sha256": "b9e6ac71de6112352b0fda8b3291846e6931f1e7764ef5963bbc3441dc0e226c",
+ "duration": 5.879,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.756},
+  {"kind": "target", "sentence": 0, "start": 2.318, "end": 3.571},
+  {"kind": "en", "sentence": 0, "start": 4.119, "end": 4.933}
+ ]
+}

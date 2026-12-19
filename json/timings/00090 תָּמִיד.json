@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 90,
+ "audio": "00090 תָּמִיד.mp3",
+ "audio_sha256": "8fd41ec082d6a9cacb37ffe29bfbaaac594218eaa2e9ba46b51829cd0fb7aa3b",
+ "duration": 45.117,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.685},
+  {"kind": "target", "sentence": 0, "start": 2.235, "end": 3.667},
+  {"kind": "en", "sentence": 0, "start": 4.212, "end": 5.162},
+  {"kind": "target", "sentence": 1, "start": 6.264, "end": 7.191},
+  {"kind": "en", "sentence": 1, "start": 7.759, "end": 8.405},
+  {"kind": "target", "sentence": 2, "start": 9.481, "end": 10.775},
+  {"kind": "en", "sentence": 2, "start": 11.322, "end": 12.322},
+  {"kind": "target", "sentence": 3, "start": 13.4, "end": 14.76},
+  {"kind": "en", "sentence": 3, "start": 15.346, "end": 16.5},
+  {"kind": "target", "sentence": 4, "start": 17.58, "end": 19.376},
+  {"kind": "en", "sentence": 4, "start": 19.985, "end": 20.757},
+  {"kind": "target", "sentence": 5, "start": 21.862, "end": 23.795},
+  {"kind": "en", "sentence": 5, "start": 24.548, "end": 25.7},
+  {"kind": "target", "sentence": 6, "start": 26.811, "end": 28.802},
+  {"kind": "en", "sentence": 6, "start": 29.39, "end": 30.438},
+  {"kind": "target", "sentence": 7, "start": 31.517, "end": 33.728},
+  {"kind": "en", "sentence": 7, "start": 34.279, "end": 35.575},
+  {"kind": "target", "sentence": 8, "start": 36.648, "end": 38.228},
+  {"kind": "en", "sentence": 8, "start": 38.789, "end": 39.897},
+  {"kind": "target", "sentence": 9, "start": 41.023, "end": 42.426},
+  {"kind": "en", "sentence": 9, "start": 42.97, "end": 43.929}
+ ]
+}
