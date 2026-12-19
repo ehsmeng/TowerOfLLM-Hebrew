@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 231,
+ "audio": "00231 תּוֹדָה.mp3",
+ "audio_sha256": "ff831567dcc704ff6f8d7f9717a9297bdc48281d39254a31b4293d2d0bec8d4a",
+ "duration": 41.255,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.58},
+  {"kind": "target", "sentence": 0, "start": 2.128, "end": 3.779},
+  {"kind": "en", "sentence": 0, "start": 4.334, "end": 5.021},
+  {"kind": "target", "sentence": 1, "start": 6.114, "end": 7.363},
+  {"kind": "en", "sentence": 1, "start": 7.962, "end": 8.783},
+  {"kind": "target", "sentence": 2, "start": 9.743, "end": 11.041},
+  {"kind": "en", "sentence": 2, "start": 11.6, "end": 12.539},
+  {"kind": "target", "sentence": 3, "start": 13.513, "end": 14.396},
+  {"kind": "en", "sentence": 3, "start": 14.945, "end": 15.339},
+  {"kind": "target", "sentence": 4, "start": 16.453, "end": 17.482},
+  {"kind": "en", "sentence": 4, "start": 18.028, "end": 18.956},
+  {"kind": "target", "sentence": 5, "start": 20.091, "end": 21.503},
+  {"kind": "en", "sentence": 5, "start": 22.071, "end": 22.978},
+  {"kind": "target", "sentence": 6, "start": 24.016, "end": 25.095},
+  {"kind": "en", "sentence": 6, "start": 25.679, "end": 26.448},
+  {"kind": "target", "sentence": 7, "start": 27.459, "end": 29.116},
+  {"kind": "en", "sentence": 7, "start": 29.662, "end": 30.682},
+  {"kind": "target", "sentence": 8, "start": 31.793, "end": 32.995},
+  {"kind": "en", "sentence": 8, "start": 33.602, "end": 34.691},
+  {"kind": "target", "sentence": 9, "start": 35.815, "end": 38.284},
+  {"kind": "en", "sentence": 9, "start": 38.902, "end": 40.221}
+ ]
+}

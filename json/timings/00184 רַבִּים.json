@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 184,
+ "audio": "00184 רַבִּים.mp3",
+ "audio_sha256": "4551f8c54ccdbd840b12666d69656ee13f85cefafdaa949c830939ff67695a24",
+ "duration": 42.125,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.733},
+  {"kind": "target", "sentence": 0, "start": 2.257, "end": 3.805},
+  {"kind": "en", "sentence": 0, "start": 4.461, "end": 5.318},
+  {"kind": "target", "sentence": 1, "start": 6.395, "end": 9.421},
+  {"kind": "en", "sentence": 1, "start": 10.015, "end": 11.887},
+  {"kind": "target", "sentence": 2, "start": 13.009, "end": 15.327},
+  {"kind": "en", "sentence": 2, "start": 15.882, "end": 17.134},
+  {"kind": "target", "sentence": 3, "start": 18.303, "end": 20.416},
+  {"kind": "en", "sentence": 3, "start": 20.956, "end": 21.802},
+  {"kind": "target", "sentence": 4, "start": 22.918, "end": 25.243},
+  {"kind": "en", "sentence": 4, "start": 25.792, "end": 26.892},
+  {"kind": "target", "sentence": 5, "start": 27.99, "end": 30.947},
+  {"kind": "en", "sentence": 5, "start": 31.495, "end": 33.3},
+  {"kind": "target", "sentence": 6, "start": 34.344, "end": 35.73},
+  {"kind": "en", "sentence": 6, "start": 36.311, "end": 37.028},
+  {"kind": "target", "sentence": 7, "start": 38.082, "end": 39.715},
+  {"kind": "en", "sentence": 7, "start": 40.27, "end": 41.111}
+ ]
+}

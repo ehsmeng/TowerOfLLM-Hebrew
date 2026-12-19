@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 226,
+ "audio": "00226 רַב.mp3",
+ "audio_sha256": "3e442289c30d406db34efd7e5069aa3d5d3b848c91ceef7e421d00b06842862b",
+ "duration": 44.926,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.788},
+  {"kind": "target", "sentence": 0, "start": 2.338, "end": 4.156},
+  {"kind": "en", "sentence": 0, "start": 4.719, "end": 5.655},
+  {"kind": "target", "sentence": 1, "start": 6.782, "end": 8.491},
+  {"kind": "en", "sentence": 1, "start": 9.058, "end": 10.276},
+  {"kind": "target", "sentence": 2, "start": 11.396, "end": 13.465},
+  {"kind": "en", "sentence": 2, "start": 14.079, "end": 15.727},
+  {"kind": "target", "sentence": 3, "start": 16.853, "end": 18.766},
+  {"kind": "en", "sentence": 3, "start": 19.319, "end": 20.574},
+  {"kind": "target", "sentence": 4, "start": 21.687, "end": 23.957},
+  {"kind": "en", "sentence": 4, "start": 24.684, "end": 25.973},
+  {"kind": "target", "sentence": 5, "start": 27.096, "end": 28.848},
+  {"kind": "en", "sentence": 5, "start": 29.42, "end": 30.479},
+  {"kind": "target", "sentence": 6, "start": 31.556, "end": 33.251},
+  {"kind": "en", "sentence": 6, "start": 33.909, "end": 35.177},
+  {"kind": "target", "sentence": 7, "start": 36.301, "end": 37.658},
+  {"kind": "en", "sentence": 7, "start": 38.207, "end": 39.234},
+  {"kind": "target", "sentence": 8, "start": 40.304, "end": 41.911},
+  {"kind": "en", "sentence": 8, "start": 42.565, "end": 43.866}
+ ]
+}

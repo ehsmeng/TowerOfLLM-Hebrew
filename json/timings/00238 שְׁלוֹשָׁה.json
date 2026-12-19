@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 238,
+ "audio": "00238 שְׁלוֹשָׁה.mp3",
+ "audio_sha256": "1b7bb8b15644042518b8c0b8f291c60e7e41b9719fa053ff2a101b7746441d16",
+ "duration": 33.787,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.94},
+  {"kind": "target", "sentence": 0, "start": 2.493, "end": 4.327},
+  {"kind": "en", "sentence": 0, "start": 4.868, "end": 5.975},
+  {"kind": "target", "sentence": 1, "start": 6.993, "end": 9.005},
+  {"kind": "en", "sentence": 1, "start": 9.625, "end": 10.687},
+  {"kind": "target", "sentence": 2, "start": 11.776, "end": 14.47},
+  {"kind": "en", "sentence": 2, "start": 15.06, "end": 16.611},
+  {"kind": "target", "sentence": 3, "start": 17.686, "end": 19.828},
+  {"kind": "en", "sentence": 3, "start": 20.475, "end": 22.011},
+  {"kind": "target", "sentence": 4, "start": 23.099, "end": 25.101},
+  {"kind": "en", "sentence": 4, "start": 25.659, "end": 26.914},
+  {"kind": "target", "sentence": 5, "start": 28.048, "end": 30.923},
+  {"kind": "en", "sentence": 5, "start": 31.467, "end": 32.791}
+ ]
+}

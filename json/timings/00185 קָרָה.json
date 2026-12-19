@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 185,
+ "audio": "00185 קָרָה.mp3",
+ "audio_sha256": "c48c4abd69f86eae99334c7b53d59c689b2c7dcf1340f25cc686b3dabb0b3f6c",
+ "duration": 40.81,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.666},
+  {"kind": "target", "sentence": 0, "start": 2.207, "end": 3.004},
+  {"kind": "en", "sentence": 0, "start": 3.615, "end": 4.31},
+  {"kind": "target", "sentence": 1, "start": 5.326, "end": 6.646},
+  {"kind": "en", "sentence": 1, "start": 7.309, "end": 8.296},
+  {"kind": "target", "sentence": 2, "start": 9.393, "end": 10.4},
+  {"kind": "en", "sentence": 2, "start": 10.94, "end": 11.623},
+  {"kind": "target", "sentence": 3, "start": 12.692, "end": 14.015},
+  {"kind": "en", "sentence": 3, "start": 14.637, "end": 15.518},
+  {"kind": "target", "sentence": 4, "start": 16.537, "end": 18.029},
+  {"kind": "en", "sentence": 4, "start": 18.571, "end": 19.59},
+  {"kind": "target", "sentence": 5, "start": 20.691, "end": 22.44},
+  {"kind": "en", "sentence": 5, "start": 22.98, "end": 23.769},
+  {"kind": "target", "sentence": 6, "start": 24.829, "end": 26.282},
+  {"kind": "en", "sentence": 6, "start": 26.953, "end": 28.065},
+  {"kind": "target", "sentence": 7, "start": 29.069, "end": 30.374},
+  {"kind": "en", "sentence": 7, "start": 31.015, "end": 31.974},
+  {"kind": "target", "sentence": 8, "start": 32.996, "end": 34.466},
+  {"kind": "en", "sentence": 8, "start": 35.002, "end": 35.822},
+  {"kind": "target", "sentence": 9, "start": 36.869, "end": 38.381},
+  {"kind": "en", "sentence": 9, "start": 38.92, "end": 39.805}
+ ]
+}

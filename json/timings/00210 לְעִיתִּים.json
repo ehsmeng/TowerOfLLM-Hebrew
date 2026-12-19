@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 210,
+ "audio": "00210 לְעִיתִּים.mp3",
+ "audio_sha256": "cf53f59c14ad7d4b27952f69ab4bf9cb0e6801af2bfb5b65f1ea19d10d8e0678",
+ "duration": 38.493,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.978},
+  {"kind": "target", "sentence": 0, "start": 2.542, "end": 3.894},
+  {"kind": "en", "sentence": 0, "start": 4.447, "end": 5.7},
+  {"kind": "target", "sentence": 1, "start": 6.705, "end": 9.409},
+  {"kind": "en", "sentence": 1, "start": 10.004, "end": 11.843},
+  {"kind": "target", "sentence": 2, "start": 12.997, "end": 15.458},
+  {"kind": "en", "sentence": 2, "start": 16.043, "end": 17.857},
+  {"kind": "target", "sentence": 3, "start": 18.985, "end": 20.555},
+  {"kind": "en", "sentence": 3, "start": 21.24, "end": 22.318},
+  {"kind": "target", "sentence": 4, "start": 23.526, "end": 25.801},
+  {"kind": "en", "sentence": 4, "start": 26.368, "end": 27.891},
+  {"kind": "target", "sentence": 5, "start": 28.834, "end": 30.59},
+  {"kind": "en", "sentence": 5, "start": 31.152, "end": 32.453},
+  {"kind": "target", "sentence": 6, "start": 33.566, "end": 35.662},
+  {"kind": "en", "sentence": 6, "start": 36.23, "end": 37.539}
+ ]
+}
