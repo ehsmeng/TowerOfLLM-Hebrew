@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 145,
+ "audio": "00145 אֲרוּחַת.mp3",
+ "audio_sha256": "6a6f924c2ba87ef5b6a9853361f51e2faa41f8179e0a91010243fea963e16013",
+ "duration": 7.942,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.82},
+  {"kind": "target", "sentence": 0, "start": 2.484, "end": 4.989},
+  {"kind": "en", "sentence": 0, "start": 5.643, "end": 7.019}
+ ]
+}

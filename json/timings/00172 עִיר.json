@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 172,
+ "audio": "00172 עִיר.mp3",
+ "audio_sha256": "8da53384ff222447284fcd1a3804b7da1f856600db702cc598ad61311655c2da",
+ "duration": 46.758,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.554},
+  {"kind": "target", "sentence": 0, "start": 2.173, "end": 4.18},
+  {"kind": "en", "sentence": 0, "start": 4.792, "end": 5.758},
+  {"kind": "target", "sentence": 1, "start": 6.877, "end": 8.583},
+  {"kind": "en", "sentence": 1, "start": 9.349, "end": 10.222},
+  {"kind": "target", "sentence": 2, "start": 11.297, "end": 13.084},
+  {"kind": "en", "sentence": 2, "start": 13.762, "end": 15.127},
+  {"kind": "target", "sentence": 3, "start": 16.244, "end": 17.729},
+  {"kind": "en", "sentence": 3, "start": 18.288, "end": 19.225},
+  {"kind": "target", "sentence": 4, "start": 20.244, "end": 21.68},
+  {"kind": "en", "sentence": 4, "start": 22.306, "end": 23.294},
+  {"kind": "target", "sentence": 5, "start": 24.362, "end": 26.75},
+  {"kind": "en", "sentence": 5, "start": 27.409, "end": 28.946},
+  {"kind": "target", "sentence": 6, "start": 30.038, "end": 32.356},
+  {"kind": "en", "sentence": 6, "start": 32.906, "end": 34.44},
+  {"kind": "target", "sentence": 7, "start": 35.584, "end": 37.552},
+  {"kind": "en", "sentence": 7, "start": 38.223, "end": 39.328},
+  {"kind": "target", "sentence": 8, "start": 40.436, "end": 43.43},
+  {"kind": "en", "sentence": 8, "start": 43.984, "end": 45.712}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 136,
+ "audio": "00136 יָד.mp3",
+ "audio_sha256": "ee8a24d2acab16dcd7bad673f37ab9b122f4ba62f1559033de18689f6525453d",
+ "duration": 23.138,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.633},
+  {"kind": "target", "sentence": 0, "start": 2.192, "end": 3.49},
+  {"kind": "en", "sentence": 0, "start": 4.043, "end": 4.993},
+  {"kind": "target", "sentence": 1, "start": 6.064, "end": 7.254},
+  {"kind": "en", "sentence": 1, "start": 7.806, "end": 8.642},
+  {"kind": "target", "sentence": 2, "start": 9.734, "end": 11.369},
+  {"kind": "en", "sentence": 2, "start": 11.965, "end": 13.155},
+  {"kind": "target", "sentence": 3, "start": 14.237, "end": 15.726},
+  {"kind": "en", "sentence": 3, "start": 16.31, "end": 17.791},
+  {"kind": "target", "sentence": 4, "start": 18.853, "end": 20.502},
+  {"kind": "en", "sentence": 4, "start": 21.076, "end": 22.073}
+ ]
+}

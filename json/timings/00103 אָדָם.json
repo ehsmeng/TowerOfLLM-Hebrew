@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 103,
+ "audio": "00103 אָדָם.mp3",
+ "audio_sha256": "092561b90baa3411b541fcd139933732d8a4547128478eacbbb3e8a14c11d4ad",
+ "duration": 39.598,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.645},
+  {"kind": "target", "sentence": 0, "start": 2.234, "end": 3.53},
+  {"kind": "en", "sentence": 0, "start": 4.134, "end": 5.18},
+  {"kind": "target", "sentence": 1, "start": 6.293, "end": 8.246},
+  {"kind": "en", "sentence": 1, "start": 8.844, "end": 10.121},
+  {"kind": "target", "sentence": 2, "start": 11.129, "end": 12.63},
+  {"kind": "en", "sentence": 2, "start": 13.289, "end": 14.328},
+  {"kind": "target", "sentence": 3, "start": 15.489, "end": 17.928},
+  {"kind": "en", "sentence": 3, "start": 18.536, "end": 19.554},
+  {"kind": "target", "sentence": 4, "start": 20.691, "end": 22.305},
+  {"kind": "en", "sentence": 4, "start": 22.987, "end": 24.411},
+  {"kind": "target", "sentence": 5, "start": 25.539, "end": 27.263},
+  {"kind": "en", "sentence": 5, "start": 27.822, "end": 28.995},
+  {"kind": "target", "sentence": 6, "start": 30.09, "end": 31.943},
+  {"kind": "en", "sentence": 6, "start": 32.494, "end": 34.079},
+  {"kind": "target", "sentence": 7, "start": 35.05, "end": 36.91},
+  {"kind": "en", "sentence": 7, "start": 37.579, "end": 38.59}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 102,
+ "audio": "00102 עֲבוֹדָה.mp3",
+ "audio_sha256": "4b43fdf1467274e697d44e6ebe42213ad015ed4a7b03c99a1c510c8cc6cc0411",
+ "duration": 44.989,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.69},
+  {"kind": "target", "sentence": 0, "start": 2.246, "end": 3.536},
+  {"kind": "en", "sentence": 0, "start": 4.095, "end": 5.249},
+  {"kind": "target", "sentence": 1, "start": 6.375, "end": 8.264},
+  {"kind": "en", "sentence": 1, "start": 8.83, "end": 9.779},
+  {"kind": "target", "sentence": 2, "start": 10.928, "end": 12.748},
+  {"kind": "en", "sentence": 2, "start": 13.341, "end": 14.307},
+  {"kind": "target", "sentence": 3, "start": 15.435, "end": 16.531},
+  {"kind": "en", "sentence": 3, "start": 17.181, "end": 18.042},
+  {"kind": "target", "sentence": 4, "start": 19.096, "end": 20.63},
+  {"kind": "en", "sentence": 4, "start": 21.222, "end": 22.027},
+  {"kind": "target", "sentence": 5, "start": 23.155, "end": 24.578},
+  {"kind": "en", "sentence": 5, "start": 25.129, "end": 25.99},
+  {"kind": "target", "sentence": 6, "start": 27.063, "end": 28.702},
+  {"kind": "en", "sentence": 6, "start": 29.346, "end": 30.351},
+  {"kind": "target", "sentence": 7, "start": 31.474, "end": 32.925},
+  {"kind": "en", "sentence": 7, "start": 33.477, "end": 34.116},
+  {"kind": "target", "sentence": 8, "start": 35.2, "end": 37.539},
+  {"kind": "en", "sentence": 8, "start": 38.245, "end": 39.262},
+  {"kind": "target", "sentence": 9, "start": 40.339, "end": 42.352},
+  {"kind": "en", "sentence": 9, "start": 42.971, "end": 43.951}
+ ]
+}

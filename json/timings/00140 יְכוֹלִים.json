@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 140,
+ "audio": "00140 יְכוֹלִים.mp3",
+ "audio_sha256": "b9184e3282beef5f87ecf0355440844ec0d9945ffcc12b39910ccc9e3c2c9ba7",
+ "duration": 47.197,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.95},
+  {"kind": "target", "sentence": 0, "start": 2.51, "end": 4.206},
+  {"kind": "en", "sentence": 0, "start": 4.915, "end": 5.605},
+  {"kind": "target", "sentence": 1, "start": 6.694, "end": 8.637},
+  {"kind": "en", "sentence": 1, "start": 9.233, "end": 10.107},
+  {"kind": "target", "sentence": 2, "start": 11.228, "end": 13.022},
+  {"kind": "en", "sentence": 2, "start": 13.693, "end": 14.725},
+  {"kind": "target", "sentence": 3, "start": 15.8, "end": 17.998},
+  {"kind": "en", "sentence": 3, "start": 18.641, "end": 19.51},
+  {"kind": "target", "sentence": 4, "start": 20.582, "end": 22.889},
+  {"kind": "en", "sentence": 4, "start": 23.436, "end": 24.485},
+  {"kind": "target", "sentence": 5, "start": 25.614, "end": 27.393},
+  {"kind": "en", "sentence": 5, "start": 27.951, "end": 28.807},
+  {"kind": "target", "sentence": 6, "start": 29.927, "end": 31.844},
+  {"kind": "en", "sentence": 6, "start": 32.4, "end": 33.192},
+  {"kind": "target", "sentence": 7, "start": 34.169, "end": 36.172},
+  {"kind": "en", "sentence": 7, "start": 36.778, "end": 37.629},
+  {"kind": "target", "sentence": 8, "start": 38.71, "end": 40.622},
+  {"kind": "en", "sentence": 8, "start": 41.274, "end": 42.203},
+  {"kind": "target", "sentence": 9, "start": 43.191, "end": 44.907},
+  {"kind": "en", "sentence": 9, "start": 45.496, "end": 46.2}
+ ]
+}
