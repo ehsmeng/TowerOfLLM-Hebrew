@@ -54,10 +54,10 @@
           "grammar_notes": []
         },
         {
-          "text": "הַבַּיִת שֶׁלָּהּ עַל הַנָּהָר.",
-          "en": "Her house is on the river.",
+          "text": "מֵהַבַּיִת שֶׁלָּהּ אֶפְשָׁר לִרְאוֹת אֶת הַנָּהָר.",
+          "en": "From her house you can see the river.",
           "grammar_notes": [],
-          "review": "הַבַּיִת שֶׁלָּהּ עַל הַנָּהָר sounds like the house is on top of the river; Hebrew would say עַל יַד / לְיַד הַנָּהָר or עַל שְׂפַת הַנָּהָר for 'on the river'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-19)"
         }
       ]
     }
