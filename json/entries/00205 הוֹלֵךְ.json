@@ -50,9 +50,9 @@
         },
         {
           "text": "דָּנִי הוֹלֵךְ עִם הַכֶּלֶב.",
-          "en": "Dani is walking the dog.",
+          "en": "Dani is walking with the dog.",
           "grammar_notes": [],
-          "review": "דָּנִי הוֹלֵךְ עִם הַכֶּלֶב literally means 'Dani is walking with the dog'; 'walking the dog' is usually מוֹצִיא אֶת הַכֶּלֶב, so the translation is loose. Suggest 'Dani is walking with the dog.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-19)"
         }
       ]
     },
