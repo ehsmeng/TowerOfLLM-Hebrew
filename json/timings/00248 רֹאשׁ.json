@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 248,
+ "audio": "00248 רֹאשׁ.mp3",
+ "audio_sha256": "3a7b41d42eeaff32ce5eff0ea6256260a146ff9d5e80645c245920a26e676194",
+ "duration": 43.344,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.01, "end": 0.658},
+  {"kind": "target", "sentence": 0, "start": 2.207, "end": 3.644},
+  {"kind": "en", "sentence": 0, "start": 4.203, "end": 5.276},
+  {"kind": "target", "sentence": 1, "start": 6.386, "end": 7.74},
+  {"kind": "en", "sentence": 1, "start": 8.346, "end": 9.068},
+  {"kind": "target", "sentence": 2, "start": 10.138, "end": 11.48},
+  {"kind": "en", "sentence": 2, "start": 12.031, "end": 12.565},
+  {"kind": "target", "sentence": 3, "start": 13.659, "end": 15.81},
+  {"kind": "en", "sentence": 3, "start": 16.362, "end": 17.372},
+  {"kind": "target", "sentence": 4, "start": 18.411, "end": 20.145},
+  {"kind": "en", "sentence": 4, "start": 20.672, "end": 21.393},
+  {"kind": "target", "sentence": 5, "start": 22.47, "end": 24.622},
+  {"kind": "en", "sentence": 5, "start": 25.191, "end": 26.358},
+  {"kind": "target", "sentence": 6, "start": 27.343, "end": 29.504},
+  {"kind": "en", "sentence": 6, "start": 30.111, "end": 31.164},
+  {"kind": "target", "sentence": 7, "start": 32.237, "end": 34.172},
+  {"kind": "en", "sentence": 7, "start": 34.775, "end": 36.218},
+  {"kind": "target", "sentence": 8, "start": 37.4, "end": 39.827},
+  {"kind": "en", "sentence": 8, "start": 40.379, "end": 42.402}
+ ]
+}

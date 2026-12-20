@@ -52,6 +52,7 @@ Every word has a five-digit learning-order number and keeps it everywhere:
 first 250 hebrew words.pdf    the book
 audio/00001 <word>.mp3        word 1, audio
 json/entries/00001 <word>.json  word 1, text: meanings, sentences, translations, notes
+json/timings/00001 <word>.json  word 1, when each line of its mp3 starts and ends (for apps)
 ...
 json/words.json               the word list in learning order (with frequency data)
 json/grammar.json             the grammar notes, each tied to the entry that introduces it

@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 1,
+ "audio": "00001 אֲנִי.mp3",
+ "audio_sha256": "4855beccbcacec56481964d8ff9878ff4b8ceef0b8b4f2aed08a52c14a975352",
+ "duration": 13.198,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.025, "end": 0.679},
+  {"kind": "target", "sentence": 0, "start": 2.22, "end": 3.486},
+  {"kind": "en", "sentence": 0, "start": 4.034, "end": 4.589},
+  {"kind": "target", "sentence": 1, "start": 5.746, "end": 7.181},
+  {"kind": "en", "sentence": 1, "start": 7.808, "end": 8.5},
+  {"kind": "target", "sentence": 2, "start": 9.636, "end": 11.089},
+  {"kind": "en", "sentence": 2, "start": 11.664, "end": 12.135}
+ ]
+}

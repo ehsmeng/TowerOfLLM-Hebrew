@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "he",
+ "order": 249,
+ "audio": "00249 סְפָרִים.mp3",
+ "audio_sha256": "8ed3b264465191542067f49ac154b0d0d8a4391f35b6d39a8238e0b7078b91d2",
+ "duration": 49.471,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.009, "end": 0.843},
+  {"kind": "target", "sentence": 0, "start": 2.395, "end": 4.109},
+  {"kind": "en", "sentence": 0, "start": 4.659, "end": 5.649},
+  {"kind": "target", "sentence": 1, "start": 6.764, "end": 8.503},
+  {"kind": "en", "sentence": 1, "start": 9.066, "end": 10.001},
+  {"kind": "target", "sentence": 2, "start": 11.053, "end": 13.155},
+  {"kind": "en", "sentence": 2, "start": 13.814, "end": 15.159},
+  {"kind": "target", "sentence": 3, "start": 16.219, "end": 18.268},
+  {"kind": "en", "sentence": 3, "start": 18.862, "end": 19.884},
+  {"kind": "target", "sentence": 4, "start": 20.997, "end": 22.403},
+  {"kind": "en", "sentence": 4, "start": 22.967, "end": 24.075},
+  {"kind": "target", "sentence": 5, "start": 25.145, "end": 27.369},
+  {"kind": "en", "sentence": 5, "start": 27.984, "end": 29.012},
+  {"kind": "target", "sentence": 6, "start": 30.114, "end": 31.798},
+  {"kind": "en", "sentence": 6, "start": 32.496, "end": 33.621},
+  {"kind": "target", "sentence": 7, "start": 34.689, "end": 37.159},
+  {"kind": "en", "sentence": 7, "start": 37.77, "end": 38.848},
+  {"kind": "target", "sentence": 8, "start": 39.95, "end": 41.88},
+  {"kind": "en", "sentence": 8, "start": 42.429, "end": 43.874},
+  {"kind": "target", "sentence": 9, "start": 44.93, "end": 46.644},
+  {"kind": "en", "sentence": 9, "start": 47.193, "end": 48.466}
+ ]
+}
