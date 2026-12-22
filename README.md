@@ -8,7 +8,7 @@ printed with niqqud (vowel points).
 
 > **Status: the first 250 words are complete**, with entries, audio and book.
 > This is a proof of concept for a
-> right-to-left course; a 1,000-word book may follow. The word list ([`json/words.json`](json/words.json)) already ranks
+> right-to-left course; further books of 250 words may follow. The word list ([`json/words.json`](json/words.json)) already ranks
 > 5,000 forms in learning order.
 
 - **Book:** `first 250 hebrew words.pdf` — the course as one printable PDF.
