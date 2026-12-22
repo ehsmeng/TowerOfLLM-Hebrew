@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 6,
  "audio": "00006 הוּא.mp3",
@@ -7,20 +7,20 @@
  "duration": 29.778,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.012, "end": 0.529},
-  {"kind": "target", "sentence": 0, "start": 2.275, "end": 3.225},
-  {"kind": "en", "sentence": 0, "start": 3.873, "end": 4.399},
-  {"kind": "target", "sentence": 1, "start": 5.545, "end": 6.6},
-  {"kind": "en", "sentence": 1, "start": 7.154, "end": 7.658},
-  {"kind": "target", "sentence": 2, "start": 8.757, "end": 9.819},
-  {"kind": "en", "sentence": 2, "start": 10.392, "end": 11.11},
-  {"kind": "target", "sentence": 3, "start": 12.139, "end": 13.992},
-  {"kind": "en", "sentence": 3, "start": 14.665, "end": 16.025},
-  {"kind": "target", "sentence": 4, "start": 16.97, "end": 18.277},
-  {"kind": "en", "sentence": 4, "start": 18.889, "end": 19.777},
-  {"kind": "target", "sentence": 5, "start": 20.877, "end": 22.438},
-  {"kind": "en", "sentence": 5, "start": 22.986, "end": 23.747},
-  {"kind": "target", "sentence": 6, "start": 24.856, "end": 26.888},
-  {"kind": "en", "sentence": 6, "start": 27.437, "end": 28.708}
+  {"kind": "head", "start": 0.012, "end": 0.529, "text": "הוּא"},
+  {"kind": "target", "sentence": 0, "start": 2.275, "end": 3.225, "text": "הוּא יוֹסִי."},
+  {"kind": "en", "sentence": 0, "start": 3.873, "end": 4.399, "text": "He's Yossi."},
+  {"kind": "target", "sentence": 1, "start": 5.545, "end": 6.6, "text": "הוּא טוֹב."},
+  {"kind": "en", "sentence": 1, "start": 7.154, "end": 7.658, "text": "He's good."},
+  {"kind": "target", "sentence": 2, "start": 8.757, "end": 9.819, "text": "הוּא לֹא עִידּוֹ."},
+  {"kind": "en", "sentence": 2, "start": 10.392, "end": 11.11, "text": "He's not Ido."},
+  {"kind": "target", "sentence": 3, "start": 12.139, "end": 13.992, "text": "הוּא עִידּוֹ? כֵּן."},
+  {"kind": "en", "sentence": 3, "start": 14.665, "end": 16.025, "text": "Is he Ido? Yes."},
+  {"kind": "target", "sentence": 4, "start": 16.97, "end": 18.277, "text": "כֵּן, זֶה הוּא."},
+  {"kind": "en", "sentence": 4, "start": 18.889, "end": 19.777, "text": "Yes, that's him."},
+  {"kind": "target", "sentence": 5, "start": 20.877, "end": 22.438, "text": "הוּא לֹא טוֹב?"},
+  {"kind": "en", "sentence": 5, "start": 22.986, "end": 23.747, "text": "Isn't he good?"},
+  {"kind": "target", "sentence": 6, "start": 24.856, "end": 26.888, "text": "זֶה סֵפֶר. הוּא טוֹב."},
+  {"kind": "en", "sentence": 6, "start": 27.437, "end": 28.708, "text": "This is a book. It is good."}
  ]
 }

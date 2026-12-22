@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 211,
  "audio": "00211 מְקַוֶּוה.mp3",
@@ -7,20 +7,20 @@
  "duration": 35.332,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.875},
-  {"kind": "target", "sentence": 0, "start": 2.443, "end": 3.925},
-  {"kind": "en", "sentence": 0, "start": 4.455, "end": 5.271},
-  {"kind": "target", "sentence": 1, "start": 6.268, "end": 7.748},
-  {"kind": "en", "sentence": 1, "start": 8.309, "end": 9.038},
-  {"kind": "target", "sentence": 2, "start": 10.111, "end": 12.296},
-  {"kind": "en", "sentence": 2, "start": 12.824, "end": 13.8},
-  {"kind": "target", "sentence": 3, "start": 14.856, "end": 16.833},
-  {"kind": "en", "sentence": 3, "start": 17.397, "end": 18.475},
-  {"kind": "target", "sentence": 4, "start": 19.484, "end": 21.982},
-  {"kind": "en", "sentence": 4, "start": 22.633, "end": 23.875},
-  {"kind": "target", "sentence": 5, "start": 24.985, "end": 26.845},
-  {"kind": "en", "sentence": 5, "start": 27.465, "end": 28.203},
-  {"kind": "target", "sentence": 6, "start": 29.318, "end": 32.364},
-  {"kind": "en", "sentence": 6, "start": 32.97, "end": 34.275}
+  {"kind": "head", "start": 0.0, "end": 0.875, "text": "מְקַוֶּוה"},
+  {"kind": "target", "sentence": 0, "start": 2.443, "end": 3.925, "text": "אֲנִי מְקַוֶּוה שֶׁזֶּה נָכוֹן."},
+  {"kind": "en", "sentence": 0, "start": 4.455, "end": 5.271, "text": "I hope that's true. (man speaking)"},
+  {"kind": "target", "sentence": 1, "start": 6.268, "end": 7.748, "text": "אֲנִי מְקַוֶּוה שֶׁלֹּא."},
+  {"kind": "en", "sentence": 1, "start": 8.309, "end": 9.038, "text": "I hope not. (man speaking)"},
+  {"kind": "target", "sentence": 2, "start": 10.111, "end": 12.296, "text": "אֲנִי מְקַוֶּוה שֶׁיִּהְיֶה גֶּשֶׁם מָחָר."},
+  {"kind": "en", "sentence": 2, "start": 12.824, "end": 13.8, "text": "I hope it rains tomorrow. (man speaking)"},
+  {"kind": "target", "sentence": 3, "start": 14.856, "end": 16.833, "text": "הוּא מְקַוֶּוה לִרְאוֹת אוֹתָהּ מָחָר."},
+  {"kind": "en", "sentence": 3, "start": 17.397, "end": 18.475, "text": "He hopes to see her tomorrow."},
+  {"kind": "target", "sentence": 4, "start": 19.484, "end": 21.982, "text": "אֲנִי מְקַוֶּוה שֶׁהוּא כְּבָר בַּבַּיִת."},
+  {"kind": "en", "sentence": 4, "start": 22.633, "end": 23.875, "text": "I hope he's already home. (man speaking)"},
+  {"kind": "target", "sentence": 5, "start": 24.985, "end": 26.845, "text": "אֲנִי מְקַוֶּוה שֶׁיִּהְיֶה לָנוּ זְמַן."},
+  {"kind": "en", "sentence": 5, "start": 27.465, "end": 28.203, "text": "I hope we'll have time. (man speaking)"},
+  {"kind": "target", "sentence": 6, "start": 29.318, "end": 32.364, "text": "עִידוֹ מְקַוֶּוה שֶׁמָּחָר יִהְיֶה יוֹתֵר טוֹב."},
+  {"kind": "en", "sentence": 6, "start": 32.97, "end": 34.275, "text": "Ido hopes tomorrow will be better."}
  ]
 }

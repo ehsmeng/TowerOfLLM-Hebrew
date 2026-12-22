@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 32,
  "audio": "00032 אֵינֶנִּי.mp3",
@@ -7,20 +7,20 @@
  "duration": 30.483,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.79},
-  {"kind": "target", "sentence": 0, "start": 2.343, "end": 3.452},
-  {"kind": "en", "sentence": 0, "start": 3.989, "end": 4.492},
-  {"kind": "target", "sentence": 1, "start": 5.574, "end": 6.81},
-  {"kind": "en", "sentence": 1, "start": 7.345, "end": 8.25},
-  {"kind": "target", "sentence": 2, "start": 9.34, "end": 10.722},
-  {"kind": "en", "sentence": 2, "start": 11.302, "end": 12.236},
-  {"kind": "target", "sentence": 3, "start": 13.35, "end": 14.648},
-  {"kind": "en", "sentence": 3, "start": 15.209, "end": 16.284},
-  {"kind": "target", "sentence": 4, "start": 17.346, "end": 18.783},
-  {"kind": "en", "sentence": 4, "start": 19.359, "end": 20.797},
-  {"kind": "target", "sentence": 5, "start": 21.889, "end": 23.563},
-  {"kind": "en", "sentence": 5, "start": 24.115, "end": 25.049},
-  {"kind": "target", "sentence": 6, "start": 26.191, "end": 27.516},
-  {"kind": "en", "sentence": 6, "start": 28.072, "end": 29.442}
+  {"kind": "head", "start": 0.0, "end": 0.79, "text": "אֵינֶנִּי"},
+  {"kind": "target", "sentence": 0, "start": 2.343, "end": 3.452, "text": "אֵינֶנִּי יָכוֹל."},
+  {"kind": "en", "sentence": 0, "start": 3.989, "end": 4.492, "text": "I cannot. (man speaking, formal)"},
+  {"kind": "target", "sentence": 1, "start": 5.574, "end": 6.81, "text": "אֵינֶנִּי רוֹצֶה."},
+  {"kind": "en", "sentence": 1, "start": 7.345, "end": 8.25, "text": "I do not wish to. (man speaking, formal)"},
+  {"kind": "target", "sentence": 2, "start": 9.34, "end": 10.722, "text": "אֵינֶנִּי רוֹצֶה אֶת זֶה."},
+  {"kind": "en", "sentence": 2, "start": 11.302, "end": 12.236, "text": "I do not want this. (man speaking, formal)"},
+  {"kind": "target", "sentence": 3, "start": 13.35, "end": 14.648, "text": "אֵינֶנִּי בְּחֵיפָה."},
+  {"kind": "en", "sentence": 3, "start": 15.209, "end": 16.284, "text": "I am not in Haifa. (formal)"},
+  {"kind": "target", "sentence": 4, "start": 17.346, "end": 18.783, "text": "אֵינֶנִּי יָכוֹל יוֹתֵר."},
+  {"kind": "en", "sentence": 4, "start": 19.359, "end": 20.797, "text": "I cannot go on any longer. (man speaking, formal)"},
+  {"kind": "target", "sentence": 5, "start": 21.889, "end": 23.563, "text": "אֵינֶנִּי מֵעַכּוֹ."},
+  {"kind": "en", "sentence": 5, "start": 24.115, "end": 25.049, "text": "I am not from Akko. (formal)"},
+  {"kind": "target", "sentence": 6, "start": 26.191, "end": 27.516, "text": "כָּךְ אֵינֶנִּי יָכוֹל."},
+  {"kind": "en", "sentence": 6, "start": 28.072, "end": 29.442, "text": "I cannot go on like this. (man speaking, formal)"}
  ]
 }

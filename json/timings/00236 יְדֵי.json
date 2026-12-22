@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 236,
  "audio": "00236 יְדֵי.mp3",
@@ -7,14 +7,14 @@
  "duration": 22.738,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.937},
-  {"kind": "target", "sentence": 0, "start": 2.49, "end": 4.594},
-  {"kind": "en", "sentence": 0, "start": 5.363, "end": 6.644},
-  {"kind": "target", "sentence": 1, "start": 7.663, "end": 9.643},
-  {"kind": "en", "sentence": 1, "start": 10.31, "end": 11.995},
-  {"kind": "target", "sentence": 2, "start": 13.035, "end": 15.029},
-  {"kind": "en", "sentence": 2, "start": 15.683, "end": 16.711},
-  {"kind": "target", "sentence": 3, "start": 17.776, "end": 19.91},
-  {"kind": "en", "sentence": 3, "start": 20.459, "end": 21.756}
+  {"kind": "head", "start": 0.0, "end": 0.937, "text": "יְדֵי"},
+  {"kind": "target", "sentence": 0, "start": 2.49, "end": 4.594, "text": "הַמִּכְתָּב הִגִּיעַ לִידֵי לִיאַת."},
+  {"kind": "en", "sentence": 0, "start": 5.363, "end": 6.644, "text": "The letter reached Liat."},
+  {"kind": "target", "sentence": 1, "start": 7.663, "end": 9.643, "text": "הַכֶּסֶף הִגִּיעַ לִידֵי דָּנִי."},
+  {"kind": "en", "sentence": 1, "start": 10.31, "end": 11.995, "text": "The money ended up in Dani's hands."},
+  {"kind": "target", "sentence": 2, "start": 13.035, "end": 15.029, "text": "הַסֵּפֶר הִגִּיעַ לִידֵי אַבָּא."},
+  {"kind": "en", "sentence": 2, "start": 15.683, "end": 16.711, "text": "The book reached Dad."},
+  {"kind": "target", "sentence": 3, "start": 17.776, "end": 19.91, "text": "הַמִּכְתָּב נִכְתַּב עַל יְדֵי דָּנִי."},
+  {"kind": "en", "sentence": 3, "start": 20.459, "end": 21.756, "text": "The letter was written by Dani."}
  ]
 }

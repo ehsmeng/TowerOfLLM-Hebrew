@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 225,
  "audio": "00225 אֶל.mp3",
@@ -7,16 +7,16 @@
  "duration": 23.691,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.612},
-  {"kind": "target", "sentence": 0, "start": 2.177, "end": 3.69},
-  {"kind": "en", "sentence": 0, "start": 4.423, "end": 5.341},
-  {"kind": "target", "sentence": 1, "start": 6.404, "end": 8.162},
-  {"kind": "en", "sentence": 1, "start": 8.817, "end": 10.2},
-  {"kind": "target", "sentence": 2, "start": 11.198, "end": 13.081},
-  {"kind": "en", "sentence": 2, "start": 13.638, "end": 14.631},
-  {"kind": "target", "sentence": 3, "start": 15.725, "end": 17.079},
-  {"kind": "en", "sentence": 3, "start": 17.672, "end": 18.704},
-  {"kind": "target", "sentence": 4, "start": 19.765, "end": 21.335},
-  {"kind": "en", "sentence": 4, "start": 21.887, "end": 22.639}
+  {"kind": "head", "start": 0.0, "end": 0.612, "text": "אֶל"},
+  {"kind": "target", "sentence": 0, "start": 2.177, "end": 3.69, "text": "הוּא הוֹלֵךְ אֶל הַדֶּלֶת."},
+  {"kind": "en", "sentence": 0, "start": 4.423, "end": 5.341, "text": "He walks to the door."},
+  {"kind": "target", "sentence": 1, "start": 6.404, "end": 8.162, "text": "הַכֶּלֶב בָּא אֶל הַיְּלָדִים."},
+  {"kind": "en", "sentence": 1, "start": 8.817, "end": 10.2, "text": "The dog comes over to the children."},
+  {"kind": "target", "sentence": 2, "start": 11.198, "end": 13.081, "text": "דָּנִי הִגִּיעַ אֶל הַנָּהָר."},
+  {"kind": "en", "sentence": 2, "start": 13.638, "end": 14.631, "text": "Dani reached the river."},
+  {"kind": "target", "sentence": 3, "start": 15.725, "end": 17.079, "text": "אֲנִי הוֹלֵךְ אֶל עִידוֹ."},
+  {"kind": "en", "sentence": 3, "start": 17.672, "end": 18.704, "text": "I'm going over to Ido. (man speaking)"},
+  {"kind": "target", "sentence": 4, "start": 19.765, "end": 21.335, "text": "בּוֹא אֶל הַחֶדֶר שֶׁלִּי."},
+  {"kind": "en", "sentence": 4, "start": 21.887, "end": 22.639, "text": "Come to my room. (to a man)"}
  ]
 }

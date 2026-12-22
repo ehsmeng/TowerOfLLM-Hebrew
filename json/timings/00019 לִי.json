@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 19,
  "audio": "00019 לִי.mp3",
@@ -7,18 +7,18 @@
  "duration": 27.17,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.024, "end": 0.623},
-  {"kind": "target", "sentence": 0, "start": 2.177, "end": 2.826},
-  {"kind": "en", "sentence": 0, "start": 3.388, "end": 4.256},
-  {"kind": "target", "sentence": 1, "start": 5.322, "end": 7.573},
-  {"kind": "en", "sentence": 1, "start": 8.238, "end": 9.943},
-  {"kind": "target", "sentence": 2, "start": 10.987, "end": 11.916},
-  {"kind": "en", "sentence": 2, "start": 12.556, "end": 13.353},
-  {"kind": "target", "sentence": 3, "start": 14.308, "end": 15.264},
-  {"kind": "en", "sentence": 3, "start": 15.818, "end": 16.573},
-  {"kind": "target", "sentence": 4, "start": 17.691, "end": 19.091},
-  {"kind": "en", "sentence": 4, "start": 19.658, "end": 20.644},
-  {"kind": "target", "sentence": 5, "start": 21.781, "end": 23.887},
-  {"kind": "en", "sentence": 5, "start": 24.457, "end": 26.06}
+  {"kind": "head", "start": 0.024, "end": 0.623, "text": "לִי"},
+  {"kind": "target", "sentence": 0, "start": 2.177, "end": 2.826, "text": "זֶה לִי?"},
+  {"kind": "en", "sentence": 0, "start": 3.388, "end": 4.256, "text": "Is this for me?"},
+  {"kind": "target", "sentence": 1, "start": 5.322, "end": 7.573, "text": "לֹא, זֶה לֹא לִי, זֶה לְמָאיָה."},
+  {"kind": "en", "sentence": 1, "start": 8.238, "end": 9.943, "text": "No, it's not for me, it's for Maya."},
+  {"kind": "target", "sentence": 2, "start": 10.987, "end": 11.916, "text": "זֶה טוֹב לִי."},
+  {"kind": "en", "sentence": 2, "start": 12.556, "end": 13.353, "text": "That works for me."},
+  {"kind": "target", "sentence": 3, "start": 14.308, "end": 15.264, "text": "לֹא טוֹב לִי."},
+  {"kind": "en", "sentence": 3, "start": 15.818, "end": 16.573, "text": "I don't feel well."},
+  {"kind": "target", "sentence": 4, "start": 17.691, "end": 19.091, "text": "כֵּן, יֵשׁ לִי."},
+  {"kind": "en", "sentence": 4, "start": 19.658, "end": 20.644, "text": "Yes, I have one."},
+  {"kind": "target", "sentence": 5, "start": 21.781, "end": 23.887, "text": "יֵשׁ לִי, וְיֵשׁ לְעִידּוֹ."},
+  {"kind": "en", "sentence": 5, "start": 24.457, "end": 26.06, "text": "I have some, and so does Ido."}
  ]
 }

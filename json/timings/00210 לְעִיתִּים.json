@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 210,
  "audio": "00210 לְעִיתִּים.mp3",
@@ -7,20 +7,20 @@
  "duration": 38.493,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.978},
-  {"kind": "target", "sentence": 0, "start": 2.542, "end": 3.894},
-  {"kind": "en", "sentence": 0, "start": 4.447, "end": 5.7},
-  {"kind": "target", "sentence": 1, "start": 6.705, "end": 9.409},
-  {"kind": "en", "sentence": 1, "start": 10.004, "end": 11.843},
-  {"kind": "target", "sentence": 2, "start": 12.997, "end": 15.458},
-  {"kind": "en", "sentence": 2, "start": 16.043, "end": 17.857},
-  {"kind": "target", "sentence": 3, "start": 18.985, "end": 20.555},
-  {"kind": "en", "sentence": 3, "start": 21.24, "end": 22.318},
-  {"kind": "target", "sentence": 4, "start": 23.526, "end": 25.801},
-  {"kind": "en", "sentence": 4, "start": 26.368, "end": 27.891},
-  {"kind": "target", "sentence": 5, "start": 28.834, "end": 30.59},
-  {"kind": "en", "sentence": 5, "start": 31.152, "end": 32.453},
-  {"kind": "target", "sentence": 6, "start": 33.566, "end": 35.662},
-  {"kind": "en", "sentence": 6, "start": 36.23, "end": 37.539}
+  {"kind": "head", "start": 0.0, "end": 0.978, "text": "לְעִיתִּים"},
+  {"kind": "target", "sentence": 0, "start": 2.542, "end": 3.894, "text": "לְעִיתִּים זֶה קָשֶׁה."},
+  {"kind": "en", "sentence": 0, "start": 4.447, "end": 5.7, "text": "At times it's hard."},
+  {"kind": "target", "sentence": 1, "start": 6.705, "end": 9.409, "text": "לְעִיתִּים הוּא בָּא, לְעִיתִּים לֹא."},
+  {"kind": "en", "sentence": 1, "start": 10.004, "end": 11.843, "text": "Sometimes he comes, sometimes he doesn't."},
+  {"kind": "target", "sentence": 2, "start": 12.997, "end": 15.458, "text": "לְעִיתִּים יֵשׁ גֶּשֶׁם גַּם בְּאֵילַת."},
+  {"kind": "en", "sentence": 2, "start": 16.043, "end": 17.857, "text": "Sometimes it rains even in Eilat."},
+  {"kind": "target", "sentence": 3, "start": 18.985, "end": 20.555, "text": "לְעִיתִּים אֲנִי חוֹשֵׁב עַל זֶה."},
+  {"kind": "en", "sentence": 3, "start": 21.24, "end": 22.318, "text": "At times I think about it. (man speaking)"},
+  {"kind": "target", "sentence": 4, "start": 23.526, "end": 25.801, "text": "הוּא מְדַבֵּר לְעִיתִּים מַהֵר מִדַּי."},
+  {"kind": "en", "sentence": 4, "start": 26.368, "end": 27.891, "text": "He sometimes speaks too fast."},
+  {"kind": "target", "sentence": 5, "start": 28.834, "end": 30.59, "text": "לְעִיתִּים אֵין מָה לוֹמַר."},
+  {"kind": "en", "sentence": 5, "start": 31.152, "end": 32.453, "text": "Sometimes there's nothing to say."},
+  {"kind": "target", "sentence": 6, "start": 33.566, "end": 35.662, "text": "לְעִיתִּים קָשֶׁה לוֹמַר אֶת הָאֱמֶת."},
+  {"kind": "en", "sentence": 6, "start": 36.23, "end": 37.539, "text": "Sometimes it's hard to tell the truth."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 145,
  "audio": "00145 אֲרוּחַת.mp3",
@@ -7,8 +7,8 @@
  "duration": 7.942,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.82},
-  {"kind": "target", "sentence": 0, "start": 2.484, "end": 4.989},
-  {"kind": "en", "sentence": 0, "start": 5.643, "end": 7.019}
+  {"kind": "head", "start": 0.0, "end": 0.82, "text": "אֲרוּחַת"},
+  {"kind": "target", "sentence": 0, "start": 2.484, "end": 4.989, "text": "רוֹנִית מְאוֹד אוֹהֶבֶת אֲרוּחַת בּוֹקֶר."},
+  {"kind": "en", "sentence": 0, "start": 5.643, "end": 7.019, "text": "Ronit really loves breakfast."}
  ]
 }

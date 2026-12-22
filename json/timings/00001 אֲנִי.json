@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 1,
  "audio": "00001 אֲנִי.mp3",
@@ -7,12 +7,12 @@
  "duration": 13.198,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.025, "end": 0.679},
-  {"kind": "target", "sentence": 0, "start": 2.22, "end": 3.486},
-  {"kind": "en", "sentence": 0, "start": 4.034, "end": 4.589},
-  {"kind": "target", "sentence": 1, "start": 5.746, "end": 7.181},
-  {"kind": "en", "sentence": 1, "start": 7.808, "end": 8.5},
-  {"kind": "target", "sentence": 2, "start": 9.636, "end": 11.089},
-  {"kind": "en", "sentence": 2, "start": 11.664, "end": 12.135}
+  {"kind": "head", "start": 0.025, "end": 0.679, "text": "אֲנִי"},
+  {"kind": "target", "sentence": 0, "start": 2.22, "end": 3.486, "text": "אֲנִי יוֹסִי."},
+  {"kind": "en", "sentence": 0, "start": 4.034, "end": 4.589, "text": "I'm Yossi."},
+  {"kind": "target", "sentence": 1, "start": 5.746, "end": 7.181, "text": "אֲנִי רוֹנִית."},
+  {"kind": "en", "sentence": 1, "start": 7.808, "end": 8.5, "text": "I'm Ronit."},
+  {"kind": "target", "sentence": 2, "start": 9.636, "end": 11.089, "text": "אֲנִי עִידּוֹ."},
+  {"kind": "en", "sentence": 2, "start": 11.664, "end": 12.135, "text": "I'm Ido."}
  ]
 }

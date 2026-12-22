@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 194,
  "audio": "00194 לֵב.mp3",
@@ -7,20 +7,20 @@
  "duration": 33.994,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.63},
-  {"kind": "target", "sentence": 0, "start": 2.216, "end": 3.77},
-  {"kind": "en", "sentence": 0, "start": 4.322, "end": 5.123},
-  {"kind": "target", "sentence": 1, "start": 6.253, "end": 7.853},
-  {"kind": "en", "sentence": 1, "start": 8.443, "end": 9.53},
-  {"kind": "target", "sentence": 2, "start": 10.594, "end": 11.914},
-  {"kind": "en", "sentence": 2, "start": 12.461, "end": 13.559},
-  {"kind": "target", "sentence": 3, "start": 14.66, "end": 16.239},
-  {"kind": "en", "sentence": 3, "start": 16.882, "end": 17.951},
-  {"kind": "target", "sentence": 4, "start": 18.985, "end": 21.123},
-  {"kind": "en", "sentence": 4, "start": 21.768, "end": 23.137},
-  {"kind": "target", "sentence": 5, "start": 24.205, "end": 26.37},
-  {"kind": "en", "sentence": 5, "start": 26.955, "end": 28.467},
-  {"kind": "target", "sentence": 6, "start": 29.584, "end": 31.448},
-  {"kind": "en", "sentence": 6, "start": 31.996, "end": 32.92}
+  {"kind": "head", "start": 0.0, "end": 0.63, "text": "לֵב"},
+  {"kind": "target", "sentence": 0, "start": 2.216, "end": 3.77, "text": "יֵשׁ לָהּ לֵב גָּדוֹל."},
+  {"kind": "en", "sentence": 0, "start": 4.322, "end": 5.123, "text": "She has a big heart."},
+  {"kind": "target", "sentence": 1, "start": 6.253, "end": 7.853, "text": "לְיוֹסִי יֵשׁ לֵב טוֹב."},
+  {"kind": "en", "sentence": 1, "start": 8.443, "end": 9.53, "text": "Yossi has a good heart."},
+  {"kind": "target", "sentence": 2, "start": 10.594, "end": 11.914, "text": "אֵין לְךָ לֵב!"},
+  {"kind": "en", "sentence": 2, "start": 12.461, "end": 13.559, "text": "You have no heart! (to a man)"},
+  {"kind": "target", "sentence": 3, "start": 14.66, "end": 16.239, "text": "יֵשׁ לוֹ בְּעָיָה בַּלֵּב."},
+  {"kind": "en", "sentence": 3, "start": 16.882, "end": 17.951, "text": "He has a heart problem."},
+  {"kind": "target", "sentence": 4, "start": 18.985, "end": 21.123, "text": "הִיא אוֹהֶבֶת אוֹתוֹ מִכׇּל הַלֵּב."},
+  {"kind": "en", "sentence": 4, "start": 21.768, "end": 23.137, "text": "She loves him with all her heart."},
+  {"kind": "target", "sentence": 5, "start": 24.205, "end": 26.37, "text": "בַּלֵּב, אֲנִי עֲדַיִין יֶלֶד."},
+  {"kind": "en", "sentence": 5, "start": 26.955, "end": 28.467, "text": "At heart, I'm still a kid. (man speaking)"},
+  {"kind": "target", "sentence": 6, "start": 29.584, "end": 31.448, "text": "מָה הַלֵּב שֶׁלְּךָ אוֹמֵר?"},
+  {"kind": "en", "sentence": 6, "start": 31.996, "end": 32.92, "text": "What does your heart say? (to a man)"}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 136,
  "audio": "00136 יָד.mp3",
@@ -7,16 +7,16 @@
  "duration": 23.138,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.633},
-  {"kind": "target", "sentence": 0, "start": 2.192, "end": 3.49},
-  {"kind": "en", "sentence": 0, "start": 4.043, "end": 4.993},
-  {"kind": "target", "sentence": 1, "start": 6.064, "end": 7.254},
-  {"kind": "en", "sentence": 1, "start": 7.806, "end": 8.642},
-  {"kind": "target", "sentence": 2, "start": 9.734, "end": 11.369},
-  {"kind": "en", "sentence": 2, "start": 11.965, "end": 13.155},
-  {"kind": "target", "sentence": 3, "start": 14.237, "end": 15.726},
-  {"kind": "en", "sentence": 3, "start": 16.31, "end": 17.791},
-  {"kind": "target", "sentence": 4, "start": 18.853, "end": 20.502},
-  {"kind": "en", "sentence": 4, "start": 21.076, "end": 22.073}
+  {"kind": "head", "start": 0.0, "end": 0.633, "text": "יָד"},
+  {"kind": "target", "sentence": 0, "start": 2.192, "end": 3.49, "text": "מָה יֵשׁ לְךָ בַּיָּד?"},
+  {"kind": "en", "sentence": 0, "start": 4.043, "end": 4.993, "text": "What do you have in your hand? (to a man)"},
+  {"kind": "target", "sentence": 1, "start": 6.064, "end": 7.254, "text": "מָה יֵשׁ לָהּ בַּיָּד?"},
+  {"kind": "en", "sentence": 1, "start": 7.806, "end": 8.642, "text": "What's in her hand?"},
+  {"kind": "target", "sentence": 2, "start": 9.734, "end": 11.369, "text": "יֵשׁ לוֹ סֵפֶר בַּיָּד."},
+  {"kind": "en", "sentence": 2, "start": 11.965, "end": 13.155, "text": "He has a book in his hand."},
+  {"kind": "target", "sentence": 3, "start": 14.237, "end": 15.726, "text": "הַכֶּסֶף בַּיָּד שֶׁלִּי."},
+  {"kind": "en", "sentence": 3, "start": 16.31, "end": 17.791, "text": "The money is in my hand."},
+  {"kind": "target", "sentence": 4, "start": 18.853, "end": 20.502, "text": "אֶפְשָׁר לַעֲשׂוֹת אֶת זֶה בַּיָּד?"},
+  {"kind": "en", "sentence": 4, "start": 21.076, "end": 22.073, "text": "Can this be done by hand?"}
  ]
 }

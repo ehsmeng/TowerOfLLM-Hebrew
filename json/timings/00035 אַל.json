@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 35,
  "audio": "00035 אַל.mp3",
@@ -7,8 +7,8 @@
  "duration": 5.598,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.462},
-  {"kind": "target", "sentence": 0, "start": 1.999, "end": 3.044},
-  {"kind": "en", "sentence": 0, "start": 3.646, "end": 4.54}
+  {"kind": "head", "start": 0.0, "end": 0.462, "text": "אַל"},
+  {"kind": "target", "sentence": 0, "start": 1.999, "end": 3.044, "text": "אַל תַּגִּיד אֶת זֶה!"},
+  {"kind": "en", "sentence": 0, "start": 3.646, "end": 4.54, "text": "Don't say that! (to a man)"}
  ]
 }

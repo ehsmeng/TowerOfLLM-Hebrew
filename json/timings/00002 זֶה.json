@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 2,
  "audio": "00002 זֶה.mp3",
@@ -7,16 +7,16 @@
  "duration": 19.69,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.553},
-  {"kind": "target", "sentence": 0, "start": 2.099, "end": 3.008},
-  {"kind": "en", "sentence": 0, "start": 3.566, "end": 4.289},
-  {"kind": "target", "sentence": 1, "start": 5.443, "end": 6.21},
-  {"kind": "en", "sentence": 1, "start": 6.804, "end": 7.609},
-  {"kind": "target", "sentence": 2, "start": 8.653, "end": 9.548},
-  {"kind": "en", "sentence": 2, "start": 10.104, "end": 11.04},
-  {"kind": "target", "sentence": 3, "start": 12.153, "end": 12.971},
-  {"kind": "en", "sentence": 3, "start": 13.537, "end": 14.083},
-  {"kind": "target", "sentence": 4, "start": 15.201, "end": 16.948},
-  {"kind": "en", "sentence": 4, "start": 17.53, "end": 18.696}
+  {"kind": "head", "start": 0.0, "end": 0.553, "text": "זֶה"},
+  {"kind": "target", "sentence": 0, "start": 2.099, "end": 3.008, "text": "זֶה יוֹסִי."},
+  {"kind": "en", "sentence": 0, "start": 3.566, "end": 4.289, "text": "This is Yossi."},
+  {"kind": "target", "sentence": 1, "start": 5.443, "end": 6.21, "text": "זֶה עִידּוֹ?"},
+  {"kind": "en", "sentence": 1, "start": 6.804, "end": 7.609, "text": "Is that Ido?"},
+  {"kind": "target", "sentence": 2, "start": 8.653, "end": 9.548, "text": "זֶה עִידּוֹ."},
+  {"kind": "en", "sentence": 2, "start": 10.104, "end": 11.04, "text": "This is Ido."},
+  {"kind": "target", "sentence": 3, "start": 12.153, "end": 12.971, "text": "זֶה אֲנִי."},
+  {"kind": "en", "sentence": 3, "start": 13.537, "end": 14.083, "text": "It's me."},
+  {"kind": "target", "sentence": 4, "start": 15.201, "end": 16.948, "text": "זֶה אֲנִי, לִיאַת."},
+  {"kind": "en", "sentence": 4, "start": 17.53, "end": 18.696, "text": "It's me, Liat."}
  ]
 }

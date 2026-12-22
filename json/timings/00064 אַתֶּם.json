@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 64,
  "audio": "00064 אַתֶּם.mp3",
@@ -7,18 +7,18 @@
  "duration": 25.087,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.01, "end": 0.724},
-  {"kind": "target", "sentence": 0, "start": 2.399, "end": 3.246},
-  {"kind": "en", "sentence": 0, "start": 3.912, "end": 4.543},
-  {"kind": "target", "sentence": 1, "start": 5.644, "end": 6.695},
-  {"kind": "en", "sentence": 1, "start": 7.245, "end": 8.218},
-  {"kind": "target", "sentence": 2, "start": 9.316, "end": 10.896},
-  {"kind": "en", "sentence": 2, "start": 11.435, "end": 12.23},
-  {"kind": "target", "sentence": 3, "start": 13.257, "end": 14.311},
-  {"kind": "en", "sentence": 3, "start": 14.872, "end": 15.729},
-  {"kind": "target", "sentence": 4, "start": 16.754, "end": 18.273},
-  {"kind": "en", "sentence": 4, "start": 18.87, "end": 20.043},
-  {"kind": "target", "sentence": 5, "start": 21.068, "end": 22.68},
-  {"kind": "en", "sentence": 5, "start": 23.215, "end": 24.039}
+  {"kind": "head", "start": 0.01, "end": 0.724, "text": "אַתֶּם"},
+  {"kind": "target", "sentence": 0, "start": 2.399, "end": 3.246, "text": "מִי אַתֶּם?"},
+  {"kind": "en", "sentence": 0, "start": 3.912, "end": 4.543, "text": "Who are you (all)?"},
+  {"kind": "target", "sentence": 1, "start": 5.644, "end": 6.695, "text": "אֵיךְ אַתֶּם?"},
+  {"kind": "en", "sentence": 1, "start": 7.245, "end": 8.218, "text": "How are you all?"},
+  {"kind": "target", "sentence": 2, "start": 9.316, "end": 10.896, "text": "אַתֶּם בַּבַּיִת?"},
+  {"kind": "en", "sentence": 2, "start": 11.435, "end": 12.23, "text": "Are you (all) at home?"},
+  {"kind": "target", "sentence": 3, "start": 13.257, "end": 14.311, "text": "אַתֶּם עִם דָּנִי?"},
+  {"kind": "en", "sentence": 3, "start": 14.872, "end": 15.729, "text": "Are you (all) with Dani?"},
+  {"kind": "target", "sentence": 4, "start": 16.754, "end": 18.273, "text": "הַאִם אַתֶּם בִּטְבֶרְיָה?"},
+  {"kind": "en", "sentence": 4, "start": 18.87, "end": 20.043, "text": "Are you (all) in Tiberias?"},
+  {"kind": "target", "sentence": 5, "start": 21.068, "end": 22.68, "text": "אֲנִי יוֹדֵעַ מִי אַתֶּם."},
+  {"kind": "en", "sentence": 5, "start": 23.215, "end": 24.039, "text": "I know who you are. (man speaking, to a group)"}
  ]
 }

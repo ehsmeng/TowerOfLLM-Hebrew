@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 238,
  "audio": "00238 שְׁלוֹשָׁה.mp3",
@@ -7,18 +7,18 @@
  "duration": 33.787,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.94},
-  {"kind": "target", "sentence": 0, "start": 2.493, "end": 4.327},
-  {"kind": "en", "sentence": 0, "start": 4.868, "end": 5.975},
-  {"kind": "target", "sentence": 1, "start": 6.993, "end": 9.005},
-  {"kind": "en", "sentence": 1, "start": 9.625, "end": 10.687},
-  {"kind": "target", "sentence": 2, "start": 11.776, "end": 14.47},
-  {"kind": "en", "sentence": 2, "start": 15.06, "end": 16.611},
-  {"kind": "target", "sentence": 3, "start": 17.686, "end": 19.828},
-  {"kind": "en", "sentence": 3, "start": 20.475, "end": 22.011},
-  {"kind": "target", "sentence": 4, "start": 23.099, "end": 25.101},
-  {"kind": "en", "sentence": 4, "start": 25.659, "end": 26.914},
-  {"kind": "target", "sentence": 5, "start": 28.048, "end": 30.923},
-  {"kind": "en", "sentence": 5, "start": 31.467, "end": 32.791}
+  {"kind": "head", "start": 0.0, "end": 0.94, "text": "שְׁלוֹשָׁה"},
+  {"kind": "target", "sentence": 0, "start": 2.493, "end": 4.327, "text": "יֵשׁ לִי שְׁלוֹשָׁה יְלָדִים."},
+  {"kind": "en", "sentence": 0, "start": 4.868, "end": 5.975, "text": "I have three children."},
+  {"kind": "target", "sentence": 1, "start": 6.993, "end": 9.005, "text": "הָיוּ שָׁם שְׁלוֹשָׁה אֲנָשִׁים."},
+  {"kind": "en", "sentence": 1, "start": 9.625, "end": 10.687, "text": "There were three people there."},
+  {"kind": "target", "sentence": 2, "start": 11.776, "end": 14.47, "text": "יֵשׁ לִי שְׁלוֹשָׁה דְּבָרִים לוֹמַר לְךָ."},
+  {"kind": "en", "sentence": 2, "start": 15.06, "end": 16.611, "text": "I have three things to tell you. (to a man)"},
+  {"kind": "target", "sentence": 3, "start": 17.686, "end": 19.828, "text": "יֵשׁ שְׁלוֹשָׁה אֲנָשִׁים בַּמְּכוֹנִית."},
+  {"kind": "en", "sentence": 3, "start": 20.475, "end": 22.011, "text": "There are three people in the car."},
+  {"kind": "target", "sentence": 4, "start": 23.099, "end": 25.101, "text": "שְׁלוֹשָׁה יְלָדִים הָיוּ בַּחֶדֶר."},
+  {"kind": "en", "sentence": 4, "start": 25.659, "end": 26.914, "text": "Three children were in the room."},
+  {"kind": "target", "sentence": 5, "start": 28.048, "end": 30.923, "text": "כַּמָּה יְלָדִים יֵשׁ לָהֶם? שְׁלוֹשָׁה."},
+  {"kind": "en", "sentence": 5, "start": 31.467, "end": 32.791, "text": "How many kids do they have? Three."}
  ]
 }

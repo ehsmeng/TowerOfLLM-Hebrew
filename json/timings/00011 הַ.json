@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "he",
  "order": 11,
  "audio": "00011 הַ.mp3",
@@ -7,12 +7,12 @@
  "duration": 14.308,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.663},
-  {"kind": "target", "sentence": 0, "start": 2.208, "end": 3.235},
-  {"kind": "en", "sentence": 0, "start": 3.81, "end": 4.699},
-  {"kind": "target", "sentence": 1, "start": 5.828, "end": 7.417},
-  {"kind": "en", "sentence": 1, "start": 7.968, "end": 9.413},
-  {"kind": "target", "sentence": 2, "start": 10.524, "end": 11.953},
-  {"kind": "en", "sentence": 2, "start": 12.517, "end": 13.22}
+  {"kind": "head", "start": 0.0, "end": 0.663, "text": "הַ"},
+  {"kind": "target", "sentence": 0, "start": 2.208, "end": 3.235, "text": "זֶה הַטּוֹב?"},
+  {"kind": "en", "sentence": 0, "start": 3.81, "end": 4.699, "text": "Is this the good one?"},
+  {"kind": "target", "sentence": 1, "start": 5.828, "end": 7.417, "text": "לֹא, זֶה לֹא הַטּוֹב."},
+  {"kind": "en", "sentence": 1, "start": 7.968, "end": 9.413, "text": "No, this isn't the good one."},
+  {"kind": "target", "sentence": 2, "start": 10.524, "end": 11.953, "text": "הוּא הַטּוֹב."},
+  {"kind": "en", "sentence": 2, "start": 12.517, "end": 13.22, "text": "He's the good one."}
  ]
 }
