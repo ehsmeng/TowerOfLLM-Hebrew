@@ -88,7 +88,10 @@ welcome as issues on the [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues
 - **Word frequencies** are derived from Hebrew sentences in the
   [Tatoeba](https://tatoeba.org) collection, licensed under
   [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only word
-  counts were used; every course sentence is newly written.
+  counts were used.
+  The course sentences were written by an LLM (Claude). Some, especially short
+  ones, may coincide with sentences that already exist, in Tatoeba or
+  elsewhere.
 - **Niqqud and prefix splitting** of the source sentences used Dicta's
   [DictaBERT-large-char-menaked](https://huggingface.co/dicta-il/dictabert-large-char-menaked)
   and [DictaBERT-seg](https://huggingface.co/dicta-il/dictabert-seg)
