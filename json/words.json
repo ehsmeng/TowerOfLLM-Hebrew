@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "language": "he",
-  "source": "Tatoeba Hebrew sentences (CC BY 2.0 FR), pointed with Dicta's nakdan (CC BY 4.0); word counts only, course sentences are newly written",
+  "source": "Tatoeba Hebrew sentences (CC BY 2.0 FR), pointed with Dicta's nakdan (CC BY 4.0); word counts only",
   "words": [
     {
       "order": 1,
